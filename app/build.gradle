@@ -1,0 +1,79 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.gathin.tvhome'
+    compileSdk 34
+
+    buildFeatures { buildConfig = true }
+    defaultConfig {
+        applicationId 'org.panoramatv.launcher'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    // Keep both languages available when switching offline, including in an app bundle.
+    bundle {
+        language { enableSplit = false }
+    }
+
+    flavorDimensions += 'mode'
+    productFlavors {
+        preview { dimension 'mode'; applicationIdSuffix '.preview' }
+        home { dimension 'mode' }
+    }
+
+    buildTypes {
+        release {
+            // R8 strips and optimises the code (AndroidX included): smaller APK, faster start on a slow TV CPU.
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+            // Sign separately after reviewing the unsigned artifacts.
+            signingConfig null
+        }
+    }
+
+    packagingOptions {
+        resources {
+            // Kotlin metadata pulled in by AndroidX's dependencies. This launcher is plain Java and never reads it;
+            // leaving it out saves about 14 KB of every install.
+            excludes += ['kotlin/**', 'META-INF/*.version', 'META-INF/*.kotlin_module', 'DebugProbesKt.bin']
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    constraints {
+        implementation('org.jetbrains.kotlin:kotlin-stdlib:1.7.10') {
+            because 'Keep the AndroidX runtime aligned with the previous tested dependency graph'
+        }
+        testImplementation('com.google.guava:guava:33.8.0-jre') {
+            because 'Use the patched JVM variant in Robolectric tests'
+        }
+        testImplementation('org.bouncycastle:bcprov-jdk18on:1.87') {
+            because 'Avoid the vulnerable provider requested by Robolectric'
+        }
+    }
+    implementation 'androidx.exifinterface:exifinterface:1.4.2'
+    // ExifInterface exposes RestrictTo in class files but declares it only at runtime.
+    compileOnly 'androidx.annotation:annotation:1.8.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
+
+android.testOptions.unitTests.includeAndroidResources = true
+tasks.withType(Test).configureEach {
+    systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+    systemProperty 'user.home', gradle.gradleUserHomeDir.absolutePath
+    maxHeapSize = "1500m"
+}

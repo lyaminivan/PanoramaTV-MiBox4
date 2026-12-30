@@ -1,0 +1,42 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-feature android:name="android.software.leanback" android:required="false"/>
+ <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+ <queries>
+  <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
+  <intent><action android:name="android.intent.action.UNINSTALL_PACKAGE"/><data android:scheme="package"/></intent>
+  <intent><action android:name="android.settings.APPLICATION_DETAILS_SETTINGS"/><data android:scheme="package"/></intent>
+  <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LEANBACK_LAUNCHER"/></intent>
+  <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+  <intent><action android:name="android.settings.SETTINGS"/></intent>
+  <intent><action android:name="android.settings.WIFI_SETTINGS"/></intent>
+  <package android:name="com.android.tv.settings"/>
+ </queries>
+ <application android:label="@string/pano_app_label" android:icon="@mipmap/ic_launcher" android:banner="@drawable/panorama" android:theme="@style/Theme.TvHome"
+     android:allowBackup="false" android:fullBackupContent="false"
+     android:dataExtractionRules="@xml/data_extraction_rules"
+     android:usesCleartextTraffic="false">
+  <activity android:name=".NetflixLinkActivity" android:exported="true" android:enabled="false"
+      android:excludeFromRecents="true" android:noHistory="true" android:theme="@android:style/Theme.NoDisplay">
+   <intent-filter>
+    <action android:name="android.intent.action.VIEW"/>
+    <category android:name="android.intent.category.DEFAULT"/>
+    <category android:name="android.intent.category.BROWSABLE"/>
+    <data android:scheme="nflx" android:host="www.netflix.com" android:path="/"/>
+   </intent-filter>
+  </activity>
+  <service android:name=".PlacesJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
+  <!-- Follow the TV display. Recreate size-dependent views when its dimensions change. -->
+  <activity android:name=".ClockActivity" android:exported="false" android:excludeFromRecents="true" />
+  <activity android:name=".SeasonGallery" android:exported="false" android:excludeFromRecents="true" />
+  <activity android:name=".PanoramaActivity" android:exported="true" android:launchMode="singleTask" android:excludeFromRecents="true" android:configChanges="keyboardHidden|keyboard|navigation|uiMode">
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+   </intent-filter>
+  </activity>
+ </application>
+</manifest>

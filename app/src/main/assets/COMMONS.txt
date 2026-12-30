@@ -1,0 +1,177 @@
+PanoramaTV · Wikimedia Commons
+Embedded photographs in the launcher and the seasonal gallery
+
+Paths below are relative to the Android assets directory.
+The credits refer to the original files on Wikimedia Commons.
+The adapted CC BY-SA photographs retain each original license.
+The images were prepared by the CleanYourTV theme contributors.
+wall2.jpg and seasons/1-0.jpg use the same source photograph.
+
+wall0.jpg — Swiss Alps (Unsplash).jpg
+Vladimir Nordmann nordmann_v • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Swiss_Alps_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall1.jpg — Atacama Desert (Unsplash).jpg
+Marcus Dall Col marcusdallcol • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Atacama_Desert_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall2.jpg — Drone view of coastal lagoon (Unsplash).jpg
+Dawid Zawiła davealmine • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Drone_view_of_coastal_lagoon_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall3.jpg — Where the mountains meet the sky (Unsplash).jpg
+Linford Miles linfordmiles • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Where_the_mountains_meet_the_sky_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+Also used for the Android TV banners with a darker gradient, a localized title and a badge on Preview only.
+
+wall4.jpg — Taüll — Catalan Pyrenees (Unsplash).jpg
+Jan Phoenix janphoenix • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Ta%C3%BCll_%E2%80%94_Catalan_Pyrenees_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall5.jpg — Passo Falzarego, Italy (Unsplash).jpg
+Ales Krivec aleskrivec • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Passo_Falzarego,_Italy_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall6.jpg — White Mount Baker slope (Unsplash).jpg
+David Preston thewzrdharry • CC0 1.0
+https://commons.wikimedia.org/wiki/File:White_Mount_Baker_slope_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall7.jpg — Shrine Pass Road, Red Cliff, United States (Unsplash).jpg
+Joel Holland joelholland • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Shrine_Pass_Road,_Red_Cliff,_United_States_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+wall8.jpg — Sunrise at the End of the Earth (15628242938).jpg
+Christopher Michel • CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Sunrise_at_the_End_of_the_Earth_(15628242938).jpg
+https://creativecommons.org/licenses/by/2.0
+Cropped to 16:9 and resized, darkened for TV display
+
+wall9.jpg — Amancer en Lago Pehoé.jpg
+Mpazmarzolo • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Amancer_en_Lago_Peho%C3%A9.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+wall10.jpg — Glaciar Grey tras desprendimiento en 2017.jpg
+Luchomunozm • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Glaciar_Grey_tras_desprendimiento_en_2017.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+wall11.jpg — Catedral de Mármol en Lago General Carrera.jpg
+Nicolás Lara • CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Catedral_de_M%C3%A1rmol_en_Lago_General_Carrera.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/0-0.jpg — Pryor's Wood Bluebells 2017-04-26-4.jpg
+© User:Colin / Wikimedia Commons • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Pryor%27s_Wood_Bluebells_2017-04-26-4.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/0-1.jpg — Dülmen, Rorup, NSG Roruper Holz -- 2021 -- 8187-91.jpg
+Dietmar Rabich • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rorup,_NSG_Roruper_Holz_--_2021_--_8187-91.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/0-2.jpg — Mossy forest in Lierneux (DSC01260).jpg
+Trougnouf (Benoit Brummer) • CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Mossy_forest_in_Lierneux_(DSC01260).jpg
+https://creativecommons.org/licenses/by/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/1-0.jpg — Drone view of coastal lagoon (Unsplash).jpg
+Dawid Zawiła davealmine • CC0 1.0
+https://commons.wikimedia.org/wiki/File:Drone_view_of_coastal_lagoon_(Unsplash).jpg
+https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Cropped to 16:9 and resized
+
+seasons/1-1.jpg — Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg
+Basile Morin • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/2-0.jpg — Foggy Reflections - Loch Tummel.jpg
+Eric Kilby • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Foggy_Reflections_-_Loch_Tummel.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/2-1.jpg — Steindorf am Ossiacher See Sankt Urban Ossiacher See und Dobratsch 04112015 2185.jpg
+Johann Jaritz / CC BY-SA 4.0 • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Steindorf_am_Ossiacher_See_Sankt_Urban_Ossiacher_See_und_Dobratsch_04112015_2185.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/3-0.jpg — Karula vaade.jpg
+Amadvr • CC BY-SA 3.0 Estonia
+https://commons.wikimedia.org/wiki/File:Karula_vaade.jpg
+https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/3-1.jpg — Schwäbisch Hall in winter.jpg
+Petar Milošević • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Schw%C3%A4bisch_Hall_in_winter.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-0.jpg — Maison Maizerets with lit Christmas trees at dusk, Quebec City.jpg
+Wilfredo Rodríguez (Wilfredor) • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Maison_Maizerets_with_lit_Christmas_trees_at_dusk,_Quebec_City.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-1.jpg — Christmas Tree and Presents.jpg
+Alhill42 • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Christmas_Tree_and_Presents.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-2.jpg — Marina-Bay Singapore Firework-launching-CNY-2015-03.jpg
+© CEphoto, Uwe Aranas • CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Marina-Bay_Singapore_Firework-launching-CNY-2015-03.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-3.jpg — Tallinn Christmas Market at night in snow - panoramio.jpg
+jonathan exon • CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Tallinn_Christmas_Market_at_night_in_snow_-_panoramio.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-4.jpg — Melbourne New Year 2014 (11726618003).jpg
+Chris Phutully from Australia • CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Melbourne_New_Year_2014_(11726618003).jpg
+https://creativecommons.org/licenses/by/2.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-5.jpg — Dresden, Striezelmarkt -- 2023 -- 9306.jpg
+Dietmar Rabich • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Dresden,_Striezelmarkt_--_2023_--_9306.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display
+
+seasons/4-6.jpg — Christmas decorations on Burke Drive, Buffalo, New York - 20221220.jpg
+Andre Carrotflower • CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Christmas_decorations_on_Burke_Drive,_Buffalo,_New_York_-_20221220.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Cropped to 16:9 and resized, darkened for TV display

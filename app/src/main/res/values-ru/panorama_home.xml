@@ -1,0 +1,142 @@
+<resources>
+    <string name="pano_date">EEEE, d MMMM</string>
+    <string name="pano_watch">Смотреть · %1$s</string>
+    <string name="pano_language">Язык</string>
+    <string name="pano_language_hint">Только для «Панорамы»</string>
+    <string name="pano_follow_tv">Как на телевизоре</string>
+    <string name="pano_russian">Русский</string>
+    <string name="pano_english">English</string>
+    <string name="pano_row">Ряд %1$d</string>
+    <string name="pano_position">"%1$s   ·   Место %2$d"</string>
+    <string name="pano_choose_position">"↑ ↓   %1$d из %2$d      ·      ОК — выбрать"</string>
+    <string name="pano_more_rows">"Ряд %1$d из %2$d    ↓  Ещё приложения"</string>
+    <string name="pano_last_row">"Ряд %1$d из %2$d    ·    Назад — свернуть"</string>
+    <string name="pano_more_apps">"⌄  Ещё приложения"</string>
+    <string name="pano_hold_ok">Удерживайте ОК для настройки</string>
+    <string name="pano_count">%1$d из %2$d</string>
+    <string name="pano_list_position">"%1$d из %2$d     ·     Назад — вернуться"</string>
+    <string name="pano_wallpaper_title">Фон · %1$s</string>
+    <string name="pano_press_to_save">%1$s нажатие · ОК — сохранить</string>
+    <string name="pano_key_prefix">Кнопка</string>
+    <string name="pano_network">Сеть</string>
+    <string name="pano_control">Центр управления</string>
+    <string name="pano_tile_editor">Управление плиткой</string>
+    <string name="pano_background">Выбрать фон</string>
+    <string name="pano_icon">Изменить значок</string>
+    <string name="pano_swap">Поменять местами</string>
+    <string name="pano_pin">В избранное</string>
+    <string name="pano_replace">Заменить в избранном</string>
+    <string name="pano_another_tile">Выбрать другую плитку</string>
+    <string name="pano_top_row">Занять место в первом ряду</string>
+    <string name="pano_choose_below">Выбрать приложение ниже</string>
+    <string name="pano_close">Назад — закрыть</string>
+    <string name="pano_favorites">Избранное</string>
+    <string name="pano_selected">"✓  Выбрано"</string>
+    <string name="pano_back">Назад</string>
+    <string name="pano_saver">Заставка</string>
+    <string name="pano_gallery">Галерея заставок</string>
+    <string name="pano_start_after">Запускать через</string>
+    <string name="pano_preview">Предпросмотр</string>
+    <string name="pano_accessories">Пульты и аксессуары</string>
+    <string name="pano_add_device">Добавить устройство</string>
+    <string name="pano_bluetooth_search">Поиск по Bluetooth</string>
+    <string name="pano_connected">Подключённые</string>
+    <string name="pano_via_android">Через настройки Android</string>
+    <string name="pano_settings_tip">В настройках открой раздел</string>
+    <string name="pano_remotes_tip">«Пульты и аксессуары»</string>
+    <string name="pano_remotes_toast">Открой «Пульты и аксессуары» в настройках</string>
+    <string name="pano_apps">Приложения</string>
+    <string name="pano_settings">Настройки</string>
+    <string name="pano_buttons">Кнопки пульта</string>
+    <string name="pano_recent">Недавние приложения</string>
+    <string name="pano_network_settings">Настройки сети</string>
+    <string name="pano_bluetooth">Подключение по Bluetooth</string>
+    <string name="pano_app_list">Список приложений</string>
+    <string name="pano_all_settings">Все настройки Android</string>
+    <string name="pano_gestures_hint">Назначения и жесты</string>
+    <string name="pano_hold_menu">Удерживайте Меню</string>
+    <string name="pano_no_tiles">Нет других плиток</string>
+    <string name="pano_no_section">Этот раздел недоступен в системе</string>
+    <string name="pano_default">По умолчанию</string>
+    <string name="pano_ok_back">"ОК — выбрать     ·     Назад — отменить"</string>
+    <string name="pano_all_apps">Все приложения</string>
+    <string name="pano_red">Красная</string>
+    <string name="pano_green">Зелёная</string>
+    <string name="pano_blue">Синяя</string>
+    <string name="pano_yellow">Жёлтая</string>
+    <string name="pano_unassigned">Не назначено</string>
+    <string name="pano_reset_action">Сбросить назначение</string>
+    <string name="pano_disable_link">Отключить обработку ссылки</string>
+    <string name="pano_open_here">Открыть в «Панораме»</string>
+    <string name="pano_netflix">Кнопка Netflix</string>
+    <string name="pano_single">Одно нажатие · выберите действие</string>
+    <string name="pano_save">Сохранить</string>
+    <string name="pano_cancel">Отмена</string>
+    <string name="pano_back_to_choices">Вернуться к выбору</string>
+    <string name="pano_netflix_hint">Открывать по нажатию и по ссылке</string>
+    <string name="pano_link_from">Также сработает при открытии</string>
+    <string name="pano_link_other">из других приложений.</string>
+    <string name="pano_action_failed">Не удалось изменить назначение</string>
+    <string name="pano_netflix_reset">Назначение Netflix сброшено</string>
+    <string name="pano_unavailable">Приложение недоступно</string>
+    <string name="pano_learn">Назначить кнопку</string>
+    <string name="pano_learn_home">Обучение · главный экран</string>
+    <string name="pano_cancel_learning">Отменить обучение</string>
+    <string name="pano_protected">Навигация и ОК защищены</string>
+    <string name="pano_press">Нажмите кнопку</string>
+    <string name="pano_which_button">Кнопка приложения, цветная или F1–F12</string>
+    <string name="pano_intercept_1">Если экран не меняется, кнопку</string>
+    <string name="pano_intercept_2">может перехватывать Android.</string>
+    <string name="pano_branded">Фирменная кнопка и другие назначения</string>
+    <string name="pano_choose_gesture">Выберите жест для этой кнопки</string>
+    <string name="pano_only_gesture">Только этот жест</string>
+    <string name="pano_history">Показать историю запусков</string>
+    <string name="pano_reset_done">Назначение сброшено</string>
+    <string name="pano_saved">Сохранено</string>
+    <string name="pano_no_details">Карточка недоступна на этой прошивке</string>
+    <string name="pano_choose_action">ОК — выбрать действие</string>
+    <string name="pano_open">Открыть</string>
+    <string name="pano_switch">Перейти в приложение</string>
+    <string name="pano_stop">Остановить через Android</string>
+    <string name="pano_confirm_stop">Подтвердите в карточке</string>
+    <string name="pano_app_actions">Действия с выбранным приложением</string>
+    <string name="pano_empty">Пока пусто</string>
+    <string name="pano_open_home">Запустите приложение с главной</string>
+    <string name="pano_recent_hint">Последние запуски из «Панорамы» · до 12</string>
+    <string name="pano_launch_failed">Не удалось открыть приложение. Проверьте, установлено ли оно.</string>
+    <string-array name="pano_places">
+        <item>Швейцарские Альпы</item>
+        <item>Пустыня Атакама</item>
+        <item>Побережье</item>
+        <item>Изумрудное озеро</item>
+        <item>Пиренеи</item>
+        <item>Горная река</item>
+        <item>Гора Бейкер</item>
+        <item>Перевал Шрайн</item>
+        <item>Патагония</item>
+        <item>Озеро Пеоэ</item>
+        <item>Ледник Грей</item>
+        <item>Мраморные пещеры</item>
+    </string-array>
+    <string-array name="pano_styles">
+        <item>По умолчанию</item>
+        <item>Значок приложения</item>
+        <item>Первая буква</item>
+    </string-array>
+    <string-array name="pano_gestures">
+        <item>Короткое</item>
+        <item>Долгое</item>
+        <item>Двойное</item>
+    </string-array>
+    <string-array name="pano_gesture_actions">
+        <item>Короткое</item>
+        <item>Долгое · от 0,5 с</item>
+        <item>Двойное · до 0,3 с</item>
+    </string-array>
+    <string name="pano_uninstall">Удалить приложение</string>
+    <string name="pano_uninstall_hint">Удаление с устройства</string>
+    <string name="pano_keep_app">Оставить приложение</string>
+    <string name="pano_continue_uninstall">Продолжить удаление</string>
+    <string name="pano_android_confirm">Подтверждение в Android</string>
+    <string name="pano_uninstall_warning">Удалить приложение и его локальные данные?</string>
+</resources>

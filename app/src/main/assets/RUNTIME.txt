@@ -1,0 +1,11 @@
+PanoramaTV 1.0.0 · Home and Preview
+Resolved release runtime libraries, including transitive artifacts.
+These libraries declare Apache License 2.0. See Apache-2.0.txt.
+Individual components may be removed by resource or code shrinking.
+
+androidx.annotation:annotation-jvm:1.8.1
+androidx.exifinterface:exifinterface:1.4.2
+org.jetbrains.kotlin:kotlin-stdlib-common:1.7.10
+org.jetbrains.kotlin:kotlin-stdlib:1.7.10
+org.jetbrains:annotations:13.0
+org.jspecify:jspecify:1.0.0

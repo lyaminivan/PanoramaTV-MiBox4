@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Follow Saver.GRID order. Scene IDs are stored separately. -->
+    <string-array name="pano_saver_titles">
+        <item>Places</item>
+        <item>By calendar</item>
+        <item>Spring</item>
+        <item>Summer</item>
+        <item>Autumn</item>
+        <item>Winter</item>
+        <item>New Year</item>
+        <item>Koi pond</item>
+        <item>Solar system</item>
+        <item>Winter cabin</item>
+    </string-array>
+    <string-array name="pano_saver_orders">
+        <item>Shuffle</item>
+        <item>In order</item>
+        <item>Single photo</item>
+    </string-array>
+    <string-array name="pano_saver_descriptions">
+        <item>Ripples and koi</item>
+        <item>Planets and the night sky</item>
+        <item>Falling snow and festive lights</item>
+    </string-array>
+    <string name="pano_saver_never">Never</string>
+    <string name="pano_saver_minutes">%1$d min</string>
+    <string name="pano_saver_seconds">%1$d s</string>
+    <string name="pano_saver_heading">"Panorama   /   Screensavers"</string>
+    <string name="pano_saver_on">On</string>
+    <string name="pano_saver_off">Off</string>
+    <string name="pano_saver_watch">"▶   Preview"</string>
+    <string name="pano_saver_default_selected">"✓   Current default"</string>
+    <string name="pano_saver_default_select">Set as default</string>
+    <string name="pano_saver_order">Order</string>
+    <string name="pano_saver_photo">Photo</string>
+    <string name="pano_saver_interval">Change photo every</string>
+    <string name="pano_saver_motion">Slow zoom</string>
+    <string name="pano_saver_captions">Captions</string>
+    <string name="pano_saver_online">Online photos</string>
+    <string name="pano_saver_option">"%1$s     ‹  %2$s  ›"</string>
+    <string name="pano_saver_now">Now · %1$s</string>
+    <string name="pano_saver_single">Single photo</string>
+    <string name="pano_saver_wikimedia">Nature and architecture · Wikimedia</string>
+    <plurals name="pano_saver_slides">
+        <item quantity="one">%1$d photo · Slideshow</item>
+        <item quantity="other">%1$d photos · Slideshow</item>
+    </plurals>
+    <string name="pano_saver_default_label">"Default  ·  %1$s"</string>
+    <string name="pano_saver_automatic">AUTOMATIC</string>
+    <string name="pano_saver_collection">PHOTO COLLECTION</string>
+    <string name="pano_saver_seasons">SEASONS</string>
+    <string name="pano_saver_holiday">HOLIDAY</string>
+    <string name="pano_saver_live">LIVE SCREENSAVER</string>
+    <string name="pano_saver_choose_hint">"Arrows — select a tile      ·      OK — open menu      ·      Back — exit"</string>
+    <string name="pano_saver_online_hint">"Wikimedia · Daily updates · Up to 24 photos, 48 MB   ← →"</string>
+    <string name="pano_saver_edit_hint">"↑ ↓   Select      ·      ← →   Change      ·      OK   Confirm      ·      Back   Return to tiles"</string>
+    <string name="pano_saver_chosen">Default screensaver · %1$s</string>
+    <string name="pano_saver_credit">%1$s · %2$s · Wikimedia Commons</string>
+    <string name="pano_saver_source">%1$s · Cropped to 16∶9\n%2$s\n%3$s\nText abridged · Wikipedia contributors · CC BY-SA 4.0\n%4$s · %5$s</string>
+    <string name="pano_saver_region">"—   %1$s"</string>
+
+    <!-- Both lists use the file order 0-0 through 3-2, then 4-0 through 4-6. -->
+    <string-array name="pano_saver_photos">
+        <item>Pryor’s Wood</item>
+        <item>Roruper Holz</item>
+        <item>Lierneux</item>
+        <item>Coastal lagoon</item>
+        <item>Kuang Si Falls</item>
+        <item>Stockholm</item>
+        <item>Loch Tummel</item>
+        <item>Lake Ossiach</item>
+        <item>Autumn valley</item>
+        <item>Karula</item>
+        <item>Schwäbisch Hall</item>
+        <item>Stockholm</item>
+        <item>Québec</item>
+        <item>Under the Christmas tree</item>
+        <item>Marina Bay</item>
+        <item>Tallinn</item>
+        <item>Melbourne</item>
+        <item>Dresden</item>
+        <item>Buffalo</item>
+    </string-array>
+    <string-array name="pano_saver_regions">
+        <item>England</item>
+        <item>Germany</item>
+        <item>Belgium</item>
+        <item>Summer</item>
+        <item>Laos</item>
+        <item>Sweden</item>
+        <item>Scotland</item>
+        <item>Austria</item>
+        <item>Autumn</item>
+        <item>Estonia</item>
+        <item>Germany</item>
+        <item>Sweden</item>
+        <item>Canada</item>
+        <item>New Year</item>
+        <item>Singapore</item>
+        <item>Estonia</item>
+        <item>Australia</item>
+        <item>Germany</item>
+        <item>USA</item>
+    </string-array>
+
+    <!-- Labels drawn on the canvas in the pond and solar system scenes. -->
+    <string name="pano_saver_inhale">Breathe in</string>
+    <string name="pano_saver_exhale">Breathe out</string>
+    <string name="pano_saver_evening">Evening sky</string>
+    <string name="pano_saver_night">Night sky</string>
+    <string-array name="pano_saver_planets">
+        <item>Mercury</item>
+        <item>Venus</item>
+        <item>Earth</item>
+        <item>Mars</item>
+        <item>Jupiter</item>
+        <item>Saturn</item>
+        <item>Uranus</item>
+        <item>Neptune</item>
+    </string-array>
+    <string-array name="pano_saver_phases">
+        <item>New moon</item>
+        <item>Waxing crescent</item>
+        <item>First quarter</item>
+        <item>Waxing gibbous</item>
+        <item>Full moon</item>
+        <item>Waning gibbous</item>
+        <item>Last quarter</item>
+        <item>Waning crescent</item>
+    </string-array>
+    <string-array name="pano_saver_directions">
+        <item>N</item>
+        <item>NE</item>
+        <item>E</item>
+        <item>SE</item>
+        <item>S</item>
+        <item>SW</item>
+        <item>W</item>
+        <item>NW</item>
+    </string-array>
+    <!-- Indexed by Stars.SKY. The final two groups have no constellation labels. -->
+    <string-array name="pano_saver_constellations">
+        <item>Ursa Major</item>
+        <item>Ursa Minor</item>
+        <item>Cassiopeia</item>
+        <item>Cepheus</item>
+        <item>Cygnus</item>
+        <item>Lyra</item>
+        <item>Aquila</item>
+        <item>Orion</item>
+        <item>Taurus</item>
+        <item>Pleiades</item>
+        <item>Auriga</item>
+        <item>Gemini</item>
+        <item>Canis Major</item>
+        <item>Canis Minor</item>
+        <item>Leo</item>
+        <item>Virgo</item>
+        <item>Boötes</item>
+        <item>Corona Borealis</item>
+        <item>Scorpius</item>
+        <item>Sagittarius</item>
+        <item>Pegasus</item>
+        <item>Andromeda</item>
+        <item>Perseus</item>
+        <item>Aries</item>
+        <item>Hercules</item>
+        <item>Ophiuchus</item>
+        <item>Draco</item>
+        <item>Delphinus</item>
+        <item>Corvus</item>
+        <item>Libra</item>
+        <item>Capricornus</item>
+        <item>Aquarius</item>
+        <item>Lepus</item>
+        <item>Crux</item>
+    </string-array>
+</resources>

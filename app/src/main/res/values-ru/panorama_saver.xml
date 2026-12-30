@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Follow Saver.GRID order. Scene IDs are stored separately. -->
+    <string-array name="pano_saver_titles">
+        <item>Места</item>
+        <item>По календарю</item>
+        <item>Весна</item>
+        <item>Лето</item>
+        <item>Осень</item>
+        <item>Зима</item>
+        <item>Новый год</item>
+        <item>Пруд с карпами</item>
+        <item>Солнечная система</item>
+        <item>Зимний домик</item>
+    </string-array>
+    <string-array name="pano_saver_orders">
+        <item>Случайно</item>
+        <item>По порядку</item>
+        <item>Одно фото</item>
+    </string-array>
+    <string-array name="pano_saver_descriptions">
+        <item>Рябь на воде и карпы кои</item>
+        <item>Планеты и ночное небо</item>
+        <item>Снег за окном и огни гирлянды</item>
+    </string-array>
+    <string name="pano_saver_never">Никогда</string>
+    <string name="pano_saver_minutes">%1$d мин</string>
+    <string name="pano_saver_seconds">%1$d с</string>
+    <string name="pano_saver_heading">"Панорама   /   Заставки"</string>
+    <string name="pano_saver_on">Вкл.</string>
+    <string name="pano_saver_off">Выкл.</string>
+    <string name="pano_saver_watch">"▶   Смотреть"</string>
+    <string name="pano_saver_default_selected">"✓   Выбрано по умолчанию"</string>
+    <string name="pano_saver_default_select">Выбрать по умолчанию</string>
+    <string name="pano_saver_order">Порядок</string>
+    <string name="pano_saver_photo">Фото</string>
+    <string name="pano_saver_interval">Смена фото</string>
+    <string name="pano_saver_motion">Плавное движение</string>
+    <string name="pano_saver_captions">Подписи</string>
+    <string name="pano_saver_online">Фото из сети</string>
+    <string name="pano_saver_option">"%1$s     ‹  %2$s  ›"</string>
+    <string name="pano_saver_now">Сейчас · %1$s</string>
+    <string name="pano_saver_single">Одна фотография</string>
+    <string name="pano_saver_wikimedia">Природа и архитектура · Wikimedia</string>
+    <plurals name="pano_saver_slides">
+        <item quantity="one">%1$d фотография · Слайд-шоу</item>
+        <item quantity="few">%1$d фотографии · Слайд-шоу</item>
+        <item quantity="many">%1$d фотографий · Слайд-шоу</item>
+        <item quantity="other">%1$d фотографии · Слайд-шоу</item>
+    </plurals>
+    <string name="pano_saver_default_label">"По умолчанию  ·  %1$s"</string>
+    <string name="pano_saver_automatic">АВТОМАТИЧЕСКИ</string>
+    <string name="pano_saver_collection">ФОТОКОЛЛЕКЦИЯ</string>
+    <string name="pano_saver_seasons">ВРЕМЕНА ГОДА</string>
+    <string name="pano_saver_holiday">ПРАЗДНИК</string>
+    <string name="pano_saver_live">ЖИВАЯ ЗАСТАВКА</string>
+    <string name="pano_saver_choose_hint">"Стрелки — выбрать плитку      ·      ОК — открыть меню      ·      Назад — выйти"</string>
+    <string name="pano_saver_online_hint">"Wikimedia · Обновление раз в сутки · До 24 фото, 48 МБ   ← →"</string>
+    <string name="pano_saver_edit_hint">"↑ ↓   Пункт      ·      ← →   Изменить      ·      ОК   Подтвердить      ·      Назад   К плиткам"</string>
+    <string name="pano_saver_chosen">Заставка выбрана · %1$s</string>
+    <string name="pano_saver_credit">%1$s · %2$s · Wikimedia Commons</string>
+    <string name="pano_saver_source">%1$s · Кадрирование 16∶9\n%2$s\n%3$s\nТекст сокращён · Участники Википедии · CC BY-SA 4.0\n%4$s · %5$s</string>
+    <string name="pano_saver_region">"—   %1$s"</string>
+
+    <!-- Both lists use the file order 0-0 through 3-2, then 4-0 through 4-6. -->
+    <string-array name="pano_saver_photos">
+        <item>Лес Прайорс-Вуд</item>
+        <item>Рорупер-Хольц</item>
+        <item>Льернё</item>
+        <item>Прибрежная лагуна</item>
+        <item>Водопад Куанг-Си</item>
+        <item>Стокгольм</item>
+        <item>Лох-Таммел</item>
+        <item>Озеро Оссиахер-Зе</item>
+        <item>Осенняя долина</item>
+        <item>Карула</item>
+        <item>Швебиш-Халль</item>
+        <item>Стокгольм</item>
+        <item>Квебек</item>
+        <item>Под ёлкой</item>
+        <item>Марина-Бэй</item>
+        <item>Таллин</item>
+        <item>Мельбурн</item>
+        <item>Дрезден</item>
+        <item>Буффало</item>
+    </string-array>
+    <string-array name="pano_saver_regions">
+        <item>Англия</item>
+        <item>Германия</item>
+        <item>Бельгия</item>
+        <item>Лето</item>
+        <item>Лаос</item>
+        <item>Швеция</item>
+        <item>Шотландия</item>
+        <item>Австрия</item>
+        <item>Осень</item>
+        <item>Эстония</item>
+        <item>Германия</item>
+        <item>Швеция</item>
+        <item>Канада</item>
+        <item>Новый год</item>
+        <item>Сингапур</item>
+        <item>Эстония</item>
+        <item>Австралия</item>
+        <item>Германия</item>
+        <item>США</item>
+    </string-array>
+
+    <!-- Labels drawn on the canvas in the pond and solar system scenes. -->
+    <string name="pano_saver_inhale">Вдох</string>
+    <string name="pano_saver_exhale">Выдох</string>
+    <string name="pano_saver_evening">Вечернее небо</string>
+    <string name="pano_saver_night">Ночное небо</string>
+    <string-array name="pano_saver_planets">
+        <item>Меркурий</item>
+        <item>Венера</item>
+        <item>Земля</item>
+        <item>Марс</item>
+        <item>Юпитер</item>
+        <item>Сатурн</item>
+        <item>Уран</item>
+        <item>Нептун</item>
+    </string-array>
+    <string-array name="pano_saver_phases">
+        <item>Новолуние</item>
+        <item>Растущий серп</item>
+        <item>Первая четверть</item>
+        <item>Растущая Луна</item>
+        <item>Полнолуние</item>
+        <item>Убывающая Луна</item>
+        <item>Последняя четверть</item>
+        <item>Старый месяц</item>
+    </string-array>
+    <string-array name="pano_saver_directions">
+        <item>С</item>
+        <item>СВ</item>
+        <item>В</item>
+        <item>ЮВ</item>
+        <item>Ю</item>
+        <item>ЮЗ</item>
+        <item>З</item>
+        <item>СЗ</item>
+    </string-array>
+    <!-- Indexed by Stars.SKY. The final two groups have no constellation labels. -->
+    <string-array name="pano_saver_constellations">
+        <item>Большая Медведица</item>
+        <item>Малая Медведица</item>
+        <item>Кассиопея</item>
+        <item>Цефей</item>
+        <item>Лебедь</item>
+        <item>Лира</item>
+        <item>Орёл</item>
+        <item>Орион</item>
+        <item>Телец</item>
+        <item>Плеяды</item>
+        <item>Возничий</item>
+        <item>Близнецы</item>
+        <item>Большой Пёс</item>
+        <item>Малый Пёс</item>
+        <item>Лев</item>
+        <item>Дева</item>
+        <item>Волопас</item>
+        <item>Северная Корона</item>
+        <item>Скорпион</item>
+        <item>Стрелец</item>
+        <item>Пегас</item>
+        <item>Андромеда</item>
+        <item>Персей</item>
+        <item>Овен</item>
+        <item>Геркулес</item>
+        <item>Змееносец</item>
+        <item>Дракон</item>
+        <item>Дельфин</item>
+        <item>Ворон</item>
+        <item>Весы</item>
+        <item>Козерог</item>
+        <item>Водолей</item>
+        <item>Заяц</item>
+        <item>Южный Крест</item>
+    </string-array>
+</resources>

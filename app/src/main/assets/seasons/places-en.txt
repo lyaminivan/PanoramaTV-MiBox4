@@ -1,0 +1,24 @@
+France|World Heritage Sites in France
+United States|National parks of the United States
+Japan|World Heritage Sites in Japan
+Italy|World Heritage Sites in Italy
+Iceland|Waterfalls of Iceland
+Germany|Castles in Bavaria
+Canada|National parks of Canada
+Croatia|National parks of Croatia
+Russia|World Heritage Sites in Russia
+Switzerland|Lakes of Switzerland
+China|World Heritage Sites in China
+Norway|Fjords of Norway
+Portugal|World Heritage Sites in Portugal
+Australia|World Heritage Sites in Australia
+Spain|World Heritage Sites in Spain
+New Zealand|National parks of New Zealand
+Chile|National parks of Chile
+Greece|World Heritage Sites in Greece
+India|World Heritage Sites in India
+Argentina|National parks of Argentina
+United Kingdom|Castles in Scotland
+Turkey|World Heritage Sites in Turkey
+Peru|World Heritage Sites in Peru
+Slovenia|Lakes of Slovenia

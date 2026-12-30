@@ -1,0 +1,142 @@
+<resources>
+    <string name="pano_date">EEEE, MMMM d</string>
+    <string name="pano_watch">Watch · %1$s</string>
+    <string name="pano_language">Language</string>
+    <string name="pano_language_hint">Applies only to Panorama</string>
+    <string name="pano_follow_tv">Follow TV language</string>
+    <string name="pano_russian">Русский</string>
+    <string name="pano_english">English</string>
+    <string name="pano_row">Row %1$d</string>
+    <string name="pano_position">"%1$s   ·   Slot %2$d"</string>
+    <string name="pano_choose_position">"↑ ↓   %1$d of %2$d      ·      OK to select"</string>
+    <string name="pano_more_rows">"Row %1$d of %2$d    ↓  More apps"</string>
+    <string name="pano_last_row">"Row %1$d of %2$d    ·    Back to collapse"</string>
+    <string name="pano_more_apps">"⌄  More apps"</string>
+    <string name="pano_hold_ok">Hold OK to customize</string>
+    <string name="pano_count">%1$d of %2$d</string>
+    <string name="pano_list_position">"%1$d of %2$d     ·     Back to return"</string>
+    <string name="pano_wallpaper_title">Background · %1$s</string>
+    <string name="pano_press_to_save">%1$s press · OK to save</string>
+    <string name="pano_key_prefix">Button</string>
+    <string name="pano_network">Network</string>
+    <string name="pano_control">Control Center</string>
+    <string name="pano_tile_editor">Edit tile</string>
+    <string name="pano_background">Choose background</string>
+    <string name="pano_icon">Change icon</string>
+    <string name="pano_swap">Swap tiles</string>
+    <string name="pano_pin">Add to favorites</string>
+    <string name="pano_replace">Replace in favorites</string>
+    <string name="pano_another_tile">Choose another tile</string>
+    <string name="pano_top_row">Move to the top row</string>
+    <string name="pano_choose_below">Choose an app below</string>
+    <string name="pano_close">Back to close</string>
+    <string name="pano_favorites">Favorites</string>
+    <string name="pano_selected">"✓  Selected"</string>
+    <string name="pano_back">Back</string>
+    <string name="pano_saver">Screensaver</string>
+    <string name="pano_gallery">Screensaver gallery</string>
+    <string name="pano_start_after">Start after</string>
+    <string name="pano_preview">Preview</string>
+    <string name="pano_accessories">Remotes &amp; accessories</string>
+    <string name="pano_add_device">Add a device</string>
+    <string name="pano_bluetooth_search">Scan for Bluetooth devices</string>
+    <string name="pano_connected">Connected devices</string>
+    <string name="pano_via_android">In Android settings</string>
+    <string name="pano_settings_tip">In Android settings, open</string>
+    <string name="pano_remotes_tip">Remotes &amp; accessories</string>
+    <string name="pano_remotes_toast">Open Remotes &amp; accessories in Settings</string>
+    <string name="pano_apps">Apps</string>
+    <string name="pano_settings">Settings</string>
+    <string name="pano_buttons">Remote buttons</string>
+    <string name="pano_recent">Recent apps</string>
+    <string name="pano_network_settings">Network settings</string>
+    <string name="pano_bluetooth">Pair via Bluetooth</string>
+    <string name="pano_app_list">App list</string>
+    <string name="pano_all_settings">All Android settings</string>
+    <string name="pano_gestures_hint">Actions and gestures</string>
+    <string name="pano_hold_menu">Hold Menu</string>
+    <string name="pano_no_tiles">No other tiles available</string>
+    <string name="pano_no_section">This section is unavailable on this TV</string>
+    <string name="pano_default">Default</string>
+    <string name="pano_ok_back">"OK to select     ·     Back to cancel"</string>
+    <string name="pano_all_apps">All apps</string>
+    <string name="pano_red">Red</string>
+    <string name="pano_green">Green</string>
+    <string name="pano_blue">Blue</string>
+    <string name="pano_yellow">Yellow</string>
+    <string name="pano_unassigned">Unassigned</string>
+    <string name="pano_reset_action">Reset action</string>
+    <string name="pano_disable_link">Stop opening the link</string>
+    <string name="pano_open_here">Open in Panorama</string>
+    <string name="pano_netflix">Netflix button</string>
+    <string name="pano_single">Single press · Choose an action</string>
+    <string name="pano_save">Save</string>
+    <string name="pano_cancel">Cancel</string>
+    <string name="pano_back_to_choices">Back to actions</string>
+    <string name="pano_netflix_hint">Open with the button or link</string>
+    <string name="pano_link_from">This also applies when you open</string>
+    <string name="pano_link_other">from another app.</string>
+    <string name="pano_action_failed">Could not change the action</string>
+    <string name="pano_netflix_reset">Netflix action reset</string>
+    <string name="pano_unavailable">App unavailable</string>
+    <string name="pano_learn">Map a button</string>
+    <string name="pano_learn_home">Learn a button on Home</string>
+    <string name="pano_cancel_learning">Cancel setup</string>
+    <string name="pano_protected">Navigation and OK are protected</string>
+    <string name="pano_press">Press a button</string>
+    <string name="pano_which_button">App, color or F1–F12 button</string>
+    <string name="pano_intercept_1">If nothing happens, Android may</string>
+    <string name="pano_intercept_2">be handling this button.</string>
+    <string name="pano_branded">App buttons and shortcuts</string>
+    <string name="pano_choose_gesture">Choose a gesture for this button</string>
+    <string name="pano_only_gesture">Only this gesture</string>
+    <string name="pano_history">Show launch history</string>
+    <string name="pano_reset_done">Action reset</string>
+    <string name="pano_saved">Saved</string>
+    <string name="pano_no_details">App info is unavailable on this TV</string>
+    <string name="pano_choose_action">OK to choose an action</string>
+    <string name="pano_open">Open</string>
+    <string name="pano_switch">Switch to this app</string>
+    <string name="pano_stop">Stop via Android</string>
+    <string name="pano_confirm_stop">Confirm in App info</string>
+    <string name="pano_app_actions">Actions for this app</string>
+    <string name="pano_empty">Nothing here yet</string>
+    <string name="pano_open_home">Launch an app from Home</string>
+    <string name="pano_recent_hint">Up to 12 apps opened from Panorama</string>
+    <string name="pano_launch_failed">Could not open this app. Check that it is installed.</string>
+    <string-array name="pano_places">
+        <item>Swiss Alps</item>
+        <item>Atacama Desert</item>
+        <item>Coast</item>
+        <item>Emerald Lake</item>
+        <item>Pyrenees</item>
+        <item>Mountain River</item>
+        <item>Mount Baker</item>
+        <item>Shrine Pass</item>
+        <item>Patagonia</item>
+        <item>Lake Pehoé</item>
+        <item>Grey Glacier</item>
+        <item>Marble Caves</item>
+    </string-array>
+    <string-array name="pano_styles">
+        <item>Default</item>
+        <item>App icon</item>
+        <item>First letter</item>
+    </string-array>
+    <string-array name="pano_gestures">
+        <item>Short</item>
+        <item>Long</item>
+        <item>Double</item>
+    </string-array>
+    <string-array name="pano_gesture_actions">
+        <item>Short press</item>
+        <item>Long press · 0.5 s or more</item>
+        <item>Double press · within 0.3 s</item>
+    </string-array>
+    <string name="pano_uninstall">Uninstall app</string>
+    <string name="pano_uninstall_hint">Remove from this device</string>
+    <string name="pano_keep_app">Keep the app</string>
+    <string name="pano_continue_uninstall">Continue uninstall</string>
+    <string name="pano_android_confirm">Confirm in Android</string>
+    <string name="pano_uninstall_warning">Uninstall this app and delete its local data?</string>
+</resources>

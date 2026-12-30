@@ -1,0 +1,28 @@
+PanoramaTV — Mi Box 4
+Credits for the adapted Android TV launcher and its screensavers
+
+CleanYourTV by Gathin and contributors (MIT). See CleanYourTV-LICENSE.txt.
+https://github.com/Gathin23/cleanyourtv/tree/bd19f087e7cad689bceea9c2f1d95c7c92c11d82
+Photo Screensaver by JorickGU, Photo Prints by shivamsingh262.
+Netflix link handler adapted from EnnaKenT. Koi Pond by nottoobright.
+
+Orrery by magicdude4eva. See Orrery-LICENSE.txt.
+https://github.com/magicdude4eva/CleanyourTV-TCL-65Q7D-Pro/tree/05b6cfef2948733500ee2e5eea4f274f0a891992/addons/orrery
+Constellation names moved to Android resources. Star positions and lines retained.
+Time zones mirror the public-domain IANA zone.tab coordinates rounded to 0.1 degrees.
+https://data.iana.org/time-zones/tzdb/zone.tab
+Planetary elements from JPL Solar System Dynamics.
+https://ssd.jpl.nasa.gov/planets/approx_pos.html
+
+Winter Cabin by TylerBuza. See WinterCabin-LICENSE.txt.
+https://github.com/TylerBuza/winter-cabin-tv/tree/cdd208b06feb36646da5676a9dee7392f7058ef1
+
+Apps, Settings and Wi-Fi icons from Google Material Icons via CleanYourTV.
+Adapted to white 22 dp Android vectors. See Apache-2.0.txt.
+https://github.com/google/material-design-icons/tree/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7
+
+Home and Preview TV banners use Linford Miles' CC0 photograph
+"Where the mountains meet the sky". Cropped, resized, darkened and overlaid
+with a localized title and a badge for Preview.
+See COMMONS.txt for photographers, source links, modifications and licenses.
+See seasons/sources.txt for seasonal artwork and RUNTIME.txt for libraries.
