@@ -18,7 +18,7 @@
 
 **Choose the button by name in the menu.** Netflix and Prime Video each have their own entry. Only press the physical button when you are ready to test. “Map a button” is for [other keys](#spare).
 
-The screenshots show build 1. On a compatible Mi Box, build 2 adds **Prime Video** below Netflix.
+The screenshot below shows the build 2 menu for a compatible Mi Box. [See the Prime Video setup screens](GALLERY-EN.md#prime).
 
 <a name="netflix"></a>
 

@@ -2,9 +2,21 @@
 
 [Панорама](../README.md) · [English](../README-EN.md) · [Лицензии проекта · Project notices](../THIRD_PARTY.md)
 
-Иллюстрации сделаны в локальных тестах PanoramaTV 1.0.0 с демонстрационной раскладкой. Снимки меню пульта и перехода к mpv получены на коде 234fc80. Штатный экран Android TV показан схемой, без личных рекомендаций и профиля. Ролики собраны из этих экранов с подписями и переходами. Плитки первого ряда иллюстрируют запуск сторонних приложений. Во втором ряду использованы условные значки и системная плитка настроек.
+[Как я настроил свою Mi Box 4](GALLERY.md) · [How I set up my Mi Box 4](GALLERY-EN.md)
 
-The screenshots were rendered in local tests of PanoramaTV 1.0.0 with sample apps. The remote settings and mpv selection use revision 234fc80. The stock Android TV layout is a diagram without a personal profile or actual recommendations. The videos combine these screens with captions and transitions. The first row illustrates third-party apps. The second row uses sample icons and the settings tile.
+**Снимки с приставки.** Четыре кадра в конце галереи и два из них на главной странице сняты на Xiaomi Mi Box 4 с Android TV 9, PI.3933, PanoramaTV 1.0.0, сборка 1. Это «Пруд с карпами», «Солнечная система», «Зимний домик» и Квебек в режиме «По календарю». Фото Квебека — Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. Ссылка на оригинал и условия ниже.
+
+**Device captures.** The last four images in the gallery, two of which also appear in the README, were captured on Xiaomi Mi Box 4 running Android TV 9, PI.3933, PanoramaTV 1.0.0 build 1. They show Koi pond, Solar system, Winter cabin and Québec in By calendar mode. Québec photo by Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. See the table below for the original and license.
+
+| Сцена · Scene | Автор · Credit | Условия · Notices |
+|---|---|---|
+| [Пруд с карпами · Koi pond](gallery/mibox-pond.png) | nottoobright | [CleanYourTV](../app/src/main/assets/CleanYourTV-LICENSE.txt) |
+| [Солнечная система · Solar system](gallery/mibox-orbit.png) | magicdude4eva | [Orrery](../app/src/main/assets/Orrery-LICENSE.txt) |
+| [Зимний домик · Winter cabin](gallery/mibox-cabin.png) | TylerBuza | [Winter Cabin](../app/src/main/assets/WinterCabin-LICENSE.txt) |
+
+**Демонстрационные экраны.** Остальные кадры галереи получены в локальных тестах PanoramaTV 1.0.0. Для новых снимков использован код сборки 2 (`8590c54`). В тесте воспроизведены параметры совместимой Mi Box и состояния разрешения на чтение журнала. Ранее снятые экраны, включая обучение кнопок и выбор mpv, сохранены из первой сборки. Плитки первого ряда иллюстрируют запуск сторонних приложений. Во втором ряду использованы условные значки и системная плитка настроек. Штатный экран Android TV в сравнении показан схемой. Ролики собраны из демонстрационных экранов с подписями и переходами.
+
+**Demo screens.** The other gallery images come from local tests of PanoramaTV 1.0.0. New captures use the build 2 source (`8590c54`) with simulated Mi Box properties and log permission states. Earlier shots, including button learning and the switch to mpv, are from build 1. The first row illustrates third-party apps. The second row uses sample icons and the settings tile. The comparison uses a diagram for stock Android TV. The videos combine demo screens with captions and transitions.
 
 ## Приложения · Apps
 

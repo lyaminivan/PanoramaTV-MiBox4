@@ -1,6 +1,6 @@
 # Mi Box 4 before and after setup
 
-[Русский](RESULTS.md) · [Overview](../README-EN.md) · [Install and restore](INSTALL-EN.md) · [Remote buttons](REMOTE-EN.md) · [Download PDF](media/PanoramaTV-MiBox4-EN.pdf)
+[Русский](RESULTS.md) · [Overview](../README-EN.md) · [Install and restore](INSTALL-EN.md) · [Remote buttons](REMOTE-EN.md) · [Gallery](GALLERY-EN.md) · [Download PDF](media/PanoramaTV-MiBox4-EN.pdf)
 
 **Open PanoramaTV to see your favorite apps.** Our Mi Box used to show rows of film picks and PatchWall suggestions below the apps. Now a mountain lake fills the screen. Move one tile from VLC to mpv and the lake gives way to an autumn forest.
 

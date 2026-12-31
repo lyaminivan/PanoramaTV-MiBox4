@@ -1,6 +1,6 @@
 ![PanoramaTV — Mi Box 4. Panorama over a mountain lake](docs/media/banner-en.jpg)
 
-[Русский](README.md) · [Start here](docs/INSTALL-EN.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
+[Русский](README.md) · [Start here](docs/INSTALL-EN.md) · [Gallery](docs/GALLERY-EN.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
 ## A lighter home screen for Mi Box 4
 
@@ -18,6 +18,18 @@ The launcher used **41.8 MiB less memory** in separate runs on the same Mi Box 4
 **[Start from scratch](docs/INSTALL-EN.md)** · [Download PanoramaTV 1.0.0, build 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
 ![First row on PanoramaTV](docs/media/home-en.jpg)
+
+## How I set up my Mi Box 4
+
+I wanted my favorite apps to be the first thing I saw when I turned on the TV. I put six tiles in the first row and chose a different background for each. When I put the remote down, the screen can turn into a koi pond or a snowy cabin.
+
+| Koi pond | Winter cabin |
+|---|---|
+| [![Koi pond on Mi Box 4](docs/gallery/mibox-pond.png)](docs/GALLERY-EN.md#device) | [![A snowy evening on Mi Box 4](docs/gallery/mibox-cabin.png)](docs/GALLERY-EN.md#device) |
+
+**[Browse all 40 screenshots](docs/GALLERY-EN.md)** · [My remote setup](docs/GALLERY-EN.md#remote) · [All screensavers](docs/GALLERY-EN.md#savers)
+
+I captured these two scenes on the box. The menus in the gallery use sample tiles.
 
 <a name="first-run"></a>
 

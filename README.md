@@ -1,6 +1,6 @@
 ![PanoramaTV — Mi Box 4. Панорама на фоне горы у озера](docs/media/banner-ru.jpg)
 
-[English](README-EN.md) · [Установка с нуля](docs/INSTALL.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md) · [Обратная связь](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
+[English](README-EN.md) · [Установка с нуля](docs/INSTALL.md) · [Галерея](docs/GALLERY.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md) · [Обратная связь](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
 ## Главный экран для Mi Box 4
 
@@ -18,6 +18,18 @@
 **[Начать с нуля](docs/INSTALL.md)** · [Скачать PanoramaTV 1.0.0, сборка 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [Обзор в PDF](docs/media/PanoramaTV-MiBox4.pdf)
 
 ![Первый ряд на экране PanoramaTV](docs/media/home-ru.jpg)
+
+## Как я настроил свою Mi Box 4
+
+Я хотел видеть любимые приложения сразу после включения телевизора. В первый ряд поставил шесть плиток, для каждой выбрал свой фон. А когда откладываю пульт, на экране могут появиться карпы или заснеженный домик.
+
+| Пруд с карпами | Зимний домик |
+|---|---|
+| [![Карпы в пруду на Mi Box 4](docs/gallery/mibox-pond.png)](docs/GALLERY.md#device) | [![Вечер в зимнем домике на Mi Box 4](docs/gallery/mibox-cabin.png)](docs/GALLERY.md#device) |
+
+**[Посмотреть все 40 снимков](docs/GALLERY.md)** · [Как я настроил пульт](docs/GALLERY.md#remote) · [Все заставки](docs/GALLERY.md#savers)
+
+Эти два кадра я снял на приставке. В меню галереи использовал демонстрационные плитки.
 
 <a name="first-run"></a>
 

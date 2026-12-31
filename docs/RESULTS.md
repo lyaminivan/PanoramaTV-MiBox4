@@ -1,6 +1,6 @@
 # Mi Box 4 до и после настройки
 
-[English](RESULTS-EN.md) · [На главную](../README.md) · [Установка и возврат](INSTALL.md) · [Кнопки пульта](REMOTE.md) · [Скачать PDF](media/PanoramaTV-MiBox4.pdf)
+[English](RESULTS-EN.md) · [На главную](../README.md) · [Установка и возврат](INSTALL.md) · [Кнопки пульта](REMOTE.md) · [Галерея](GALLERY.md) · [Скачать PDF](media/PanoramaTV-MiBox4.pdf)
 
 **Открываете PanoramaTV и сразу видите любимые приложения.** На нашей приставке под ними раньше шли рекомендации Google и подборки PatchWall. В PanoramaTV за плитками видно горное озеро. В примере ниже достаточно перейти с VLC на mpv, чтобы озеро сменилось осенним лесом.
 
