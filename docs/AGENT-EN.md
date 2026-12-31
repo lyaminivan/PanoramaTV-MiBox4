@@ -2,10 +2,13 @@
 
 [Русский](AGENT.md) · [Overview](../README-EN.md) · [Before and after](RESULTS-EN.md) · [Install and restore](INSTALL-EN.md)
 
-**Choose one task.** To try PanoramaTV, go straight to [installation](INSTALL-EN.md). You can do that without an agent.
+**First time here?** Follow the [five setup steps](INSTALL-EN.md). Download the APK and checksum file to one folder. Open the folder in Codex or another agent with terminal access, then send the entire [first-time setup text](Start-EN.txt) in a private chat. The agent asks before changing anything.
+
+Use one guide at a time. If you already started the full setup, stay in that chat. The separate preparation prompt below stops before installation.
 
 | Goal | Prompt to use |
 |---|---|
+| Connect, choose services, install and check Home | [Start from scratch](INSTALL-EN.md). You can keep Google and all five services. |
 | Check the box and optionally disable up to five background components | [Before installation](#prepare). The agent records how to restore the initial state, asks before each change, compares measurements and stops before installing the APK. |
 | Assign Netflix or a spare button | [Remote-only guide](REMOTE-EN.md#agent). No log access needed. |
 | Set up Prime Video or revoke log access | [Dedicated build 2 guide](#prime-agent). Requires supported firmware, a computer with ADB and your approval. |
@@ -50,11 +53,11 @@ The agent uses a tool called **ADB** to connect to the box. Even on the same Wi-
 4. **Watch the TV.** If a debugging prompt appears, approve only your own computer. Ask the agent to check the connection. Android 9 may require USB for the first connection. If the connection fails, stop. Never forward a port on your router.
 5. **When done**, restore developer options, USB debugging and network debugging to their previous settings, even if the connection failed. Disconnecting the agent can leave debugging enabled on the box.
 
-[Back to Prime Video](#prime-agent) · [Go to preparation](#prepare) · [About ADB](https://developer.android.com/tools/adb)
+[Back to setup](INSTALL-EN.md#connect) · [Back to Prime Video](#prime-agent) · [Go to preparation](#prepare) · [About ADB](https://developer.android.com/tools/adb)
 
 <a name="prepare"></a>
 
-## Before installation · check the box with an agent
+## Only check the box before installation
 
 This is optional. To repeat our measurements on Mi Box 4 with Android TV 9 and PI.3933, follow these steps.
 
@@ -198,6 +201,6 @@ Disconnecting the client alone does not close network access.
 End the task here. Do not install an APK or change the launcher.
 ```
 
-[Next step · Verify and install the APK](INSTALL-EN.md)
+[Next step · Install from USB without repeating preparation](INSTALL-EN.md#manual)
 
 [ADB](https://developer.android.com/tools/adb) · [Android 9 package commands](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-9.0.0_r1/services/core/java/com/android/server/pm/PackageManagerShellCommand.java#L199) · [Package states](https://developer.android.com/reference/android/content/pm/PackageManager#COMPONENT_ENABLED_STATE_DISABLED_USER)

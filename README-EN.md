@@ -1,20 +1,39 @@
 ![PanoramaTV — Mi Box 4. Panorama over a mountain lake](docs/media/banner-en.jpg)
 
-[Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [Agent guides](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
+[Русский](README.md) · [Start here](docs/INSTALL-EN.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-**PanoramaTV 1.0.0 · Build 2** is a launcher for Xiaomi Mi Box 4 running Android TV 9. We tested it on firmware PI.3933.
+## Same Mi Box 4. A home screen that flies
 
-**First visit?** [Install and try PanoramaTV](docs/INSTALL-EN.md) · [Download the APK and checksums](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
+We built **PanoramaTV** to make browsing apps feel smooth even on a box with limited memory. Open PanoramaTV to see six favorites. Move one tile over and the mountain lake gives way to an autumn forest. No ads or recommendation rows on the home screen.
 
-Install `PanoramaTV-1.0.0.apk` and open PanoramaTV from Apps. You can keep your current home screen, remote shortcuts and background services as they are.
+**In our test, PanoramaTV used nearly 40 MiB less RAM than the Google launcher.** The difference stood out when moving between tiles. A typical frame took 6 milliseconds to render instead of 17.
 
-## Your favorite apps, one press away
+| What we measured | Google | PanoramaTV · build 1 | Change |
+|---|---:|---:|---:|
+| Launcher memory | 63.1 MiB | **23.2 MiB** | **−63%** |
+| Frame time while moving between tiles | 17 ms | **6 ms** | **−65%** |
 
-Open PanoramaTV to see six favorite apps against a mountain lake. Move to the next tile and autumn trees fill the screen. Press <kbd>Down</kbd> for the rest. No ads or recommendation rows on the PanoramaTV launcher.
+These are medians from the same box on different days. After a reboot, PanoramaTV used **19.9 MiB** and frame time stayed at **6 ms**. We have not repeated these measurements on build 2 or measured video startup time. [How we calculated the figures](docs/RESULTS-EN.md#performance).
+
+**[Start from scratch](docs/INSTALL-EN.md)** · [Download PanoramaTV 1.0.0, build 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
 ![First row on PanoramaTV](docs/media/home-en.jpg)
 
-If Android asks you to choose a home screen, keep your current one for now. You can then press <kbd>Back</kbd> on the first row to leave PanoramaTV.
+<a name="first-run"></a>
+
+## From first connection to the Home button
+
+For Mi Box 4 running Android TV 9 with firmware PI.3933. Have your computer, remote and home Wi-Fi ready. The agent runs commands for you and asks before each change.
+
+1. **Download two files.** Open **Assets** in [Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases). Save `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt` in the same folder.
+2. **Connect your box.** Put your computer and Mi Box on the same Wi-Fi network. Open Codex or another agent with terminal access on your computer. [Copy the full first-time setup instructions](docs/Start-EN.txt) into a new private chat. Add the folder location and send the message. [How to approve the connection on your TV](docs/INSTALL-EN.md#connect).
+3. **Choose what to keep.** The agent saves a recovery plan, then asks about five background services one by one. Use PatchWall or Xiaomi channels? Keep them on. [You can skip all five changes](docs/INSTALL-EN.md#services).
+4. **Try PanoramaTV.** Once the agent verifies the file, approve installation. Keep your current home screen for now. Open PanoramaTV from Apps, browse the tiles and launch a favorite streaming app.
+5. **Set up Home.** If you like it, [choose PanoramaTV as your home screen](docs/INSTALL-EN.md#home). Open Android Settings and press <kbd>Home</kbd>. You should see your tiles. [Finish setup and restore debugging settings](docs/INSTALL-EN.md#finish).
+
+On PI.3933 the Home button may still open Google. Leave it enabled and open PanoramaTV from Apps. [If your choice did not stick](docs/INSTALL-EN.md#google) · [How to undo changes](docs/INSTALL-EN.md#restore).
+
+**Just want a look?** [Install from a USB drive](docs/INSTALL-EN.md#manual) without an agent or service changes. Press <kbd>Down</kbd> to see all apps. With your current launcher still the default, press <kbd>Back</kbd> on the first row to leave PanoramaTV.
 
 <a name="shortcuts"></a>
 
@@ -45,14 +64,6 @@ On Mi Box 4 with Android TV 9 and PI.3933, start with the remote. [Prime Video m
 **Test it** by closing the menu and pressing Prime Video once. YouTube should open exactly once. [If something goes wrong](docs/REMOTE-EN.md#prime-off), stop testing.
 
 [Five steps with an agent](docs/AGENT-EN.md#prime-agent) · [Agent cannot find the box](docs/AGENT-EN.md#connect) · [Turn on is missing](docs/REMOTE-EN.md#prime) · [Turn off and revoke access](docs/AGENT-EN.md#undo) · [Test results](docs/RESULTS-EN.md#build2)
-
-## From the original screen to PanoramaTV
-
-How much memory does the home screen use? On the same Mi Box 4, Google’s launcher used **63.1 MiB** of RAM and PanoramaTV 1.0.0 (build 1) used **23.2 MiB**. After a reboot, PanoramaTV opened automatically and used **19.9 MiB**. The memory available for video playback also depends on other apps.
-
-We also turned off background analytics, the PatchWall storefront and Xiaomi channels. They stayed off after a reboot and the Xiaomi update service kept running. **This step is optional.**
-
-[Before and after on Mi Box 4](docs/RESULTS-EN.md) · [Optional preparation with an agent](docs/AGENT-EN.md#prepare)
 
 ## Using the remote
 

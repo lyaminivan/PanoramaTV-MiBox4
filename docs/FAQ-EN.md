@@ -2,7 +2,11 @@
 
 [Русский](FAQ.md) · [Overview](../README-EN.md) · [Install and restore](INSTALL-EN.md) · [Privacy](#privacy)
 
-**Why does the Home button bring up my usual launcher?** Google can retain priority on some devices. Android may ask you to choose a home screen again after installation. To try PanoramaTV, keep your current launcher and [open PanoramaTV from Apps](INSTALL-EN.md).
+**Where should I start?** [Five steps from download to Home](INSTALL-EN.md) cover connecting to an agent, choosing services, trying the app and checking Home. [Use a USB drive instead](INSTALL-EN.md#manual) if you just want to try it.
+
+**Why does Home still open Google?** First [check your launcher selection](INSTALL-EN.md#home). On PI.3933 the stock launcher can retain priority. If Google still opens, leave it enabled. Open PanoramaTV from Apps. [How to restore your previous screen](INSTALL-EN.md#restore).
+
+**Do I need to turn off all five services?** No. You can leave them all enabled. The [63% reduction](RESULTS-EN.md#performance) was in launcher memory use. We did not see a lasting increase in available system memory from disabling the five services.
 
 **How do I leave PanoramaTV?** If you opened it from Apps and another launcher is the default, return to the first row and press Back. When PanoramaTV is the default launcher, pressing Back on that row keeps it open.
 
@@ -25,6 +29,8 @@
 **Can I uninstall an app?** Hold **OK** and choose **Uninstall app**. Cancel is selected first. Confirming the uninstall in Android erases the app’s local data. This option is hidden for system apps and launchers.
 
 **What does Recent apps show?** Up to 12 distinct apps opened through PanoramaTV. Opening an app again moves it to the top. Some may already be closed. If available, confirm a force stop in Android’s App info screen.
+
+<a name="saver"></a>
 
 **How do I set a screensaver?** In Control Center, open **Screensaver → Screensaver gallery**. Select a tile and press **OK**. Play a sample or choose **Set as default** to keep it. Adjust the timer under **Screensaver → Start after**. By default, Places starts after three minutes of inactivity inside Panorama.
 

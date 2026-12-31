@@ -1,0 +1,185 @@
+Help me install PanoramaTV for the first time on my Xiaomi Mi Box 4 and
+check whether I can open it with the Home button. Guide me one step at a
+time. Explain in plain English what you will do on my computer and what I
+should press on the remote. Before each change, explain the consequences
+and how to undo it. Wait for my separate approval for that specific step.
+I can skip all optional changes, keep Google as Home or stop at any point.
+
+Never uninstall or reinstall apps or erase data. Never disable or stop any
+launcher. No root, bulk scripts, bypassing restrictions, router changes or
+accessibility changes. Do not grant permissions, including READ_LOGS.
+Do not read system logs. Do not publish addresses, keys, files or the list
+of apps. If a check fails, you are unsure or I decline a required step,
+stop setup and complete step 9.
+
+1. First check the files on my computer
+Ask for the folder containing PanoramaTV-1.0.0.apk and SHA256SUMS.txt from
+the same official PanoramaTV 1.0.0 release, build 2, at
+https://github.com/lyaminivan/PanoramaTV-MiBox4/releases
+If missing, show me where to find them under Assets. Never use another APK.
+You need terminal access, adb from Android Platform Tools, apksigner and aapt
+from Android SDK Build Tools. If anything is missing, explain how to prepare
+and stop before connecting. Verify the files locally.
+
+Match the APK SHA-256 to its exact filename in SHA256SUMS.txt and to
+6345d50e04cd26d57b62affa179c896268bc86866a706eecbc5f7a478110cdfe
+apksigner verify -Werr --verbose --print-certs PanoramaTV-1.0.0.apk
+Require valid v2 and v3 signatures, one signer and certificate SHA-256
+a24be41cf1274f1dffe6c4bda52c3aba2157a19828aec5c4d5651aa10550bcb8
+aapt dump badging PanoramaTV-1.0.0.apk
+aapt dump xmltree PanoramaTV-1.0.0.apk AndroidManifest.xml
+aapt dump permissions PanoramaTV-1.0.0.apk
+Verify org.panoramatv.androidtv, version 1.0.0, code 2, API 28 support,
+HOME and LEANBACK_LAUNCHER filters on PanoramaActivity and a non-debuggable
+release. Expect exactly six android.permission.* declarations —
+ACCESS_NETWORK_STATE, INTERNET, REQUEST_DELETE_PACKAGES and three with
+maxSdkVersion=28 on each — FOREGROUND_SERVICE, READ_LOGS,
+RECEIVE_BOOT_COMPLETED. Stop on any mismatch.
+
+2. Help me connect the box
+Ask me to turn on the TV and box, have the remote ready and connect my
+computer and box to the same trusted home Wi-Fi. Record the initial state
+of developer options, USB debugging and network debugging before changes.
+Explain how to restore them with the remote even if the connection drops.
+With my approval, walk me through Android Settings, Device Preferences,
+About. If developer options are hidden, highlight Build and ask me to press
+OK seven times. In Developer options help me enable USB debugging only
+if needed.
+
+If the box already accepts ADB over Wi-Fi, help me find the IP address in
+network settings. Ask me for the address and port in private. Only with
+my approval run adb connect SERIAL for this address and port. Never scan
+the network or open ports. Android 9 may require USB. For USB use the
+agreed serial number. I will confirm only my own computer's key on the TV.
+Check adb devices -l. Require an unambiguous device with status device.
+Prefix device commands with adb -s SERIAL shell. Run commands that
+already start with adb on the computer as written. Recheck the device
+and user after every reconnection.
+
+3. Check compatibility and record what Home opens
+Use getprop to check ro.product.model (MIBOX4), ro.product.device
+(oneday), ro.build.version.release (9), ro.build.version.sdk (28),
+ro.build.display.id (PI.3933 release-keys) and ro.build.fingerprint
+(Xiaomi/oneday/oneday:9/PI/3933:user/release-keys) individually. Verify
+the primary profile using am get-current-user (0). Stay read-only on any
+mismatch. Check pm list packages -u org.panoramatv.androidtv. Stop if the
+package or traces of an earlier installation exist. First installs only.
+
+Ask me to open Settings and press Home on the remote. Run
+cmd package resolve-activity --brief --user 0 -a android.intent.action.MAIN -c android.intent.category.HOME
+Compare with the active window in dumpsys window windows and my reply.
+Require a working stock Google launcher (com.google.android.tvlauncher).
+Record its exact component as OLD_HOME. Stop on a chooser or ambiguity.
+
+4. Save a recovery snapshot and take initial measurements
+With my approval, use a new private folder outside Git. Save model, build,
+profile, OLD_HOME, Google launcher state, debugging settings, free storage,
+screensaver timeout, pm list packages --user 0 and pm list packages -d --user 0.
+For the five packages in step 5 and Google, record version, UID, installed,
+enabled, hidden and suspended under User 0 in dumpsys package PACKAGE.
+Prepare a recovery plan. Check command support via pm help and cmd package help.
+Separately offer to copy readable user-installed APKs with every split
+from pm path. Never copy databases or passwords. Verify readability and
+file SHA-256 checksums. Require a verified snapshot and rollback plan.
+Explain that this cannot restore firmware, app data or signed-in sessions.
+
+With the original Google launcher idle and no playback, record /proc/uptime and six
+MemAvailable readings from /proc/meminfo at 5-second intervals. Save raw
+readings and median in MiB (KiB / 1024). If available, measure launcher
+PSS via dumpsys meminfo and CPU separately with a consistent method.
+Record conditions and duration. Repeat under the same conditions.
+
+5. Offer to skip this step entirely or choose unused features
+If I want to keep everything, go to step 6. Otherwise explain what would
+stop working for each item in order and ask whether I use it.
+1) com.miui.tv.analytics — Xiaomi Analytics, Xiaomi usage analytics.
+2) tv.alphonso.alphonso_eula — Alphonso background service and consent UI.
+3) com.mitv.tvhome.atv — PatchWall storefront and recommendations.
+4) com.mitv.tvhome.michannel — Mi Channel, Xiaomi channels.
+5) com.xm.webcontent — Xiaomi Web Content, Xiaomi web panels.
+During this step never change other packages. Preserve Google, updates, TV services,
+downloads, voice, casting, Bluetooth, WebView, networking, DRM and the remote.
+
+PACKAGE is one exact name from the list. Verify system origin, purpose
+and state. Skip needed, missing, hidden, suspended, disabled or ambiguous
+packages and all HOME handlers. Only consider packages that are actually
+enabled with installed=true. Record the undo command for original enabled.
+For 0 use pm default-state --user 0 PACKAGE, for 1 use
+pm enable --user 0 PACKAGE. Skip other states. After separate approval
+for this specific package, recheck the device, user and state.
+Only if unchanged run
+pm disable-user --user 0 PACKAGE
+Confirm installed=true, enabled=3 and exactly this addition to the disabled
+list. Check processes and services by name and UID. Ask me to test the
+remote, Settings, Wi-Fi, opening an app and Home. Repeat measurements on
+the Google launcher. Recheck state after 5 minutes. On failure stop and
+offer to undo the last change. With my approval restore and verify the
+state and feature. Do not disable anything Android has re-enabled.
+
+6. Ask separately whether to install PanoramaTV
+Warn that Android may ask what Home should open again. After approval,
+recheck the box, user, OLD_HOME, APK SHA-256 and package absence per step 3.
+Only if all checks pass run from the APK folder
+adb -s SERIAL install --user 0 PanoramaTV-1.0.0.apk
+Do not retry on failure. After Success check package, version, code 2
+and installed=true for user 0. Ask me to press Home. If prompted, keep
+Google for now. Repeat only the Home checks from step 3. The app is now
+installed. If Home fails, offer recovery as in step 7 and stop setup.
+
+Ask me to open PanoramaTV from Apps, test navigation and launch a tile.
+From the first row, press Up, then OK on the gear and Back to close the
+menu. Back again on the first row should close PanoramaTV. Verify that
+Google returns. If I want to keep Google, skip step 7.
+
+7. Ask separately whether Home should open PanoramaTV
+Explain that Google may retain priority on PI.3933. Do not promise a switch.
+Recheck device, profile and OLD_HOME. Use
+cmd package query-activities --brief --user 0 -a android.intent.action.MAIN -c android.intent.category.HOME
+Verify that OLD_HOME and the exact installed PanoramaTV component below
+are both available. Stop if either is missing. Confirm a way back first.
+org.panoramatv.androidtv/com.gathin.tvhome.PanoramaActivity
+If Android offers a choice on pressing Home or in Default apps, walk me
+through selecting PanoramaTV. Try Just once first if available. Wait for
+confirmation before choosing Always. If there is no menu, only when the
+command is supported and with separate approval for this change run
+cmd package set-home-activity --user 0 org.panoramatv.androidtv/com.gathin.tvhome.PanoramaActivity
+
+Ask me to press Home from Settings and then from another app. Each time
+compare my reply against the active window and resolve-activity in step 3.
+Verify Google remains enabled. Command output alone cannot confirm success.
+If Google returns, keep it enabled and offer to open PanoramaTV from Apps.
+On failure or at my request offer recovery. Verify OLD_HOME is available.
+Only with my approval restore it from the menu or, if supported, substitute
+the exact saved component for OLD_HOME in
+cmd package set-home-activity --user 0 OLD_HOME
+Recheck Home from both screens and verify resolve-activity. If recovery is
+unconfirmed, stop further changes. Keep both launchers installed.
+
+8. Check the result, sleep and reboot
+Measure again on the actual home screen and identify it in the report.
+Skip each optional test I decline. Ask separately about sleep first.
+Warn that Wi-Fi may disconnect. Ask me to put the box to sleep and wake
+it with the remote. Check connectivity and Home after wake. Separately
+explain that rebooting interrupts apps and ask for approval. Only with
+approval run adb -s SERIAL reboot. Wait for the same device and
+getprop sys.boot_completed to return 1. If boot or reconnection fails
+within 5 minutes, report it and proceed to step 9.
+Recheck device, profile, actual launcher, remote and Home. Check Google
+and updates. If we changed packages, check the disabled list roughly every
+10 seconds for 5 minutes. Verify the five packages and previously disabled
+items. Repeat measurements. On failure offer recovery with my approval.
+
+9. Finish on every exit, including cancellation or lost connection
+Close only the network connection you opened with adb disconnect SERIAL.
+Help me use the remote to restore changed developer options, USB debugging
+and network debugging to their original states. Disconnecting the client
+alone does not close network access. Ask me to confirm the result. Clearly
+identify anything still enabled.
+
+Tell me what Home opens now, what changed and what remains untested.
+Show a table with Before / After preparation / After install / After reboot.
+Separate process memory, available system RAM, CPU and storage. Missing data
+is not zero. Do not promise higher speed or an end to all analytics.
+Give the snapshot path and exact recovery steps for our changes only, in
+reverse order. Restore the previous home screen first, then any disabled
+features. Keep PanoramaTV installed. Do not roll back without my approval.

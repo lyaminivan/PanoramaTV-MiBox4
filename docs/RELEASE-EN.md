@@ -75,7 +75,7 @@ Confirm the package is absent and **Home** still works. Restore any temporary de
 
 `./gradlew :app:assembleRelease` produces `app/build/outputs/apk/release/app-release-unsigned.apk`. The [release configuration](../app/build.gradle) sets `signingConfig null`.
 
-For your own distribution, check APK alignment with `zipalign -c 4 app/build/outputs/apk/release/app-release-unsigned.apk`. Once it passes, sign the reviewed file using [apksigner](https://developer.android.com/tools/apksigner) and your own key outside the repository. Save the result as `PanoramaTV-1.0.0.apk`. Verify the signature and match it to your own certificate. Compute the [final file’s SHA-256](INSTALL-EN.md#download) for `SHA256SUMS.txt` after signing.
+For your own distribution, check APK alignment with `zipalign -c 4 app/build/outputs/apk/release/app-release-unsigned.apk`. Once it passes, sign the reviewed file using [apksigner](https://developer.android.com/tools/apksigner) and your own key outside the repository. Save the result as `PanoramaTV-1.0.0.apk`. Verify the signature and match it to your own certificate. Compute the [final file’s SHA-256](INSTALL-EN.md#verify) for `SHA256SUMS.txt` after signing.
 
 Your own key cannot update an official installation. Keep your key for your own updates and increase `versionCode` each time. Use the [project certificate](../SECURITY-EN.md#verify) to verify the prebuilt release.
 

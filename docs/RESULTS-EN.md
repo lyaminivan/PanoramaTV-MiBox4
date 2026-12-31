@@ -72,6 +72,8 @@ Press **Down** to see all apps. Hold **OK** to choose a background or move an ap
 
 On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime Video entry](REMOTE-EN.md#prime) in build 2.
 
+<a name="home-test"></a>
+
 ## What we verified on the TV
 
 **PanoramaTV 1.0.0, build 1.** We tested one Mi Box 4 running Android TV 9 with firmware PI.3933. Other models and firmware versions may behave differently.
@@ -85,7 +87,9 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 7. **Checked sleep and reboot.** The PanoramaTV tiles reappeared after wake. A full reboot brought up PanoramaTV without prompting or requiring a key press.
 8. **Restored the previous launcher.** We pressed Home on the physical remote from Settings and our usual launcher opened straight away. We then reopened PanoramaTV from Apps and checked both Back and Home.
 
-> **If Google is your current launcher.** Google was already disabled on our box for this test. In an earlier test on this firmware, Google retained priority after a different launcher was selected. If you have no choice of launcher, leave Google enabled and open PanoramaTV from Apps. [How to check your way back](INSTALL-EN.md#restore).
+> **If Google is your current launcher.** Google was already disabled on our box for this test. In an earlier test on this firmware, Google retained priority after a different launcher was selected. If the picker is missing, [check whether the agent can set Home](INSTALL-EN.md#home). If Google still opens, leave it enabled and open PanoramaTV from Apps. [How to check your way back](INSTALL-EN.md#restore).
+
+<a name="performance"></a>
 
 ## How much memory does it use?
 
@@ -98,6 +102,10 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 | 95th percentile frame time | 36 ms | 9 ms | 12 ms |
 | Frames marked as janky | 188 of 372 | 0 of 532 | 1 of 534 |
 | High input latency flags | 219 of 372 | 532 of 532 | 107 of 534 |
+
+**What the two percentages mean.** We compared the first PanoramaTV run with Google. For memory, the median of five [raw readings](measurements.csv) fell from 64,665 to 23,745 KiB. That is about **40 MiB or 63% less**. For [frame time](frames.csv), the median fell from 17 to 6 ms, **65% less time** per frame. We divided each reduction by the Google value and rounded to the nearest percent.
+
+Both launchers were measured after the optional service changes. The measurements cover the launcher process and transitions between tiles. They do not predict how much faster a movie will start or how much RAM a player will receive.
 
 **With the home screen idle**, PanoramaTV (build 1) used about **0.02%** of total CPU time across all cores over 26.1 seconds. We have no comparable CPU reading for Google. We didn’t measure how quickly films started or the TV responded to remote presses.
 
@@ -115,6 +123,8 @@ The last row of the table shows a separate Android counter. In [Android 9](https
 The `public_100` rows refer to build 1 and `public_100_after_boot` to the same build after reboot. The `prototype` rows refer to an earlier prototype. The `system` suffix indicates memory available to the entire system.
 
 </details>
+
+<a name="services"></a>
 
 ## Do I need to disable Xiaomi services?
 

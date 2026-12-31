@@ -75,7 +75,7 @@ adb -s SERIAL shell pm list packages org.panoramatv.androidtv
 
 `./gradlew :app:assembleRelease` создаёт `app/build/outputs/apk/release/app-release-unsigned.apk`. В [конфигурации release](../app/build.gradle) задано `signingConfig null`.
 
-Для собственного выпуска проверьте выравнивание командой `zipalign -c 4 app/build/outputs/apk/release/app-release-unsigned.apk`. После успешной проверки подпишите файл через [apksigner](https://developer.android.com/tools/apksigner) своим ключом вне репозитория. Сохраните результат как `PanoramaTV-1.0.0.apk`. Проверьте подпись и сравните сертификат со своим. Для `SHA256SUMS.txt` вычислите [SHA-256 готового файла](INSTALL.md#download) уже после подписи.
+Для собственного выпуска проверьте выравнивание командой `zipalign -c 4 app/build/outputs/apk/release/app-release-unsigned.apk`. После успешной проверки подпишите файл через [apksigner](https://developer.android.com/tools/apksigner) своим ключом вне репозитория. Сохраните результат как `PanoramaTV-1.0.0.apk`. Проверьте подпись и сравните сертификат со своим. Для `SHA256SUMS.txt` вычислите [SHA-256 готового файла](INSTALL.md#verify) уже после подписи.
 
 Собственный ключ не подходит для обновления официальной установки. Для своих обновлений сохраняйте ключ и увеличивайте `versionCode`. [Сертификат проекта](../SECURITY.md#проверка-подписи) служит для проверки готового выпуска.
 
