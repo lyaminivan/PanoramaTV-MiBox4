@@ -5,12 +5,15 @@ should press on the remote. Before each change, explain the consequences
 and how to undo it. Wait for my separate approval for that specific step.
 I can skip all optional changes, keep Google as Home or stop at any point.
 
-Never uninstall or reinstall apps or erase data. Never disable or stop any
-launcher. No root, bulk scripts, bypassing restrictions, router changes or
+Never uninstall or reinstall apps or erase data. Never force-stop a launcher.
+The sole exception for disabling a launcher is the stock Google launcher
+in step 7B, after all checks and my explicit separate consent.
+No root, bulk scripts, bypassing restrictions, router changes or
 accessibility changes. Do not grant permissions, including READ_LOGS.
 Do not read system logs. Do not publish addresses, keys, files or the list
 of apps. If a check fails, you are unsure or I decline a required step,
-stop setup and complete step 9.
+stop setup. If Home changed, offer recovery per 7C before step 9.
+Always complete step 9.
 
 1. First check the files on my computer
 Ask for the folder containing PanoramaTV-1.0.0.apk and SHA256SUMS.txt from
@@ -126,7 +129,14 @@ and installed=true for user 0. Ask me to press Home. If prompted, keep
 Google for now. Repeat only the Home checks from step 3. The app is now
 installed. If Home fails, offer recovery as in step 7 and stop setup.
 
-Ask me to open PanoramaTV from Apps, test navigation and launch a tile.
+Before launch use pm path --user 0 org.panoramatv.androidtv.
+Expect one APK. Match its SHA-256 against step 1 with sha256sum on the box
+or adb -s SERIAL pull using the exact path into a new private folder on
+the computer. On mismatch, error or ambiguity do not launch, uninstall or
+change Home. Verify READ_LOGS is not granted.
+Ask me to open PanoramaTV from Apps, expand the grid, launch an app and
+return with Back. If Google opens, reopen PanoramaTV. If the grid is
+still open, press Back once to collapse it.
 From the first row, press Up, then OK on the gear and Back to close the
 menu. Back again on the first row should close PanoramaTV. Verify that
 Google returns. If I want to keep Google, skip step 7.
@@ -147,13 +157,64 @@ cmd package set-home-activity --user 0 org.panoramatv.androidtv/com.gathin.tvhom
 Ask me to press Home from Settings and then from another app. Each time
 compare my reply against the active window and resolve-activity in step 3.
 Verify Google remains enabled. Command output alone cannot confirm success.
-If Google returns, keep it enabled and offer to open PanoramaTV from Apps.
-On failure or at my request offer recovery. Verify OLD_HOME is available.
-Only with my approval restore it from the menu or, if supported, substitute
-the exact saved component for OLD_HOME in
+If both presses open PanoramaTV, skip 7B and go to step 8.
+On our PI.3933 box Android saved the choice but both presses opened Google.
+If I want to keep Google, offer to restore the previous choice per 7C
+and finish. On mixed results, an error or a chooser, disable nothing.
+
+7B. Only if both presses opened Google and I want to replace it
+Optional. Only after the command in step 7 successfully saved the choice.
+Check dumpsys package -h for --full support. Locally check the output of
+dumpsys package preferred-xml (add --full if supported) for HOME targeting
+PanoramaActivity with always=true for this profile. Never share the dump.
+If unconfirmed, keep Google and finish. Recheck the device, firmware,
+profile 0, installed APK hash, exactly those two HOME handlers, OLD_HOME
+and active Google window. Require com.google.android.tvlauncher/.MainActivity
+as OLD_HOME, stock com.google.android.tvlauncher with installed=true,
+enabled=0 (default), hidden=false and suspended=false for user 0.
+Recheck launching PanoramaTV from Apps, opening an app from its tiles,
+then returning to Google. On any mismatch or failure disable nothing.
+
+With approval save a fresh step 4 snapshot just before switching. Confirm
+support for disable-user and default-state. Show the plan from 7C and save
+the device-specific commands on my computer. Verify a way to reconnect ADB
+after a failure, including remote access to Settings. Stop if unavailable.
+Explain Google stays installed with its data. PanoramaTV will be the only
+available launcher. A failure could leave a blank screen. Do not remove,
+clear or update PanoramaTV until Google has been restored.
+Ask separately to disable only the stock Google launcher. Approval for
+installing, choosing Home or changing services is insufficient.
+Only with explicit approval recheck device, profile, both HOME handlers
+and initial states. If all still match run
+pm disable-user --user 0 com.google.android.tvlauncher
+
+Confirm only this package changed, installed=true and enabled=3.
+Repeat query-activities and resolve-activity. Expect PanoramaTV alone.
+Ask me to press Home from Settings and from another app. Each time match
+my answer to the window and resolved Home. Check updates and disabled
+packages now and in five minutes. On failure immediately offer recovery
+per 7C. On success offer step 8 or return to Google via 7C.
+
+7C. Recovery on request or failure, including after step 8
+Show the saved plan. Get approval first. If disconnected, reconnect as in
+step 2 without reinstalling. Verify the same device and profile. Only if
+we changed Google from state 0 to 3 in 7B and the snapshot confirms this,
+restore its original state first
+pm default-state --user 0 com.google.android.tvlauncher
+Check enabled=0, installed=true, disabled packages and both HOME handlers.
+The window may not switch until Home is pressed. Ask for Home presses from
+Settings and another app. Match each answer, active window and resolved
+component to OLD_HOME. Report if the PanoramaTV preference remains saved.
+If Google already works, another assignment is unnecessary for launch.
+If only the preference changed or I want to explicitly select Google, check
+OLD_HOME is available. Only with separate approval choose it in the menu
+or replace OLD_HOME with the saved component in this supported command
 cmd package set-home-activity --user 0 OLD_HOME
-Recheck Home from both screens and verify resolve-activity. If recovery is
-unconfirmed, stop further changes. Keep both launchers installed.
+This creates an explicit preference even if there was none. Repeat checks.
+Offer to test opening PanoramaTV from Apps and exiting to Google, then ask
+separately about a reboot per step 8. If recovery is unconfirmed stop other
+changes, keep both apps installed and offer recovery help before step 9.
+Exiting the app does not count as rollback if Home never changed.
 
 8. Check the result, sleep and reboot
 Measure again on the actual home screen and identify it in the report.
@@ -163,13 +224,20 @@ it with the remote. Check connectivity and Home after wake. Separately
 explain that rebooting interrupts apps and ask for approval. Only with
 approval run adb -s SERIAL reboot. Wait for the same device and
 getprop sys.boot_completed to return 1. If boot or reconnection fails
-within 5 minutes, report it and proceed to step 9.
+within 5 minutes, report it. If Home changed offer reconnection and
+recovery per 7C before step 9.
 Recheck device, profile, actual launcher, remote and Home. Check Google
 and updates. If we changed packages, check the disabled list roughly every
 10 seconds for 5 minutes. Verify the five packages and previously disabled
 items. Repeat measurements. On failure offer recovery with my approval.
 
+After wake and after boot record the first screen without pressing Home.
+Repeat both physical Home checks in 7B for the expected launcher.
+Before finishing offer to keep the result or restore per 7C, even if
+I declined optional tests. Do not make changes without approval.
+
 9. Finish on every exit, including cancellation or lost connection
+On failure discuss recovery before closing the only working connection.
 Close only the network connection you opened with adb disconnect SERIAL.
 Help me use the remote to restore changed developer options, USB debugging
 and network debugging to their original states. Disconnecting the client

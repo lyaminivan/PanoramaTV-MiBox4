@@ -92,3 +92,5 @@ The [build 2 results](RESULTS-EN.md#build2) describe which on-device checks have
 - On Mi Box 4 running Android TV 9, test installation, updates, navigation, removal of a test app, both languages, offline and online photos, sleep and reboot. Test recovery of the previous launcher separately.
 - Test both shortcut buttons from the launcher and another app. For [Prime Video](REMOTE-EN.md#prime), get the owner’s approval and check both modes, sleep, update, reboot, duplicate launches, reset and access revocation.
 - Confirm a private security reporting channel and review screenshots for personal information.
+
+For build 2 on PI.3933 see the [launcher switch and recovery record](RESULTS-EN.md#home-test). Repeat this test for each new version. Preserve both APKs and record the stock launcher state. Check the remote before and after sleep and reboot, then restore Google and reboot again.

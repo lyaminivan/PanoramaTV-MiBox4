@@ -4,9 +4,9 @@
 
 **Where should I start?** [Five steps from download to Home](INSTALL-EN.md) cover connecting to an agent, choosing services, trying the app and checking Home. [Use a USB drive instead](INSTALL-EN.md#manual) if you just want to try it.
 
-**Why does Home still open Google?** First [check your launcher selection](INSTALL-EN.md#home). On PI.3933 the stock launcher can retain priority. If Google still opens, leave it enabled. Open PanoramaTV from Apps. [How to restore your previous screen](INSTALL-EN.md#restore).
+**Why does Home still open Google?** Our PI.3933 box saved the selection but gave Google priority. Keep Google and open PanoramaTV from Apps, or follow the [optional replacement steps](INSTALL-EN.md#google). [Restore Google](INSTALL-EN.md#restore).
 
-**Do I need to turn off all five services?** No. You can leave them all enabled. The [63% reduction](RESULTS-EN.md#performance) was in launcher memory use. We did not see a lasting increase in available system memory from disabling the five services.
+**Must I disable the five services?** No. They were already off in both runs. The [70% reduction](RESULTS-EN.md#performance) compares the two launcher processes. We [measured service changes separately](RESULTS-EN.md#services).
 
 **How do I leave PanoramaTV?** If you opened it from Apps and another launcher is the default, return to the first row and press Back. When PanoramaTV is the default launcher, pressing Back on that row keeps it open.
 

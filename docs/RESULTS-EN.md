@@ -25,9 +25,9 @@ The shortcut is off by default. Save an app, then use a computer to grant log ac
 
 **Tested on a Mi Box 4 with Android TV 9 and PI.3933.** We updated from build 1 without clearing app data. The installed APK matched the verified file and signing certificate. In “Until reboot” mode, we pressed Prime Video once in PanoramaTV and once in Android Settings. YouTube opened immediately and only once each time. We did not need to reboot the box. We then stopped the handler and revoked log access.
 
-The stock Prime Video app was already disabled on this box. We paused the other button handler for the test. This test did not cover a clean install of build 2, autostart, sleep, reboot or the physical Netflix button.
+The stock Prime Video app was already disabled. We paused another handler for the test. The physical Netflix button and the Prime Video handler after sleep or restart remain untested on build 2.
 
-Measurements for PanoramaTV itself cover build 1, before the Prime Video handler was added. We did not repeat the RAM, CPU or frame timing measurements for build 2.
+A separate run covered [clean installation, switching and restoring Google](#home-test) without log access and with the Prime Video handler off. [Compare memory use](#performance).
 
 <details>
 <summary>Identify build 2</summary>
@@ -40,25 +40,50 @@ Source commit `1cb9da6a1547a9cc1d3fe09d65d1cecc60baf92a`. APK size 9.6 MB. File 
 
 </details>
 
-## Where we started
+<a name="home-test"></a>
 
-Our **Xiaomi Mi Box S (MIBOX4) running Android TV 9** had 1.6 GiB of storage left. We wanted our favorite apps in a single row and measured how much RAM the new home screen would use.
+## What Home opens on build 2
 
-| Everyday use | Before | PanoramaTV 1.0.0, build 1 |
+We tested both paths on one Xiaomi Mi Box 4 (MIBOX4, Android TV 9, PI.3933). The downloaded and installed APKs had matching SHA-256 digests. The first install attempt succeeded.
+
+1. **App mode.** We opened PanoramaTV from Google, browsed three rows, opened VLC and Control Center, then returned to Google.
+2. **Launcher selection.** No Android chooser appeared. Android accepted the command and saved PanoramaTV. With Google enabled, simulated Home presses via ADB from Settings and VLC both opened Google.
+3. **Switch.** After saving the original state and checking recovery, we disabled only the stock Google launcher for the current profile with the owner's approval. Both apps and their data stayed installed. We did not have to repeat the selection. Switching without a saved preference was not tested.
+4. **Return.** We restored Google's original state. Pressing Home opened Google again. Android retained the PanoramaTV preference. PanoramaTV remained available from Apps.
+
+| Physical Home press | From Android Settings | From VLC |
 |---|---|---|
-| Find an app | Google recommendations and the PatchWall storefront followed the first row | Six favorites in the first row. Press **Down** once for the rest |
-| Home screen memory | Google used **63.1 MiB** | PanoramaTV used **23.2 MiB** and **19.9 MiB** after reboot |
-| Move between tiles | Median frame time was **17 ms** | **6 ms** on both PanoramaTV runs |
-| Room to install | **1.6 GiB free out of 5.0 GiB** | The download is **9.6 MB**. We had room to install it without removing other apps |
-| Return to the TV | Home opened the Google launcher | Our tiles returned after wake. PanoramaTV opened automatically after reboot |
+| After switching | PanoramaTV | PanoramaTV |
+| After wake | PanoramaTV | PanoramaTV |
+| After reboot | PanoramaTV | PanoramaTV |
+| After restoring Google | Google | Google |
+| After another reboot | Google | Google |
 
-In our first comparison, the PanoramaTV process (build 1) used **about 40 MiB less RAM** than Google's launcher process. We calculated the difference using the medians of the [raw readings in KiB](measurements.csv) before rounding. We measured both launchers on the same box on different days after disabling several services. We did not measure the time between a button press and a visible response.
+**10 verified presses.** We checked the owner's observation against the active window and Android's resolved launcher each time. We repeated one attempt with an unconfirmed starting window. The expected screen appeared automatically after wake and both boots. Xiaomi's update service ran. We did not install updates.
 
-**To try it, [install the APK](INSTALL-EN.md)** and open PanoramaTV from Apps. With your usual launcher still the default, press Back on the first row to leave. You can keep all Xiaomi services enabled.
+The computer was already trusted and five Xiaomi services were already disabled. First-time authorization and downloads by an outside visitor remain untested. Recovery restores the launcher. An APK backup cannot restore settings from a removed installation.
 
-## Can I switch back to my usual launcher?
+[Try the app](INSTALL-EN.md#try) · [Replace Google](INSTALL-EN.md#google) · [Restore Google](INSTALL-EN.md#restore)
 
-**Yes.** We restored our usual launcher and kept PanoramaTV in Apps. Installing the APK reset the launcher choice on our box. If Android asks you to choose, keep your familiar launcher first. We used ADB to switch between two installed third-party launchers. Google was already disabled.
+<a name="performance"></a>
+
+## 41.8 MiB less launcher memory after reboot
+
+| After separate reboots | Google | PanoramaTV · build 2 |
+|---|---:|---:|
+| Process memory (PSS) | 59.7 MiB | **17.9 MiB** |
+| Available system RAM | 1,078.7 MiB | 1,132.4 MiB |
+| Idle process CPU | 0.000% | 0.021% |
+| System CPU | 6.80% | 6.63% |
+| Median frame time | 5 ms | 6 ms |
+| 95th percentile frame time | 6 ms | 9 ms |
+| Android janky frames | 0 of 344 | 0 of 533 |
+
+**Why 70%?** We subtracted 17.9 from 59.7 and divided by 59.7. PSS includes a proportional share of shared memory. Separately, available system RAM was 53.7 MiB higher. Background processes and launcher states differed. The difference is no guarantee of memory available to a player. We saw no rendering speedup.
+
+**Method.** We rebooted with PanoramaTV first, restored Google, then rebooted again. At idle we used the median of five PSS samples about one second apart and six available RAM readings five seconds apart. CPU covers all cores over about 25 seconds. Zero means no counter increase during that interval. We moved three tiles right and three left three times with a 350 ms pause between keys. Frame times come from the Android histogram. We did not measure remote latency.
+
+Before reboot Android flagged 3 of 533 frames for PanoramaTV and 0 of 533 on repeat. In app mode PSS was 18.2 MiB. [All nine runs in CSV](build2.csv) include the two compared here, `panorama_reboot` and `google_restored_reboot`. Empty cells mean no measurement.
 
 ## Everyday use
 
@@ -72,9 +97,7 @@ Press **Down** to see all apps. Hold **OK** to choose a background or move an ap
 
 On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime Video entry](REMOTE-EN.md#prime) in build 2.
 
-<a name="home-test"></a>
-
-## What we verified on the TV
+## Archive · earlier build 1 checks
 
 **PanoramaTV 1.0.0, build 1.** We tested one Mi Box 4 running Android TV 9 with firmware PI.3933. Other models and firmware versions may behave differently.
 
@@ -87,13 +110,9 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 7. **Checked sleep and reboot.** The PanoramaTV tiles reappeared after wake. A full reboot brought up PanoramaTV without prompting or requiring a key press.
 8. **Restored the previous launcher.** We pressed Home on the physical remote from Settings and our usual launcher opened straight away. We then reopened PanoramaTV from Apps and checked both Back and Home.
 
-> **If Google is your current launcher.** Google was already disabled on our box for this test. In an earlier test on this firmware, Google retained priority after a different launcher was selected. If the picker is missing, [check whether the agent can set Home](INSTALL-EN.md#home). If Google still opens, leave it enabled and open PanoramaTV from Apps. [How to check your way back](INSTALL-EN.md#restore).
+Google was already disabled during that early test. [Build 2 testing](#home-test) covers replacing the stock launcher.
 
-<a name="performance"></a>
-
-## How much memory does it use?
-
-**These measurements cover build 1.** [Build 2](#build2) added the Prime Video handler. We did not repeat the memory, CPU or frame time measurements for that build. After rebooting with build 1, we followed the same route through the tiles. The process used **19.9 MiB** and the median frame time stayed at **6 ms**.
+### Earlier measurements · build 1 only
 
 | Metric | Google | PanoramaTV, build 1 | Build 1 after reboot |
 |---|---:|---:|---:|
@@ -103,7 +122,7 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 | Frames marked as janky | 188 of 372 | 0 of 532 | 1 of 534 |
 | High input latency flags | 219 of 372 | 532 of 532 | 107 of 534 |
 
-**What the two percentages mean.** We compared the first PanoramaTV run with Google. For memory, the median of five [raw readings](measurements.csv) fell from 64,665 to 23,745 KiB. That is about **40 MiB or 63% less**. For [frame time](frames.csv), the median fell from 17 to 6 ms, **65% less time** per frame. We divided each reduction by the Google value and rounded to the nearest percent.
+These earlier runs used the same box on different days. For this release see [build 2 measurements](#performance).
 
 Both launchers were measured after the optional service changes. The measurements cover the launcher process and transitions between tiles. They do not predict how much faster a movie will start or how much RAM a player will receive.
 

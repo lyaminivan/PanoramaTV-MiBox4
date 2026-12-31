@@ -4,7 +4,7 @@
 
 **First time here?** Follow the [five setup steps](INSTALL-EN.md). Download the APK and checksum file to one folder. Open the folder in Codex or another agent with terminal access, then send the entire [first-time setup text](Start-EN.txt) in a private chat. The agent asks before changing anything.
 
-Use one guide at a time. If you already started the full setup, stay in that chat. The separate preparation prompt below stops before installation.
+One first-time prompt covers both paths. Stop after the trial or continue in the same chat. Step 7B requires separate approval to [replace Google](INSTALL-EN.md#google). Save the [recovery steps](INSTALL-EN.md#restore) on your computer first. For preparation alone, use the separate text below.
 
 | Goal | Prompt to use |
 |---|---|

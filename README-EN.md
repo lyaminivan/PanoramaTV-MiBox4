@@ -2,18 +2,18 @@
 
 [Русский](README.md) · [Start here](docs/INSTALL-EN.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-## Same Mi Box 4. A home screen that flies
+## A lighter home screen for Mi Box 4
 
-We built **PanoramaTV** to make browsing apps feel smooth even on a box with limited memory. Open PanoramaTV to see six favorites. Move one tile over and the mountain lake gives way to an autumn forest. No ads or recommendation rows on the home screen.
+**In our test, PanoramaTV used 70% less RAM than the Google launcher.** Your six favorites appear first, with no ads or recommendation rows. Move one tile over and the mountain lake gives way to an autumn forest. Press <kbd>Down</kbd> for all apps.
 
-**In our test, PanoramaTV used nearly 40 MiB less RAM than the Google launcher.** The difference stood out when moving between tiles. A typical frame took 6 milliseconds to render instead of 17.
+| After reboot | Google | PanoramaTV · build 2 |
+|---|---:|---:|
+| Launcher process memory | 59.7 MiB | **17.9 MiB** |
+| Median frame time while browsing | 5 ms | **6 ms** |
 
-| What we measured | Google | PanoramaTV · build 1 | Change |
-|---|---:|---:|---:|
-| Launcher memory | 63.1 MiB | **23.2 MiB** | **−63%** |
-| Frame time while moving between tiles | 17 ms | **6 ms** | **−65%** |
+The launcher used **41.8 MiB less memory** in separate runs on the same Mi Box 4. Android flagged zero janky frames in both post-reboot runs. We saw no rendering speedup. [Measurements and conditions](docs/RESULTS-EN.md#performance).
 
-These are medians from the same box on different days. After a reboot, PanoramaTV used **19.9 MiB** and frame time stayed at **6 ms**. We have not repeated these measurements on build 2 or measured video startup time. [How we calculated the figures](docs/RESULTS-EN.md#performance).
+**Two ways to use it.** Open PanoramaTV from Apps and keep Google, or [make it your home screen](docs/INSTALL-EN.md#home). On our PI.3933 box we had to disable the Google launcher. You can [bring it back without reinstalling](docs/INSTALL-EN.md#restore).
 
 **[Start from scratch](docs/INSTALL-EN.md)** · [Download PanoramaTV 1.0.0, build 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
@@ -29,9 +29,7 @@ For Mi Box 4 running Android TV 9 with firmware PI.3933. Have your computer, rem
 2. **Connect your box.** Put your computer and Mi Box on the same Wi-Fi network. Open Codex or another agent with terminal access on your computer. [Copy the full first-time setup instructions](docs/Start-EN.txt) into a new private chat. Add the folder location and send the message. [How to approve the connection on your TV](docs/INSTALL-EN.md#connect).
 3. **Choose what to keep.** The agent saves a recovery plan, then asks about five background services one by one. Use PatchWall or Xiaomi channels? Keep them on. [You can skip all five changes](docs/INSTALL-EN.md#services).
 4. **Try PanoramaTV.** Once the agent verifies the file, approve installation. Keep your current home screen for now. Open PanoramaTV from Apps, browse the tiles and launch a favorite streaming app.
-5. **Set up Home.** If you like it, [choose PanoramaTV as your home screen](docs/INSTALL-EN.md#home). Open Android Settings and press <kbd>Home</kbd>. You should see your tiles. [Finish setup and restore debugging settings](docs/INSTALL-EN.md#finish).
-
-On PI.3933 the Home button may still open Google. Leave it enabled and open PanoramaTV from Apps. [If your choice did not stick](docs/INSTALL-EN.md#google) · [How to undo changes](docs/INSTALL-EN.md#restore).
+5. **Choose what Home opens.** You can stop here. To replace Google, [follow the remote checks](docs/INSTALL-EN.md#home). Only approve disabling the stock launcher once you have verified your recovery plan. [Finish setup](docs/INSTALL-EN.md#finish) either way.
 
 **Just want a look?** [Install from a USB drive](docs/INSTALL-EN.md#manual) without an agent or service changes. Press <kbd>Down</kbd> to see all apps. With your current launcher still the default, press <kbd>Back</kbd> on the first row to leave PanoramaTV.
 

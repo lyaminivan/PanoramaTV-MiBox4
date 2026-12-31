@@ -2,7 +2,7 @@
 
 [Русский](INSTALL.md) · [Overview](../README-EN.md) · [Try it first](#manual) · [Home button](#home) · [Restore](#restore) · [Update](#update)
 
-**The goal** is to press Home in any app and see your PanoramaTV tiles. First, check your box and save a way back. Then decide which services to keep and which screen the Home button should open.
+**Try it first** in steps 1–4. Home stays with Google. **To replace Google**, continue to [step 5](#home). Our box required disabling the Google launcher. Its app and data stayed on the box. Save the [recovery instructions](#restore) on your computer first.
 
 This first-time agent guide is for **Xiaomi Mi Box 4 with Android TV 9 and PI.3933**, a working Google launcher, a remote and a computer. To try the interface on its own, [use a USB drive](#manual). Already have PanoramaTV? [Go to updates](#update).
 
@@ -12,7 +12,7 @@ This first-time agent guide is for **Xiaomi Mi Box 4 with Android TV 9 and PI.39
 
 1. Open [Releases on GitHub](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) and find **PanoramaTV 1.0.0, build 2**. Expand **Assets** below the description.
 2. Create a folder called `PanoramaTV`. Save **`PanoramaTV-1.0.0.apk`** (the app) and **`SHA256SUMS.txt`** (verification data) in it. Leave both files as they are.
-3. Open that folder in Codex or another agent that can run commands on your computer. If you do not have one, [use a USB drive](#manual).
+3. Open that folder in Codex or another agent that can run commands on your computer. If you do not have one, [use a USB drive](#manual). Your agent needs ADB from [Platform Tools](https://developer.android.com/tools/releases/platform-tools) and apksigner and aapt from [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools).
 
 If the release or either file is missing, wait for publication. The **Source code** archive cannot install the app.
 
@@ -60,7 +60,7 @@ The apps stay installed. We saw no sustained gain in available RAM from these fi
 
 1. Once the agent has verified the file and signature and asks to proceed, say **“Yes, install PanoramaTV. Keep my current home screen for now.”** [What the agent checks](#verify).
 2. Press <kbd>Home</kbd> after installation. If Android asks what to open, choose your usual launcher first. Ask the agent to confirm that Home still opens your usual launcher before testing.
-3. Open **PanoramaTV** from **Apps**. Browse the tiles, launch a familiar app and reopen PanoramaTV.
+3. Open **Apps → PanoramaTV**. Press <kbd>Down</kbd> and launch an app. Use <kbd>Back</kbd> to leave it. If Google opens, reopen PanoramaTV from Apps. If the grid is expanded, press <kbd>Back</kbd> once to collapse it.
 4. Press <kbd>Up</kbd> on the first row. When the gear **⚙️** next to Wi-Fi is highlighted, press <kbd>OK</kbd>. Control Center should open. Press <kbd>Back</kbd> to close it.
 5. Press <kbd>Back</kbd> on the first row. PanoramaTV should close while another launcher is the default. Check that <kbd>Home</kbd> returns to your usual screen.
 
@@ -68,28 +68,26 @@ The apps stay installed. We saw no sustained gain in available RAM from these fi
 
 <a name="home"></a>
 
-## 5. Make PanoramaTV your home screen
+## 5. Choose what Home opens
 
-**If Android offers a choice**
+**Keep Google.** You are done. Tell the agent “Keep Google and finish setup.” [Close the connection](#finish).
 
-1. Press <kbd>Home</kbd> from Android Settings. If a list of launchers appears, choose **PanoramaTV**. Try it once first if available.
-2. Open Android Settings again and press <kbd>Home</kbd>. Select **PanoramaTV** and **Always** if offered.
+**Switch to PanoramaTV.** Keep your computer nearby and continue in the same chat.
 
-**Using Android Settings.** If your firmware uses a default apps menu instead of a prompt, open **Apps**, then **Default apps** and **Home app**. Choose **PanoramaTV**. Menu names vary.
-
-**If there is no choice**
-
-In the same chat, say **“Check whether you can make PanoramaTV my home screen while keeping Google enabled. Ask before changing it.”** The agent checks both launchers and the saved recovery plan. If the box supports the [standard Android command](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-9.0.0_r1/services/core/java/com/android/server/pm/PackageManagerShellCommand.java#L2114), approve the change separately.
-
-**Test with the remote.** Open Android Settings and press <kbd>Home</kbd>. Try again from another app. Both presses should take you straight to the PanoramaTV tiles without another prompt. <kbd>Back</kbd> on the first row now keeps the tiles on screen.
+1. Say **“Check how to make PanoramaTV my home screen. Keep Google enabled at first.”** The agent checks both launchers and your recovery plan.
+2. If Android offers a choice, try PanoramaTV once. Confirm Always for a permanent selection. Our PI.3933 box had no menu. The agent asked separately to save the selection from the computer.
+3. Open Android Settings and press <kbd>Home</kbd> on the remote. Repeat from another app such as VLC. If both open PanoramaTV, [finish setup](#finish). Leave Google enabled.
 
 <a name="google"></a>
 
-### Home still opens Google
+### If both presses open Google
 
-On PI.3933 the stock launcher can retain priority even when Android accepts the command. **Leave Google enabled.** Ask the agent to check your original launcher and finish setup. Open PanoramaTV from Apps. If neither screen appears, keep both apps installed and go to [recovery](#restore).
+This happened on our Mi Box 4. Android returned `Success` and saved PanoramaTV, but Home still opened Google. [Test results](RESULTS-EN.md#home-test).
 
-In [our build 1 test](RESULTS-EN.md#home-test) Google was already disabled. We verified switching between two installed launchers and switching back. For build 2, we tested the upgrade. A clean install and replacing an active Google launcher remain untested.
+1. If opening PanoramaTV from Apps suits you, [finish setup](#finish). For full replacement ask **“Show the recovery plan and check step 7B. Do not disable anything yet.”**
+2. Confirm PanoramaTV opens from its tile and launches apps. Save the recovery plan on your computer, including how to reconnect. If you cannot reconnect after a failure, keep Google.
+3. Only after these checks confirm **“Disable only the Google home screen for my profile. Do not uninstall anything.”** PanoramaTV will be your remaining launcher. You may need a computer with ADB to recover if it stops working.
+4. Repeat the two remote checks. Both should open PanoramaTV. On failure [restore Google immediately](#restore). Never uninstall PanoramaTV or clear its data while Google is disabled.
 
 <a name="finish"></a>
 
@@ -132,16 +130,25 @@ Compare your result with the `PanoramaTV-1.0.0.apk` line in `SHA256SUMS.txt`. Th
 
 `6345d50e04cd26d57b62affa179c896268bc86866a706eecbc5f7a478110cdfe`
 
-The signing certificate is unchanged. We updated a Mi Box 4 from build 1 to build 2 without clearing app data. A clean install of build 2 is still untested. [See the checks for this build](RESULTS-EN.md#build2).
+We verified both an update from build 1 retaining app data and a separate clean install of build 2 on one Mi Box 4. The certificate is unchanged. The agent also checks the installed APK against the downloaded SHA-256. [Results](RESULTS-EN.md#build2).
 
 <a name="restore"></a>
 
 ## Restore your original launcher
 
-1. Choose your previous home screen in Android Settings or clear the PanoramaTV default and press Home. If the agent changed it, say **“Restore my previous launcher using the saved plan. Keep PanoramaTV installed.”** Test <kbd>Home</kbd> from Settings and another app. If the original screen fails, keep both launchers installed and stop.
-2. If you changed your remote, [reset Netflix](REMOTE-EN.md#netflix) and turn off the [Prime Video handler](REMOTE-EN.md#prime). Reset its action too if you want to remove the shortcut. Changing launchers or resetting the button leaves log access in place. If you granted `READ_LOGS`, follow the [revocation guide](AGENT-EN.md#undo) and check the Home button again.
-3. To restore Xiaomi services, tell the agent **“Use our saved plan to restore only the services we turned off. Ask about each one separately.”** Test each feature as you go. Removing PanoramaTV will not restore those services.
-4. To remove PanoramaTV, confirm that Home opens your previous launcher. In Android Settings, go to **Apps → PanoramaTV → Uninstall**. This erases the app’s settings, history and cache.
+**If you disabled the Google launcher**, restore it first. Use your computer, saved plan and the same private chat. If debugging was turned off, [reconnect](#connect) using the saved plan without repeating installation.
+
+If the chat is gone, start a new private chat. Point the agent to your saved plan and send the [instructions](Start-EN.txt) with **“Only recover via step 7C. Do not repeat installation. Check my saved plan first.”**
+
+1. Say **“Restore the Google launcher using the saved plan from step 7C. Leave PanoramaTV installed.”** If Google stayed enabled, restore it in the launcher menu or ask the agent to use the saved component.
+2. After confirmation press <kbd>Home</kbd> from Settings and from another app. Both must open Google. The current window may stay visible until the first press. If Google fails, keep both launchers installed, stay connected and stop further changes.
+3. Open PanoramaTV from Apps and exit with Back. Optionally approve a reboot separately and check Google again. [Finish the connection](#finish) after all changes.
+
+**Other optional changes to undo**
+
+- If you changed your remote, [reset Netflix](REMOTE-EN.md#netflix) and turn off the [Prime Video handler](REMOTE-EN.md#prime). Reset its action too if you want to remove the shortcut. Changing launchers or resetting the button leaves log access in place. If you granted `READ_LOGS`, follow the [revocation guide](AGENT-EN.md#undo) and check the Home button again.
+- To restore Xiaomi services, tell the agent **“Use our saved plan to restore only the services we turned off. Ask about each one separately.”** Test each feature as you go. Removing PanoramaTV will not restore those services.
+- To remove PanoramaTV, confirm that Home opens your previous launcher. In Android Settings, go to **Apps → PanoramaTV → Uninstall**. This erases the app’s settings, history and cache.
 
 <a name="update"></a>
 
