@@ -15,12 +15,16 @@ public final class NetflixLinkActivity extends Activity {
     private static String pendingRequest;
     private static long issuedAt;
 
-    // Both activities run on the same thread in the same process. A raw intent to
+    private static boolean issuedByPrime;
+
+    // The launcher, link activity and service share the main thread. A raw intent to
     // the exported launcher must not open the user's launch history.
-    private Intent requestRecents(){
+    static Intent requestRecents(Context context,boolean prime){
+        // Keep the source in-process. Never trust a source provided in an extra.
+        issuedByPrime=prime;
         pendingRequest=UUID.randomUUID().toString();
         issuedAt=android.os.SystemClock.elapsedRealtime();
-        return new Intent(this,PanoramaActivity.class).setAction(RECENTS)
+        return new Intent(context,PanoramaActivity.class).setAction(RECENTS)
                 .putExtra("request",pendingRequest).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
     }
     static boolean consumeRecents(Context context,Intent input){
@@ -35,6 +39,7 @@ public final class NetflixLinkActivity extends Activity {
             return false;
         }
         pendingRequest=null;
+        if(issuedByPrime)return PrimeFeature.ready(context)&&LauncherKeys.RECENT.equals(PrimeFeature.target(context));
         return LauncherKeys.RECENT.equals(target(context));
     }
     private static SharedPreferences prefs(Context c){
@@ -79,7 +84,7 @@ public final class NetflixLinkActivity extends Activity {
             String pkg=target(this);
             if(pkg==null)return;
             if(LauncherKeys.RECENT.equals(pkg)){
-                startActivity(requestRecents());
+                startActivity(requestRecents(this,false));
             }else launch(this,pkg);
         }catch(ActivityNotFoundException|SecurityException e){
             Toast.makeText(this,LauncherLocale.wrap(this).getString(R.string.pano_remote_netflix_error),

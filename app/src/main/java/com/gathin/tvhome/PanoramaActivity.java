@@ -844,6 +844,15 @@ public final class PanoramaActivity extends Activity {
         };
         redraw.run();
     }
+    void listNote(int... lines){
+        FrameLayout box=(FrameLayout)rows[0].getParent();
+        int y=190+119*countRows;
+        for(int id:lines){
+            line(box,getString(id),48,y,570,43,24)
+                .setAutoSizeTextTypeUniformWithConfiguration(px(18),px(24),1,TypedValue.COMPLEX_UNIT_PX);
+            y+=43;
+        }
+    }
     void beginList(){items.clear();options.clear();}
     void returnCenter(int index){menuIndex=index;center();}
     private String button(String key){
@@ -885,6 +894,7 @@ public final class PanoramaActivity extends Activity {
         String netflix=NetflixLinkActivity.target(this);
         option("Netflix",netflix!=null&&!LauncherKeys.RECENT.equals(netflix)&&!discovered.containsKey(netflix)?
             getString(R.string.pano_unavailable):actionName(netflix),this::netflixTargets);
+        PrimeFeature.add(this);
         option(getString(R.string.pano_learn),getString(R.string.pano_learn_home),()->{
             beginList();
             option(getString(R.string.pano_cancel_learning),getString(R.string.pano_protected),this::buttons);

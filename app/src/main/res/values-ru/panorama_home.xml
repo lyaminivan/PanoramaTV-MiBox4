@@ -87,7 +87,7 @@
     <string name="pano_which_button">Кнопка приложения, цветная или F1–F12</string>
     <string name="pano_intercept_1">Если экран не меняется, кнопку</string>
     <string name="pano_intercept_2">может перехватывать Android.</string>
-    <string name="pano_branded">Фирменная кнопка и другие назначения</string>
+    <string name="pano_branded">Кнопки приложений и другие назначения</string>
     <string name="pano_choose_gesture">Выберите жест для этой кнопки</string>
     <string name="pano_only_gesture">Только этот жест</string>
     <string name="pano_history">Показать историю запусков</string>
