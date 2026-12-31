@@ -21,8 +21,8 @@ Apps, Settings and Wi-Fi icons from Google Material Icons via CleanYourTV.
 Adapted to white 22 dp Android vectors. See Apache-2.0.txt.
 https://github.com/google/material-design-icons/tree/10ecc14790612ca8fd164e3f4ffe9c16fc50d5b7
 
-Home and Preview TV banners use Linford Miles' CC0 photograph
+PanoramaTV banners use Linford Miles' CC0 photograph
 "Where the mountains meet the sky". Cropped, resized, darkened and overlaid
-with a localized title and a badge for Preview.
+with a localized title.
 See COMMONS.txt for photographers, source links, modifications and licenses.
 See seasons/sources.txt for seasonal artwork and RUNTIME.txt for libraries.

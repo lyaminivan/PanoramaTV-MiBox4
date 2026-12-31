@@ -22,8 +22,6 @@ import java.time.format.DateTimeFormatter;
 /** A six-column, multi-row CleanYourTV front end for the Mi Box S. */
 public final class PanoramaActivity extends Activity {
     static final String SETTINGS_TILE="@settings";
-    private static final String HOME_ID=BuildConfig.APPLICATION_ID.replaceFirst("[.]preview$","");
-    private static final String PREVIEW_ID=HOME_ID+".preview";
     // Default rotation for newly discovered apps. Reordering a tile never moves its background.
     static final int[] WALL={3,6,5,2,1,0,8,7,9,4,10,11};
     private Locale uiLocale;
@@ -192,7 +190,7 @@ public final class PanoramaActivity extends Activity {
                 ActivityInfo info=item.activityInfo;
                 if(info==null||!info.exported||!info.enabled||info.applicationInfo==null||!info.applicationInfo.enabled)continue;
                 String k=info.packageName;
-                if(k==null||k.equals(getPackageName())||k.equals(HOME_ID)||k.equals(PREVIEW_ID)||
+                if(k==null||k.equals(getPackageName())||
                    k.equals("com.android.tv.settings")||k.equals("com.android.settings")||k.equals("com.google.android.tvlauncher"))continue;
                 if(Intent.CATEGORY_LEANBACK_LAUNCHER.equals(category))tvApps.add(k);
                 discovered.putIfAbsent(k,item);
@@ -961,7 +959,7 @@ public final class PanoramaActivity extends Activity {
     }
     boolean userApp(String pkg){
         try{
-            if(!discovered.containsKey(pkg)||HOME_ID.equals(pkg)||PREVIEW_ID.equals(pkg))return false;
+            if(!discovered.containsKey(pkg)||getPackageName().equals(pkg))return false;
             PackageManager pm=getPackageManager();
             ApplicationInfo info=pm.getApplicationInfo(pkg,0);
             int protectedFlags=ApplicationInfo.FLAG_SYSTEM|ApplicationInfo.FLAG_UPDATED_SYSTEM_APP|ApplicationInfo.FLAG_PERSISTENT;
@@ -1089,7 +1087,6 @@ public final class PanoramaActivity extends Activity {
             return;
         }
         if(tool>=0||expanded)pick(selected%6);
-        else if(getPackageName().endsWith(".preview"))finish();
         else pick(0);
     }
     private boolean showRecentOnResume;

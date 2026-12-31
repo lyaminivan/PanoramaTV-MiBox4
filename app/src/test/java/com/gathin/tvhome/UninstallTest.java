@@ -137,11 +137,10 @@ public class UninstallTest {
     }
     @Test public void protectedTargetsAndLateChange(){
         PanoramaTest.installBase();
-        String base=BuildConfig.APPLICATION_ID.replaceFirst("[.]preview$","");
-        PanoramaTest.install(base);PanoramaTest.install(base+".preview");
+        PanoramaTest.install(BuildConfig.APPLICATION_ID);
         try(var c=Robolectric.buildActivity(PanoramaActivity.class).setup()){
             var a=c.get();String pkg=a.order.get(0);
-            assertFalse(a.userApp(base));assertFalse(a.userApp(base+".preview"));
+            assertFalse(a.userApp(a.getPackageName()));
             var pm=Shadows.shadowOf(a.getPackageManager());
             var app=pm.getInternalMutablePackageInfo(pkg).applicationInfo;
             // Preserve FLAG_INSTALLED so the rescan does not remove this test package.

@@ -1,4 +1,4 @@
-PanoramaTV 1.0.0 · Home and Preview
+PanoramaTV 1.0.0
 Resolved release runtime libraries, including transitive artifacts.
 These libraries declare Apache License 2.0. See Apache-2.0.txt.
 Individual components may be removed by resource or code shrinking.

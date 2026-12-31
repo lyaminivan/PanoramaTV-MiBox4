@@ -8,7 +8,7 @@ android {
 
     buildFeatures { buildConfig = true }
     defaultConfig {
-        applicationId 'org.panoramatv.launcher'
+        applicationId 'org.panoramatv.androidtv'
         minSdk 26
         targetSdk 34
         versionCode 1
@@ -18,12 +18,6 @@ android {
     // Keep both languages available when switching offline, including in an app bundle.
     bundle {
         language { enableSplit = false }
-    }
-
-    flavorDimensions += 'mode'
-    productFlavors {
-        preview { dimension 'mode'; applicationIdSuffix '.preview' }
-        home { dimension 'mode' }
     }
 
     buildTypes {

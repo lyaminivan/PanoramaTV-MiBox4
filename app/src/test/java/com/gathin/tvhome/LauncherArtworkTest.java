@@ -70,7 +70,7 @@ public class LauncherArtworkTest {
         Bitmap en = draw(R.drawable.panorama, Locale.ENGLISH, width, height);
         Bitmap ru = draw(R.drawable.panorama, Locale.forLanguageTag("ru"), width, height);
         int englishInk = 0, russianInk = 0, different = 0;
-        int englishTag = 0, russianTag = 0, tagDifference = 0;
+        int englishTag = 0, russianTag = 0;
         for (int y = 0; y < height; y++) {
             for (int x = 0; x < width; x++) {
                 int a = en.getPixel(x, y);
@@ -82,7 +82,6 @@ public class LauncherArtworkTest {
                 } else if (x >= 218 * scale && y < 45 * scale) {
                     if (a == Color.WHITE) englishTag++;
                     if (b == Color.WHITE) russianTag++;
-                    if ((a == Color.WHITE) != (b == Color.WHITE)) tagDifference++;
                 } else {
                     // The same photo is used in both locales. Allow for gradient dithering.
                     assertTrue(Math.abs(Color.red(a) - Color.red(b)) <= 2);
@@ -93,12 +92,7 @@ public class LauncherArtworkTest {
         }
         assertTrue("Both titles must be visible", englishInk > 100 && russianInk > 100);
         assertTrue("The Cyrillic title must differ from the English one", different > 100);
-        if ("preview".equals(BuildConfig.FLAVOR)) {
-            assertTrue("Both badges must be visible", englishTag > 30 && russianTag > 30);
-            assertTrue("The Preview badge must be localized", tagDifference > 30);
-        } else {
-            assertEquals("Home has no badge", 0, englishTag + russianTag);
-        }
+        assertEquals("The launcher banner has no badge", 0, englishTag + russianTag);
     }
 
     @Test public void xhdpiTvBannersKeepTheLogoAndLocalizeTheTitle() {

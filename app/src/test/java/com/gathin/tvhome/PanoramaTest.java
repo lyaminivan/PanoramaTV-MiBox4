@@ -49,9 +49,8 @@ public class PanoramaTest {
     if(television)filter.addCategory(android.content.Intent.CATEGORY_LEANBACK_LAUNCHER);
     pm.addIntentFilterForActivity(c,filter);
  }
- @Test public void settingsWithoutAppsAndNoSiblingLauncher(){
-    String base=BuildConfig.APPLICATION_ID.replaceFirst("[.]preview$","");
-    install(base);install(base+".preview");install("com.android.tv.settings");install("com.android.settings");
+ @Test public void settingsWithoutOtherApps(){
+    install(BuildConfig.APPLICATION_ID);install("com.android.tv.settings");install("com.android.settings");
     try(var ctrl=org.robolectric.Robolectric.buildActivity(PanoramaActivity.class).setup()){
         var a=ctrl.get();
         assertEquals(java.util.Collections.singletonList("@settings"),a.order);

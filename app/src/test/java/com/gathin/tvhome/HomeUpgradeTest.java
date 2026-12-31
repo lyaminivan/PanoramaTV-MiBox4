@@ -24,7 +24,7 @@ public class HomeUpgradeTest {
         PanoramaTest.installBase();
         try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class).setup()){
             var a=ctrl.get();
-            assertFalse(a.getPackageName().endsWith(".preview"));
+            assertEquals(BuildConfig.APPLICATION_ID,a.getPackageName());
             PanoramaTest.key(a,22);
             a.onBackPressed();
             assertFalse(a.isFinishing());

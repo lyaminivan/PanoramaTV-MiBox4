@@ -2,6 +2,7 @@ package com.gathin.tvhome;
 
 import static org.junit.Assert.*;
 import android.content.Context;
+import android.content.Intent;
 import android.content.ComponentName;
 import android.content.pm.ActivityInfo;
 import android.content.res.XmlResourceParser;
@@ -79,10 +80,25 @@ public class PublicBuildTest {
         }
     }
 
-    @Test public void distinctInstallTargetsAndNotices() throws Exception {
+    @Test public void sameActivityHandlesLauncherPickerAndAppList() {
         Context app=RuntimeEnvironment.getApplication();
-        String id="org.panoramatv.launcher"+("preview".equals(BuildConfig.FLAVOR)?".preview":"");
-        assertEquals(id,app.getPackageName());
+        for(String category:new String[]{Intent.CATEGORY_HOME,
+                Intent.CATEGORY_LEANBACK_LAUNCHER,Intent.CATEGORY_LAUNCHER}){
+            Intent query=new Intent(Intent.ACTION_MAIN).addCategory(category)
+                    .setPackage(app.getPackageName());
+            int flags=Intent.CATEGORY_HOME.equals(category)?PackageManager.MATCH_DEFAULT_ONLY:0;
+            var handlers=app.getPackageManager().queryIntentActivities(query,flags);
+            assertEquals(category,1,handlers.size());
+            ActivityInfo info=handlers.get(0).activityInfo;
+            assertEquals(PanoramaActivity.class.getName(),info.name);
+            assertTrue(info.enabled && info.exported);
+        }
+    }
+
+    @Test public void applicationIdentityAndNotices() throws Exception {
+        Context app=RuntimeEnvironment.getApplication();
+        assertEquals("org.panoramatv.androidtv",app.getPackageName());
+        assertEquals("PanoramaTV",app.getString(R.string.pano_app_label));
         assertEquals("1.0.0",BuildConfig.VERSION_NAME);
         for(String file:new String[]{"CleanYourTV-LICENSE.txt","COMMONS.txt","RUNTIME.txt","Apache-2.0.txt",
                 "FONT-LICENSE-OFL.txt","ICONS-LICENSE-FLUENT-EMOJI.txt","seasons/sources.txt"}){
