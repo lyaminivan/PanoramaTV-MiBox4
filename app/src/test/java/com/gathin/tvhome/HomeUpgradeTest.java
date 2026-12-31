@@ -1,5 +1,8 @@
 package com.gathin.tvhome;
 
+import android.content.ComponentName;
+import android.content.Intent;
+import android.content.pm.ResolveInfo;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.*;
@@ -20,15 +23,72 @@ public class HomeUpgradeTest {
         assertEquals(3,saver.minutes());
     }
 
+    private static Intent launch(String category){
+        return new Intent(Intent.ACTION_MAIN).addCategory(category);
+    }
+
+    private static void setOtherHome(){
+        var pm=RuntimeEnvironment.getApplication().getPackageManager();
+        var shadow=Shadows.shadowOf(pm);
+        var other=new ComponentName("test.other","test.other.Launcher");
+        ResolveInfo result=new ResolveInfo();
+        result.activityInfo=shadow.addActivityIfNotPresent(other);
+        result.priority=100;
+        result.isDefault=true;
+        Intent home=launch(Intent.CATEGORY_HOME);
+        shadow.addResolveInfoForIntent(home,result);
+        assertEquals(other,home.resolveActivity(pm));
+    }
+
     @Test public void homeDoesNotExitOnBack(){
         PanoramaTest.installBase();
-        try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class).setup()){
+        try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class,launch(Intent.CATEGORY_HOME)).setup()){
             var a=ctrl.get();
             assertEquals(BuildConfig.APPLICATION_ID,a.getPackageName());
             PanoramaTest.key(a,22);
             a.onBackPressed();
             assertFalse(a.isFinishing());
             assertEquals(0,a.selected);
+        }
+    }
+
+    @Test public void backFromAppListCollapsesBeforeReturningToOtherLauncher(){
+        PanoramaTest.installBase();
+        setOtherHome();
+        try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class,launch(Intent.CATEGORY_LEANBACK_LAUNCHER)).setup()){
+            var a=ctrl.get();
+            PanoramaTest.key(a,20);
+            assertTrue(a.expanded);
+            a.onBackPressed();
+            assertFalse(a.isFinishing());
+            assertFalse(a.expanded);
+            a.onBackPressed();
+            assertTrue(a.isFinishing());
+        }
+    }
+
+    @Test public void reusedActivityFollowsLatestLaunchAndSurvivesRecreation(){
+        PanoramaTest.installBase();
+        setOtherHome();
+        try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class,launch(Intent.CATEGORY_LAUNCHER)).setup()){
+            ctrl.newIntent(launch(Intent.CATEGORY_HOME));
+            ctrl.recreate();
+            ctrl.get().onBackPressed();
+            assertFalse(ctrl.get().isFinishing());
+            ctrl.newIntent(launch(Intent.CATEGORY_LAUNCHER));
+            ctrl.get().onBackPressed();
+            assertTrue(ctrl.get().isFinishing());
+        }
+    }
+
+    @Test public void currentHomeStaysOpenEvenFromAppList(){
+        PanoramaTest.installBase();
+        try(var ctrl=Robolectric.buildActivity(PanoramaActivity.class,launch(Intent.CATEGORY_LEANBACK_LAUNCHER)).setup()){
+            var a=ctrl.get();
+            assertEquals(a.getPackageName(),launch(Intent.CATEGORY_HOME)
+                    .resolveActivity(a.getPackageManager()).getPackageName());
+            a.onBackPressed();
+            assertFalse(a.isFinishing());
         }
     }
 }

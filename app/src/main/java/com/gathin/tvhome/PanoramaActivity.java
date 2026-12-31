@@ -75,6 +75,7 @@ public final class PanoramaActivity extends Activity {
     @Override protected void attachBaseContext(Context base){super.attachBaseContext(LauncherLocale.wrap(base));}
     @Override protected void onCreate(Bundle state){
         super.onCreate(state);
+        fromAppList=state==null ? appListIntent(getIntent()) : state.getBoolean("fromAppList");
         uiLocale=getResources().getConfiguration().getLocales().get(0);
         dateFormat=DateTimeFormatter.ofPattern(getString(R.string.pano_date),uiLocale);
         wallNames=getResources().getStringArray(R.array.pano_places);
@@ -1087,10 +1088,24 @@ public final class PanoramaActivity extends Activity {
             return;
         }
         if(tool>=0||expanded)pick(selected%6);
+        else if(fromAppList&&!isCurrentHome())finish();
         else pick(0);
+    }
+    // The same singleTask activity can be tried from another launcher or used as HOME.
+    private boolean fromAppList;
+    private static boolean appListIntent(Intent intent){
+        return Intent.ACTION_MAIN.equals(intent.getAction())&&!intent.hasCategory(Intent.CATEGORY_HOME)
+                &&(intent.hasCategory(Intent.CATEGORY_LEANBACK_LAUNCHER)
+                ||intent.hasCategory(Intent.CATEGORY_LAUNCHER));
+    }
+    private boolean isCurrentHome(){
+        Intent home=new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME);
+        ComponentName current=home.resolveActivity(getPackageManager());
+        return current!=null&&getPackageName().equals(current.getPackageName());
     }
     private boolean showRecentOnResume;
     @Override protected void onNewIntent(Intent intent){super.onNewIntent(intent);
+        if(Intent.ACTION_MAIN.equals(intent.getAction()))fromAppList=appListIntent(intent);
         showRecentOnResume=NetflixLinkActivity.consumeRecents(this,intent);
         if(bindings!=null)bindings.cancel();clearPanel();pick(0);}
     String formatDate(LocalDate day){
@@ -1122,7 +1137,11 @@ public final class PanoramaActivity extends Activity {
         if(showRecentOnResume){showRecentOnResume=false;recents(false);}
         if(inMenu()&&page==Page.SAVER)saverLabels();ui.removeCallbacks(refresh);refresh.run();}
     @Override protected void onPause(){if(bindings!=null)bindings.cancel();resumed=false;ui.removeCallbacks(showIdleClock);pressed=false;ui.removeCallbacks(hold);ui.removeCallbacks(refresh);super.onPause();}
-    @Override protected void onSaveInstanceState(Bundle out){super.onSaveInstanceState(out);out.putInt("tile",selected);out.putBoolean("expanded",expanded);}
+    @Override protected void onSaveInstanceState(Bundle out){
+        super.onSaveInstanceState(out);
+        out.putInt("tile",selected);out.putBoolean("expanded",expanded);
+        out.putBoolean("fromAppList",fromAppList);
+    }
     @Override public void onTrimMemory(int level){super.onTrimMemory(level);if(level>=TRIM_MEMORY_RUNNING_LOW){cache.evictAll();thumbs.evictAll();}}
     @Override protected void onDestroy(){
         request++;loader.shutdownNow();ui.removeCallbacksAndMessages(null);cache.evictAll();
