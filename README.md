@@ -2,7 +2,7 @@
 
 [English](README-EN.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Установка и возврат](docs/INSTALL.md) · [Инструкции для агента](docs/AGENT.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md) · [Обратная связь](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-**PanoramaTV 1.0.0 · сборка 2** для Xiaomi Mi Box 4 с Android TV 9. Проверяли на прошивке PI.3933.
+**PanoramaTV 1.0.0 · сборка 2** — домашний экран для Xiaomi Mi Box 4 с Android TV 9. Проверяли на прошивке PI.3933.
 
 **[APK и контрольные суммы в Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** · [Проверить файл](docs/INSTALL.md#download) · [Обзор в PDF](docs/media/PanoramaTV-MiBox4.pdf)
 
@@ -45,7 +45,7 @@
 
 В «Местах» есть 14 фотографий с подписями. [Загрузка из Wikimedia](docs/FAQ.md#privacy) по умолчанию выключена.
 
-На снимках и в видео показана [демонстрационная раскладка](docs/MEDIA.md). На вашей приставке появятся значки установленных приложений.
+На снимках и в видео показана [демонстрационная раскладка](docs/MEDIA.md). На вашей приставке появятся значки установленных приложений. Сторонние приложения в комплект не входят.
 
 ## Обратная связь
 
@@ -57,8 +57,12 @@
 
 ## Поддержать проект
 
-Если вам нравится «Панорама», вы можете [поддержать Lyamin Studio на Boosty](https://boosty.to/lyaminstudio/donate). Это добровольный разовый донат без подписки и регулярных списаний.
+Если вам нравится «Панорама», можно [поддержать Lyamin Studio разовым донатом на Boosty](https://boosty.to/lyaminstudio/donate).
 
 Спасибо за поддержку и за то, что делитесь впечатлениями от «Панорамы»!
 
-[Благодарности](THANKS.md) · [Безопасность](SECURITY.md) · [Сборка](docs/RELEASE.md) · [Лицензии](THIRD_PARTY.md) · [Код под лицензией MIT](LICENSE)
+---
+
+Адаптацию PanoramaTV для Mi Box 4 сопровождает [@lyaminivan](https://github.com/lyaminivan). В основе проекта — CleanYourTV от Gathin и сообщества. [Авторы и вклад](THANKS.md) · [Лицензия кода MIT](LICENSE) · [Сторонние материалы](THIRD_PARTY.md)
+
+**Разработчикам** · [Архитектура](docs/ARCHITECTURE.md) · [Сборка и проверка](docs/RELEASE.md) · [Безопасность](SECURITY.md)

@@ -1,10 +1,19 @@
 # PanoramaTV · Авторы и лицензии
 
-В этом перечне указаны источники компонентов и материалов для подготовки версии 1.0.0. Для каждого изображения действуют условия его автора. В каталоге [assets](app/src/main/assets/) находятся уведомления, предназначенные для включения в APK.
+Адаптацию PanoramaTV для Mi Box 4 сопровождает [@lyaminivan](https://github.com/lyaminivan). [Лицензия MIT](LICENSE) относится к коду проекта. При распространении кода сохраните уведомление об авторских правах и текст лицензии. У фотографий, сцен, библиотек и знаков приложений свои условия. В [assets](app/src/main/assets/) лежат уведомления, которые входят в APK.
+
+The Mi Box 4 adaptation is maintained by [@lyaminivan](https://github.com/lyaminivan). The project code uses the [MIT license](LICENSE). Keep the copyright and license notices when redistributing it. Photography, bundled components and third-party marks have their own terms. See [APK notices](app/src/main/assets/NOTICES.txt), [photo credits](app/src/main/assets/COMMONS.txt) and [documentation media](docs/MEDIA.md).
+
+| Что вы используете · What you use | Где смотреть условия · Where to look |
+|---|---|
+| Код и адаптации · Code and adaptations | [MIT](LICENSE) · [CleanYourTV](app/src/main/assets/CleanYourTV-LICENSE.txt) · [Авторы / Credits](THANKS-EN.md) |
+| Материалы в APK · Assets in the APK | [Уведомления / Notices](app/src/main/assets/NOTICES.txt) · [Сцены / Scenes](app/src/main/assets/seasons/sources.txt) · [Фотографии / Photos](app/src/main/assets/COMMONS.txt) |
+| Зависимости · Dependencies | [Библиотеки / Libraries](app/src/main/assets/RUNTIME.txt) · [Apache 2.0](app/src/main/assets/Apache-2.0.txt) |
+| Иллюстрации, видео, PDF · Screenshots, video, PDF | [Авторы, источники и знаки приложений / Media credits and app marks](docs/MEDIA.md) |
 
 ## Исходный код и сцены
 
-Основой служит [CleanYourTV](https://github.com/Gathin23/cleanyourtv/tree/bd19f087e7cad689bceea9c2f1d95c7c92c11d82), Copyright (c) 2026 Gathin. Сохранены [текст MIT в репозитории](LICENSE) и [копия для приложения](app/src/main/assets/CleanYourTV-LICENSE.txt). Упоминание каталога `launcher/` внутри оригинальной лицензии относится к корню этого проекта.
+Основой служит [CleanYourTV](https://github.com/Gathin23/cleanyourtv/tree/bd19f087e7cad689bceea9c2f1d95c7c92c11d82), Copyright (c) 2026 Gathin. В корне хранится [текст MIT](LICENSE). [Полное исходное уведомление CleanYourTV](app/src/main/assets/CleanYourTV-LICENSE.txt) сохранено без изменений, включая историческую ссылку на шрифт Outfit в каталоге `launcher/`. В этой версии используется системный шрифт. [Условия Outfit](FONT-LICENSE-OFL.txt) и [уведомление Fluent Emoji](ICONS-LICENSE-FLUENT-EMOJI.txt) сохранены для исходных материалов.
 
 | Компонент | Источник и вклад |
 |---|---|

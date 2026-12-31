@@ -14,7 +14,9 @@
 
 ## 2. Get and verify the APK
 
-Open **[Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** in this repository and find **PanoramaTV 1.0.0, build 2**. Under **Assets**, download `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt`. Transfer only the APK to your box. **Source code** contains the project files. If the release or either file is missing, wait for the release to be published.
+Open **[Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** in this repository and find **PanoramaTV 1.0.0, build 2**. Under **Assets**, download `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt`. If the release or either file is missing, wait for the release to be published.
+
+**Only the APK goes on the TV.** `PanoramaTV-source.zip` contains [the app source and build files for that APK](RELEASE-EN.md). GitHub generates the **Source code** archives from the release tag. Those archives also include later documentation updates. The checksum for `PanoramaTV-source.zip` applies only to that file.
 
 The public release uses package `org.panoramatv.androidtv`, version 1.0.0, version code `2`. Run the command for your computer in the download folder.
 

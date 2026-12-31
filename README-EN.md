@@ -2,7 +2,7 @@
 
 [Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [Agent guides](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-**PanoramaTV 1.0.0 · Build 2** for Xiaomi Mi Box 4 with Android TV 9. Tested on firmware PI.3933.
+**PanoramaTV 1.0.0 · Build 2** is a launcher for Xiaomi Mi Box 4 running Android TV 9. We tested it on firmware PI.3933.
 
 **[APK and checksums in Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** · [Verify the download](docs/INSTALL-EN.md#download) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
@@ -45,7 +45,7 @@ We also turned off background analytics, the PatchWall storefront and Xiaomi cha
 
 Places includes 14 captioned photos. [Online photos from Wikimedia](docs/FAQ-EN.md#privacy) are off by default.
 
-The screenshots and video show a [sample layout](docs/MEDIA.md). On your TV, PanoramaTV displays your installed apps.
+The screenshots and video show a [sample layout](docs/MEDIA.md). On your TV, PanoramaTV displays the apps you have installed. Third-party apps are not bundled.
 
 ## Feedback
 
@@ -57,8 +57,12 @@ Hide personal details in screenshots and leave out system logs. [Report potentia
 
 ## Support PanoramaTV
 
-If you enjoy PanoramaTV, you can [support Lyamin Studio on Boosty](https://boosty.to/lyaminstudio/donate) with an optional one-time tip. No subscription or recurring payments.
+If you enjoy PanoramaTV, you can [support Lyamin Studio with a one-time donation on Boosty](https://boosty.to/lyaminstudio/donate).
 
 Thank you for supporting the project and sharing your feedback!
 
-[Acknowledgments](THANKS-EN.md) · [Security](SECURITY-EN.md) · [Build](docs/RELEASE-EN.md) · [Licenses](THIRD_PARTY.md) · [Code license · MIT](LICENSE)
+---
+
+[@lyaminivan](https://github.com/lyaminivan) maintains the PanoramaTV adaptation for Mi Box 4. It builds on CleanYourTV by Gathin and contributors. [Credits](THANKS-EN.md) · [MIT code license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+
+**For developers** · [Architecture](docs/ARCHITECTURE-EN.md) · [Build and verify](docs/RELEASE-EN.md) · [Security](SECURITY-EN.md)

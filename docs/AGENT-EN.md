@@ -14,7 +14,7 @@
 
 ## Before installation
 
-Tested on **Mi Box 4 with Android TV 9 and PI.3933**. The number `0` in the commands identifies the primary Android profile. No new account is needed.
+Tested on **Mi Box 4 with Android TV 9 and PI.3933 release-keys**. The number `0` in the commands identifies the primary Android profile. No new account is needed.
 
 Copy the block below into Codex or another agent with terminal access on your computer. Have your remote ready. No APK is needed for measurements. The agent grants no app permissions. All five changes are optional.
 
@@ -22,9 +22,9 @@ Copy the block below into Codex or another agent with terminal access on your co
 <summary>Connect the box to a computer</summary>
 
 1. Use the same trusted home network. Install [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on the computer and [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools) to check the APK.
-2. Record whether developer options and debugging are enabled. Open Settings → Device Preferences → About. If developer options are hidden, press OK on Build seven times. Enable USB debugging under Developer options. The menu names can vary.
+2. Before making changes, record the state of developer options, USB debugging and network debugging if available. Open Settings → Device Preferences → About. If developer options are hidden, press OK on Build seven times. Enable USB debugging under Developer options. The menu names can vary.
 3. Look up the address in network settings. If the box already accepts ADB over Wi-Fi, share its address and port with the agent only in a private session. Confirm your own computer’s key on the TV. If refused, stop. Android 9 may require an initial USB connection. Never forward a port on the router.
-4. Restore temporary debugging settings afterwards. Disconnecting an ADB client does not disable network debugging on the box.
+4. Restore any developer options and debugging settings you changed, even if the check was interrupted. Disconnecting an ADB client does not disable network debugging on the box.
 
 </details>
 
@@ -35,15 +35,16 @@ Help me prepare my Xiaomi Mi Box 4 for PanoramaTV. Do not install anything
 or change the launcher. Begin with a read-only inspection. Explain the effect
 and the way back before every change. Wait for my explicit approval for that
 step. No change is required for installation. I may skip any package.
-No bulk scripts, uninstalls, data clearing,
+Never disable or stop a launcher. No bulk scripts, uninstalls, data clearing,
 root, router changes, special grants or accessibility changes.
 
 1. Connect
 Use official Android Platform Tools on my computer. If you lack terminal
 access or adb, explain what is needed and stop. Do not scan the network.
 For Wi-Fi use only my trusted local network and the address and port I give
-you. Record prior debugging settings. Help enable debugging only with my
-approval. Never open a network port. If needed, explain the steps on the TV.
+you. Record the initial state of developer options, USB and network debugging.
+Help enable the required settings with the remote only with my approval.
+Never open a network port.
 If the box already accepts network ADB, run adb connect SERIAL,
 where SERIAL is my address:port. For USB use the agreed serial. Check
 adb devices -l. I verify my computer key on the television. Stop unless
@@ -55,15 +56,14 @@ addresses, keys, logs or the inventory of installed apps.
 Read ro.product.model, ro.product.device, ro.build.version.release,
 ro.build.version.sdk, ro.build.display.id and ro.build.fingerprint with
 getprop individually. Check am get-current-user. This profile covers only
-MIBOX4, oneday, Android TV 9, API 28, PI.3933, primary Android profile (ID 0),
-Xiaomi/oneday/oneday:9/PI/3933:user/release-keys.
+MIBOX4, oneday, Android TV 9, API 28, PI.3933 release-keys,
+Xiaomi/oneday/oneday:9/PI/3933:user/release-keys, primary Android profile (ID 0).
 If anything differs, stay read-only. Ask me to check the remote, Settings
 and the Home button. Resolve the default launcher with
 cmd package resolve-activity --brief --user 0 -a android.intent.action.MAIN -c android.intent.category.HOME
 Compare it with dumpsys window windows and my reply after pressing Home.
-Stop without
-package changes unless the original Google launcher (com.google.android.tvlauncher)
-is unambiguous and works.
+Stop without changing packages unless the original Google launcher
+(com.google.android.tvlauncher) is unambiguous and works.
 
 3. Record the initial state and recovery plan
 In a new private folder outside Git, save the model, build, user, current
@@ -154,8 +154,9 @@ confirm a grant. Do not grant permissions or read system logs.
 Report mismatches, missing tools or an existing installation. Do not install.
 
 On any exit close only the network connection you opened, using
-adb disconnect SERIAL. Help restore any temporary debugging settings using
-the remote. Disconnecting the client alone does not close network access.
+adb disconnect SERIAL. Help restore any developer options, USB and network
+debugging settings changed during this session using the remote.
+Disconnecting the client alone does not close network access.
 End the task here. Do not install an APK or change the launcher.
 ```
 
@@ -165,7 +166,7 @@ End the task here. Do not install an APK or change the launcher.
 
 ## After installation · Optional Prime Video setup
 
-In build 2 the handler and autostart are off by default. This option is available only on `MIBOX4` (`oneday`), Android TV 9, `PI.3933 release-keys`. Skip this step if **Prime Video** is missing from **Remote buttons**.
+In **PanoramaTV 1.0.0, build 2**, the handler and autostart are off by default. This option is available only on `MIBOX4` (`oneday`), Android TV 9, `PI.3933 release-keys`. Skip this step if **Prime Video** is missing from **Remote buttons**.
 
 **Log access requires separate approval.** The entire PanoramaTV app gets `READ_LOGS`. System logs can contain private data from other apps. Turning off the handler or resetting the shortcut leaves access in place. Revoking access through ADB also requires your approval and may stop the app. Check that you have a working fallback launcher first.
 
@@ -173,10 +174,12 @@ In build 2 the handler and autostart are off by default. This option is availabl
 
 Copy the entire text into a private chat with an agent that can use your computer’s terminal. Say whether you want to set up the button, turn it off or revoke access.
 
-1. The agent checks your device, firmware, installed version and signature. Record the original debugging settings before starting. Stop if another app already handles the button.
-2. To activate the shortcut, pick an app and a mode. After the first grant the agent checks whether the PanoramaTV process has changed. Our test box needed no reboot.
-3. In “Until reboot” mode we pressed the button in PanoramaTV and in Android Settings. YouTube opened once per press. If two apps launch, stop the test and discuss undoing the changes with your agent.
-4. For revocation, follow all safeguards in step 5 of the prompt. Turn off the handler and verify a working fallback launcher first. Approve revocation separately, check the permission and Home button, then restore debugging settings.
+1. Turning off or resetting the button only requires the remote. Before using ADB, record your original developer options and debugging settings. The agent checks your device, firmware, installed version, signature and actual grant status.
+2. Skip setup if another app already handles the button. Otherwise, choose an action and mode. After the first grant, the agent checks whether the PanoramaTV process has changed. Our test box needed no reboot.
+3. In “Until reboot” mode we pressed the button in PanoramaTV and in Android Settings. YouTube opened once per press. Stop testing immediately on a failure or double launch. Approve turning off the handler and revoking access granted for the test as separate actions.
+4. To revoke access after verification in step 2, follow step 5 **from the beginning**. Turn off the handler and autostart. If PanoramaTV is your only working launcher, stop. Approve revocation separately only once you have tested a fallback launcher. Verify the grant status and Home button.
+
+Restore any developer options and debugging settings changed during the session, even if you stopped early.
 
 [Mi Box 4 test results](RESULTS-EN.md#build2) · [Modes and undo steps](REMOTE-EN.md#prime)
 

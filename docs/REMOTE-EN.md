@@ -64,21 +64,23 @@ Log reading pauses during sleep. On wake, the service processes new presses if i
 
 ### Setup
 
-1. Make sure another app is not handling this button. Leave system apps alone. Select **Choose action → YouTube → OK** or pick a different app. Saving an action leaves the service off. Changing the target turns off the handler and autostart.
+1. Stop if another app or PanoramaTV installation already handles this button. Leave system apps alone. Select **Choose action → YouTube → OK** or pick a different app. Saving an action leaves the service off. Changing the target turns off the handler and autostart.
 2. Decide which mode you want. If you agree to log access, use the agent prompt above or the ADB instructions below. The first grant requires a new PanoramaTV process.
-3. Open **Prime Video → Turn on** and select the mode. **Cancel** is selected by default. If you change your mind, cancel and separately revoke any log access you granted.
-4. Press Prime Video once from Home and again from another app. Each press should open your target exactly once. If the original Prime Video also opens, turn off the shortcut. Both Netflix and Prime Video apps were already disabled on our test device.
+3. Open **Prime Video → Turn on** and select the mode. **Cancel** is selected by default. If you change your mind, cancel. Follow all safeguards below to revoke new log access.
+4. Press Prime Video once from Home. Repeat from another app only if the first press launched the target exactly once. Both Netflix and Prime Video apps were already disabled on our test device.
 
 **Undo.** Choose **Turn off** to stop the service and autostart while keeping your selection. **Reset shortcut** also clears your selection. Both options and the end of a temporary session **leave log access in place**. Use ADB to revoke it.
 
-If two apps respond to one press, stop the test. Ask the agent to confirm each step before turning off the handler and revoking access granted for the test. [Agent instructions](AGENT-EN.md#prime-agent).
+Stop testing immediately on a failure or double launch, including the stock Prime Video app opening too. Ask the agent to confirm each step before turning off the handler and revoking access granted for the test. [Agent instructions](AGENT-EN.md#prime-agent).
 
 <details>
 <summary>Grant or revoke system log access via ADB</summary>
 
 [READ_LOGS](https://developer.android.com/reference/android/Manifest.permission#READ_LOGS) gives **the entire app** access to system logs that may contain private data from other apps. The handler looks for the system button event without saving or sending logs.
 
-Use a trusted computer and your own box. Replace `SERIAL` with its identifier listed as `device` in `adb devices -l`. Check that the primary Android profile (ID 0) is active. Verify package `org.panoramatv.androidtv`, version code 2 and the [installed APK signature](../SECURITY-EN.md#verify). Check that the app declares `READ_LOGS`. Stop on any mismatch. Step 2 of the [agent prompt](Prime-Video-EN.txt) explains how to retrieve and verify the installed `base.apk`.
+**Before granting or revoking access**, record the initial developer options, USB and network debugging settings. Use a trusted computer. Replace `SERIAL` with your own device identifier listed as `device` in `adb devices -l`. Verify model, firmware, Android profile (ID 0), package `org.panoramatv.androidtv`, version 1.0.0, code 2 and the [installed APK signature](../SECURITY-EN.md#verify). Step 2 of the [agent prompt](Prime-Video-EN.txt) explains how to verify the installed `base.apk` and current process.
+
+Use `adb -s SERIAL shell dumpsys package org.panoramatv.androidtv` to check that the app declares `READ_LOGS`. Separately check the actual grant by looking for `android.permission.READ_LOGS: granted=true`. Stop if the version or signature differs or any result is unclear.
 
 **Grant** only with the owner's explicit approval and only if missing.
 
@@ -86,15 +88,15 @@ Use a trusted computer and your own box. Replace `SERIAL` with its identifier li
 adb -s SERIAL shell pm grant --user 0 org.panoramatv.androidtv android.permission.READ_LOGS
 ```
 
-A new grant requires a fresh PanoramaTV process. The agent can check whether it has changed. Our test box did not need a reboot. If yours does, first check that you can return to Home and finish playback. After rebooting, verify the device, Home button and permission.
+Recheck `granted=true`. A new grant requires a fresh PanoramaTV process. Compare the PID before and after the grant as described in the agent prompt. Never stop the current or only working launcher. Our test box did not need a reboot. Before rebooting, verify a working fallback launcher and finish playback. After rebooting, check the device, Home button and permission.
 
-**Revoke** with separate owner approval. Turn off the handler first. Revocation may stop PanoramaTV, so check that a fallback launcher works.
+**Revocation** may stop PanoramaTV. Turn off the handler and autostart first. Confirm that access is still granted. Use the remote to verify another working launcher. If PanoramaTV is the only working launcher or the fallback is unverified, stop. Otherwise get separate owner approval for revocation.
 
 ```sh
 adb -s SERIAL shell pm revoke --user 0 org.panoramatv.androidtv android.permission.READ_LOGS
 ```
 
-After either operation, check the actual `READ_LOGS` grant for user 0 in `adb -s SERIAL shell dumpsys package org.panoramatv.androidtv`. After revocation, that permission should no longer show `granted=true`. Test the Home button and restore the original debugging settings.
+After revocation, check `dumpsys package` again. The `READ_LOGS` permission should no longer show `granted=true`. Test the Home button. If the old process remains, follow the restart safeguards in the agent prompt. Restore developer options and debugging settings changed during the session, even if you stopped early.
 
 </details>
 

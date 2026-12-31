@@ -14,16 +14,20 @@ All marks belong to their owners. No third-party apps or sample logos are bundle
 
 | Название · Name | Источник · Source | Условия · Notices |
 |---|---|---|
-| VLC | [Cone by Stephane Soppera](https://images.videolan.org/images/goodies/cone-soppera10-large.png) | [VideoLAN](https://www.videolan.org/goodies.html#cones) |
-| mpv-android | [Android TV banner](https://github.com/mpv-android/mpv-android/blob/3ea7bc3f94c75d239fbb1d34baad031e5b498cf6/app/src/main/res/mipmap-xhdpi/ic_banner.png) | [Project license](https://github.com/mpv-android/mpv-android/blob/3ea7bc3f94c75d239fbb1d34baad031e5b498cf6/LICENSE) |
-| LocalSend | [Android TV banner](https://github.com/localsend/localsend/blob/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/app/android/app/src/main/res/drawable/banner.png) | [Project license](https://github.com/localsend/localsend/blob/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/LICENSE) |
-| NOVA Video Player | [Android TV banner](https://github.com/nova-video-player/aos-Video/blob/nova/src/community/res/drawable-xhdpi/androidtv_banner.png) | [Project license](https://github.com/nova-video-player/aos-Video/blob/nova/LICENSE.txt) |
+| VLC | [Cone by Stephane Soppera](https://images.videolan.org/images/goodies/cone-soppera10-large.png) | [VideoLAN · условия для логотипа / logo terms](https://www.videolan.org/goodies.html#cones) |
+| mpv-android | [Android TV banner](https://github.com/mpv-android/mpv-android/blob/3ea7bc3f94c75d239fbb1d34baad031e5b498cf6/app/src/main/res/mipmap-xhdpi/ic_banner.png) | [MIT](https://github.com/mpv-android/mpv-android/blob/3ea7bc3f94c75d239fbb1d34baad031e5b498cf6/LICENSE) |
+| LocalSend | [Android TV banner](https://github.com/localsend/localsend/blob/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/app/android/app/src/main/res/drawable/banner.png) | [Apache 2.0](https://github.com/localsend/localsend/blob/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d/LICENSE) |
+| NOVA Video Player | [Android TV banner](https://github.com/nova-video-player/aos-Video/blob/a4201da57f3e946451541f510e78c0c9142e8d4f/src/community/res/drawable-xhdpi/androidtv_banner.png) | [Apache 2.0](https://github.com/nova-video-player/aos-Video/blob/a4201da57f3e946451541f510e78c0c9142e8d4f/LICENSE.txt) |
 | Just Player | [Android TV banner](https://github.com/moneytoo/Player/blob/11750562b5722b7786a24a5c15627c1dd56e08aa/app/src/main/res/mipmap-xhdpi/banner.png) | [Unlicense](https://github.com/moneytoo/Player/blob/11750562b5722b7786a24a5c15627c1dd56e08aa/LICENSE) |
 | Kodi® | [Official logo](https://kodi.wiki/view/Official:Media_center_logos) | [XBMC Foundation](https://kodi.wiki/view/Official:Trademark_Policy) |
 
 Kodi® is a registered trademark of the XBMC Foundation.
 
-Project licenses are listed for reference. Trademarks remain subject to the owners’ terms. [Apache License 2.0](../app/src/main/assets/Apache-2.0.txt).
+**При повторном использовании.** В скриншотах, роликах и PDF плитки показывают, какое приложение можно открыть. Лицензии в таблице относятся к проектам. Права на знаки проверяйте отдельно у их владельцев. Сохраняйте указания авторов и условия для фотографий. Для Kodi® используйте оригинальное изображение по [правилам XBMC Foundation](https://kodi.wiki/view/Official:Trademark_Policy). Если ваш сценарий использования выходит за рамки этих правил, запросите разрешение или замените плитку собственной.
+
+**Reusing these materials.** The tiles in the screenshots, videos and PDFs identify apps a user can open. The table lists project licenses. Check trademark terms separately and retain the photo credits and license notices. Use the original Kodi® artwork under the [XBMC Foundation policy](https://kodi.wiki/view/Official:Trademark_Policy). For uses outside that policy, get permission or substitute your own tile.
+
+[Apache License 2.0 · Section 6, Trademarks](../app/src/main/assets/Apache-2.0.txt)
 
 <details>
 <summary>VideoLAN and mpv-android notices</summary>

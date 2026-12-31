@@ -44,7 +44,7 @@ Source commit `1cb9da6a1547a9cc1d3fe09d65d1cecc60baf92a`. APK size 9.6 MB. File 
 
 Our **Xiaomi Mi Box S (MIBOX4) running Android TV 9** had 1.6 GiB of storage left. We wanted our favorite apps in a single row and measured how much RAM the new home screen would use.
 
-| Everyday use | Before | With PanoramaTV |
+| Everyday use | Before | PanoramaTV 1.0.0, build 1 |
 |---|---|---|
 | Find an app | Google recommendations and the PatchWall storefront followed the first row | Six favorites in the first row. Press **Down** once for the rest |
 | Home screen memory | Google used **63.1 MiB** | PanoramaTV used **23.2 MiB** and **19.9 MiB** after reboot |
@@ -52,7 +52,7 @@ Our **Xiaomi Mi Box S (MIBOX4) running Android TV 9** had 1.6 GiB of storage lef
 | Room to install | **1.6 GiB free out of 5.0 GiB** | The download is **9.6 MB**. We had room to install it without removing other apps |
 | Return to the TV | Home opened the Google launcher | Our tiles returned after wake. PanoramaTV opened automatically after reboot |
 
-The home screen used **39.9 MiB less RAM** in our first comparison. We measured both launchers on the same box on different days, after disabling optional services. We did not measure the time between a button press and a visible response.
+In our first comparison, the PanoramaTV process (build 1) used **about 40 MiB less RAM** than Google's launcher process. We calculated the difference using the medians of the [raw readings in KiB](measurements.csv) before rounding. We measured both launchers on the same box on different days after disabling several services. We did not measure the time between a button press and a visible response.
 
 **To try it, [install the APK](INSTALL-EN.md)** and open PanoramaTV from Apps. With your usual launcher still the default, press Back on the first row to leave. You can keep all Xiaomi services enabled.
 
@@ -89,9 +89,9 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 
 ## How much memory does it use?
 
-In the first run, PanoramaTV used **about 40 MiB less RAM** than Google’s launcher. After a reboot, we followed the same route through the tiles. The process used **19.9 MiB** and the median frame time stayed at **6 ms**.
+**These measurements cover build 1.** [Build 2](#build2) added the Prime Video handler. We did not repeat the memory, CPU or frame time measurements for that build. After rebooting with build 1, we followed the same route through the tiles. The process used **19.9 MiB** and the median frame time stayed at **6 ms**.
 
-| Metric | Google | PanoramaTV 1.0.0 | After reboot |
+| Metric | Google | PanoramaTV, build 1 | Build 1 after reboot |
 |---|---:|---:|---:|
 | Process memory, median PSS | 63.1 MiB | 23.2 MiB | 19.9 MiB |
 | Median frame time | 17 ms | 6 ms | 6 ms |
@@ -99,7 +99,7 @@ In the first run, PanoramaTV used **about 40 MiB less RAM** than Google’s laun
 | Frames marked as janky | 188 of 372 | 0 of 532 | 1 of 534 |
 | High input latency flags | 219 of 372 | 532 of 532 | 107 of 534 |
 
-**With the home screen idle**, PanoramaTV used about **0.02%** of total CPU time across all cores over 26.1 seconds. We have no comparable CPU reading for Google. We didn’t measure how quickly films started or the TV responded to remote presses.
+**With the home screen idle**, PanoramaTV (build 1) used about **0.02%** of total CPU time across all cores over 26.1 seconds. We have no comparable CPU reading for Google. We didn’t measure how quickly films started or the TV responded to remote presses.
 
 <details>
 <summary>How to repeat the test and read the data</summary>
@@ -136,7 +136,7 @@ We started with **1.6 GiB free out of 5.0 GiB** for apps and their data. Disable
 
 ### How much RAM was available?
 
-The system had 1,022.3 MiB available before the first change, 1,013.9 MiB during the PanoramaTV test and 1,091.7 MiB after rebooting with the same launcher. Android uses RAM for caching and background tasks. A video player may receive only part of the memory saved by the launcher.
+The system had 1,022.3 MiB available before the first change, 1,013.9 MiB during the PanoramaTV test (build 1) and 1,091.7 MiB after rebooting with the same launcher. Android uses RAM for caching and background tasks. A video player may receive only part of the memory saved by the launcher.
 
 <details>
 <summary>What we measured when disabling services</summary>

@@ -1,22 +1,113 @@
-Help me set up or undo the Prime Video shortcut in PanoramaTV. Ask which I want. Explain each change and wait for separate approval. Leave Home and system apps unchanged. Do not disable Prime Video, read logs or publish anything.
+Help me with the Prime Video button in PanoramaTV 1.0.0, build 2. Ask what
+I want to do. Explain each change and wait for separate approval. Leave Home,
+system apps and other handlers unchanged. Never disable Prime Video or any
+launcher. Do not use root, read logs or publish anything. If you stop at any
+point, complete step 6.
 
-1. Open Control Center → Remote buttons → Prime Video. Check the current action. The handler and autostart are off by default. To undo, go to step 5. Check for other handlers, including other Panorama installations. Never run two at once. If the stock Prime Video app also opens, the button can launch two apps. Stop and report any conflict. Ask me to choose a mode from step 4 before granting access.
+1. Establish my goal
+Open Control Center → Remote buttons → Prime Video. Record the current action,
+handler and autostart settings. Both the handler and autostart are off by default.
+To turn off or reset the shortcut without revoking access, go to step 5.
+No ADB is needed. To revoke access, start with step 2 even if the shortcut
+is already off. If the menu entry is missing, do not enable the handler or
+grant permission.
 
-2. For setup or revocation, use ADB with my consent. Do not scan the network. Replace SERIAL with the device I confirm, listed as device in adb devices -l. Run Android commands via adb -s SERIAL shell. Check am get-current-user (0). Use getprop to check ro.product.model (MIBOX4), ro.product.device (oneday), ro.build.version.sdk (28) and ro.build.display.id (PI.3933 release-keys).
-P = org.panoramatv.androidtv. Use dumpsys package P to verify 1.0.0, versionCode 2, the READ_LOGS declaration and grant status for user 0. Find base.apk with pm path --user 0 P and copy it locally with adb -s SERIAL pull. Run apksigner verify -Werr --print-certs base.apk. Require one signer with certificate SHA-256
+For setup, check for another handler, including other Panorama installations.
+If the button already launches an app outside PanoramaTV, stop before granting
+access. Ask me to choose an available action and a mode from step 4.
+Make no changes until I choose.
+
+2. Verify the device, app and permission
+Before connecting, record the initial developer options, USB debugging and
+network debugging settings. Use ADB only with my approval. Never scan the
+network or open ports. Use only the device SERIAL I confirm, listed as
+device in adb devices -l. Run Android commands via adb -s SERIAL shell.
+Check am get-current-user (0). Use getprop to check ro.product.model (MIBOX4),
+ro.product.device (oneday), ro.build.version.release (9), ro.build.version.sdk
+(28) and ro.build.display.id (PI.3933 release-keys).
+Ask which launcher opens when I press Home from Android Settings.
+
+Run
+adb -s SERIAL shell dumpsys package org.panoramatv.androidtv
+Verify installation for user 0, versionName=1.0.0 and versionCode=2.
+Check that the app declares android.permission.READ_LOGS. Separately record
+whether this package has access for the primary profile. Look for
+android.permission.READ_LOGS: granted=true in the grants. The requested
+permissions list alone is insufficient.
+
+Run
+adb -s SERIAL shell pm path --user 0 org.panoramatv.androidtv
+Replace DEVICE_PATH with the path to base.apk without the package: prefix.
+In a new private folder on the computer, run
+adb -s SERIAL pull DEVICE_PATH base.apk
+apksigner verify -Werr --print-certs base.apk
+Require one signer with certificate SHA-256
 a24be41cf1274f1dffe6c4bda52c3aba2157a19828aec5c4d5651aa10550bcb8
-Stop on error or mismatch. For revocation, continue with the revoke command in step 5.
+Stop on error, mismatch or ambiguity.
+Before changing access in step 3 or 5, recheck the device, profile and grant.
+Record the PID with
+adb -s SERIAL shell pidof org.panoramatv.androidtv
+An empty PID means the app is not running.
+For revocation, skip steps 3–4 and follow step 5 from the beginning.
 
-Before granting access, check adb -s SERIAL shell pidof org.panoramatv.androidtv. An empty result means the app is not running.
-
-3. Explain that READ_LOGS gives the entire app access to system logs, potentially including private data from other apps. If missing, get my separate explicit approval to grant it, then run
+3. Offer to grant access
+READ_LOGS gives the entire PanoramaTV app access to system logs. They may
+contain private data from other apps. If already granted, go to step 4.
+Otherwise explain the risk. Tell me that a working fallback launcher is
+needed for safe revocation. Get my separate explicit approval to grant
+access. Only then run
 adb -s SERIAL shell pm grant --user 0 org.panoramatv.androidtv android.permission.READ_LOGS
-Verify granted=true. For a new grant, compare the PID. If the previous process ended, open PanoramaTV and verify the new PID. No reboot is needed in that case. If the previous process remains and PanoramaTV is not the default Home app, ask before returning to the current Home screen. Confirm that PanoramaTV is in the background and its handler is off. Only then run adb -s SERIAL shell am kill --user 0 org.panoramatv.androidtv, reopen PanoramaTV and verify that the PID changed. Do not use force-stop. If the PID did not change or PanoramaTV is the default Home app, check for a safe way back before suggesting a reboot. Explain the interruption and ask for separate approval. Recheck the device, Home and permission.
+Check granted=true again via dumpsys package. A fresh process is needed.
+Apply the restart safeguards below. If setup cannot continue or I change
+my mind, offer to revoke the new grant under all conditions in step 5.
 
-4. Prime Video → Choose action → my chosen installed app or Recent apps → OK. This saves the action without starting the handler. Select Turn on and choose the agreed mode. “Until reboot” works until the process stops, the box reboots or the app updates. It resumes after sleep if the process survives. Select Enable autostart only with my separate approval. If I choose neither mode, select Cancel, offer to revoke access and skip the test. Ask me to press the physical button once from Home and once from another app. Confirm that each press opens my choice exactly once. Go to step 6.
+4. Set up and test the button
+Prime Video → Choose action → an installed app or Recent apps → OK. Keep
+the current choice if it is correct. Changing the action turns off the handler
+and autostart. Select Turn on and the agreed mode. “Until reboot” works until
+the process stops, the box reboots or the app updates. It resumes after sleep
+if the process survives. Select Enable autostart only with separate approval.
+If I change my mind, select Cancel, skip testing and offer to revoke any
+access granted in this session under step 5.
 
-5. Turn off stops the handler and autostart. Reset shortcut also clears the action. Both leave READ_LOGS granted. To revoke, first stop the handler with my permission. If the device and signature have not been checked, verify them as in step 2. Skip steps 3–4. If granted, warn that revocation may stop the app, verify a working fallback launcher and only with separate approval run
+Ask me to press Prime Video once from Home. Only if the selected action runs
+exactly once, repeat the test from another app. Stop testing immediately on
+failure or a double launch, including the stock Prime Video app opening too.
+Offer to turn off the handler and separately revoke access granted for this
+test under step 5. If setup succeeds, go to step 6.
+
+5. Turn off the handler or revoke access
+Revocation requires all checks in step 2. If you have not completed them,
+do so and return to the start of this step. If the handler or autostart is
+on, select Turn off with my approval. This keeps the action. Reset shortcut
+also clears the action. Both leave READ_LOGS in place. If I only asked to
+turn off or reset the shortcut, go to step 6.
+
+Before revocation, confirm that the handler and autostart are off. Recheck
+the grant. If already absent, go to step 6. Warn me that revocation may stop
+PanoramaTV. Use the remote to verify a working alternative launcher first.
+If PanoramaTV is the only working launcher or the fallback is unverified,
+stop and tell me access remains. Otherwise get my separate explicit
+approval for revocation itself. Only then run
 adb -s SERIAL shell pm revoke --user 0 org.panoramatv.androidtv android.permission.READ_LOGS
-Verify that the grant is gone and the Home button works. If the old process remains, use the same restart safeguards as in step 3. Do not grant the permission again.
+Recheck via dumpsys package. Verify that READ_LOGS is no longer granted and
+the Home button works. If the old PID remains, follow the safeguards below.
+Do not grant permission again.
 
-6. Report what you verified and what remains enabled. Help restore the original debugging settings.
+Restart safeguards after changing access in steps 3 and 5
+If the old process has ended, open PanoramaTV and verify the new PID.
+If the PID is unchanged, never stop the current or only working launcher.
+Only if Home opens another working launcher, PanoramaTV is in the background,
+the handler is off and I separately approve ending the background process, run
+adb -s SERIAL shell am kill --user 0 org.panoramatv.androidtv
+Reopen PanoramaTV and verify the PID changed. Do not use force-stop. If a
+reboot is needed, first verify a working fallback launcher, explain what will
+be interrupted and get separate approval. After reboot, verify the device,
+profile, Home and permission again. Stop if anything is unconfirmed.
+
+6. Finish on every exit
+Report what you verified, how the button is configured and whether log access
+remains. Flag anything unverified. Use adb disconnect SERIAL only for a network
+connection you opened. Help restore any developer options, USB and network
+debugging settings changed during this session using the remote. Disconnecting
+the ADB client alone does not turn off network debugging.
