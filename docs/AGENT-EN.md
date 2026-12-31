@@ -1,24 +1,28 @@
-# Prepare Mi Box 4 with an AI agent
+# Agent guides for Mi Box 4
 
-[Русский](AGENT.md) · [Measurements](RESULTS-EN.md) · [Install and restore](INSTALL-EN.md)
+[Русский](AGENT.md) · [Overview](../README-EN.md) · [Before and after](RESULTS-EN.md) · [Install and restore](INSTALL-EN.md)
 
-Use the copy button on the text block below and paste it into Codex or a local agent with terminal access. Have your remote ready. You do not need an APK for this step.
+**Choose one task.** To try PanoramaTV, go straight to [installation](INSTALL-EN.md). You can do that without an agent.
 
-The agent checks your device, records how to restore the initial state, measures memory and asks before each optional change. It rechecks the box after an optional reboot, reports the results and **stops before installation**.
+| Goal | Prompt to use |
+|---|---|
+| Check the box and optionally disable up to five background components | [Before installation](#prepare). The agent records how to restore the initial state, asks before each change, compares measurements and stops before installing the APK. |
+| Assign Netflix or a spare button | [Remote-only guide](REMOTE-EN.md#agent). No log access needed. |
+| Set up Prime Video or revoke log access | [Dedicated build 2 guide](#prime-agent). Requires supported firmware, a computer with ADB and your approval. |
 
-We tested these steps on **Mi Box 4 running Android TV 9, firmware PI.3933**. The agent checks that the primary Android profile is active. The number `0` in the commands identifies this profile. You do not need to create an account.
+<a name="prepare"></a>
 
-Just want to try PanoramaTV? [Go straight to installation](INSTALL-EN.md). All five changes are optional. The agent grants no app permissions during preparation.
+## Before installation
 
-**Already installed PanoramaTV 1.0.0, build 2?** For Netflix, use the [remote-only guide](REMOTE-EN.md#agent). The optional Prime Video shortcut requires separate access to system logs. On a Mi Box 4 with PI.3933, we updated from build 1 and opened YouTube with the Prime Video button.
+Tested on **Mi Box 4 with Android TV 9 and PI.3933**. The number `0` in the commands identifies the primary Android profile. No new account is needed.
 
-[How the Prime Video button works](REMOTE-EN.md#prime) · [Download the Prime Video prompt (TXT)](Prime-Video-EN.txt)
+Copy the block below into Codex or another agent with terminal access on your computer. Have your remote ready. No APK is needed for measurements. The agent grants no app permissions. All five changes are optional.
 
 <details>
 <summary>Connect the box to a computer</summary>
 
 1. Use the same trusted home network. Install [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on the computer and [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools) to check the APK.
-2. Open Settings → Device Preferences → About. If developer options are hidden, press OK on Build seven times. Enable USB debugging under Developer options. The menu names can vary.
+2. Record whether developer options and debugging are enabled. Open Settings → Device Preferences → About. If developer options are hidden, press OK on Build seven times. Enable USB debugging under Developer options. The menu names can vary.
 3. Look up the address in network settings. If the box already accepts ADB over Wi-Fi, share its address and port with the agent only in a private session. Confirm your own computer’s key on the TV. If refused, stop. Android 9 may require an initial USB connection. Never forward a port on the router.
 4. Restore temporary debugging settings afterwards. Disconnecting an ADB client does not disable network debugging on the box.
 
@@ -157,12 +161,23 @@ End the task here. Do not install an APK or change the launcher.
 
 [Next step · Verify and install the APK](INSTALL-EN.md)
 
+<a name="prime-agent"></a>
+
 ## After installation · Optional Prime Video setup
 
 In build 2 the handler and autostart are off by default. This option is available only on `MIBOX4` (`oneday`), Android TV 9, `PI.3933 release-keys`. Skip this step if **Prime Video** is missing from **Remote buttons**.
 
 **Log access requires separate approval.** The entire PanoramaTV app gets `READ_LOGS`. System logs can contain private data from other apps. Turning off the handler or resetting the shortcut leaves access in place. Revoking access through ADB also requires your approval and may stop the app. Check that you have a working fallback launcher first.
 
-[Set up or undo the shortcut](REMOTE-EN.md#prime) · [Download the separate agent prompt (TXT)](Prime-Video-EN.txt)
+**[Open the Prime Video prompt](Prime-Video-EN.txt)**
+
+Copy the entire text into a private chat with an agent that can use your computer’s terminal. Say whether you want to set up the button, turn it off or revoke access.
+
+1. The agent checks your device, firmware, installed version and signature. Record the original debugging settings before starting. Stop if another app already handles the button.
+2. To activate the shortcut, pick an app and a mode. After the first grant the agent checks whether the PanoramaTV process has changed. Our test box needed no reboot.
+3. In “Until reboot” mode we pressed the button in PanoramaTV and in Android Settings. YouTube opened once per press. If two apps launch, stop the test and discuss undoing the changes with your agent.
+4. For revocation, follow all safeguards in step 5 of the prompt. Turn off the handler and verify a working fallback launcher first. Approve revocation separately, check the permission and Home button, then restore debugging settings.
+
+[Mi Box 4 test results](RESULTS-EN.md#build2) · [Modes and undo steps](REMOTE-EN.md#prime)
 
 [ADB](https://developer.android.com/tools/adb) · [Android 9 package commands](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-9.0.0_r1/services/core/java/com/android/server/pm/PackageManagerShellCommand.java#L199) · [Package states](https://developer.android.com/reference/android/content/pm/PackageManager#COMPONENT_ENABLED_STATE_DISABLED_USER)

@@ -2,7 +2,7 @@
 
 [Русский](RESULTS.md) · [Overview](../README-EN.md) · [Install and restore](INSTALL-EN.md) · [Remote buttons](REMOTE-EN.md) · [Download PDF](media/PanoramaTV-MiBox4-EN.pdf)
 
-**Press Home and your apps are right there.** Our Mi Box used to show rows of film picks and PatchWall suggestions below the apps. Now a mountain lake fills the screen. Move one tile from VLC to mpv and the lake gives way to an autumn forest.
+**Open PanoramaTV to see your favorite apps.** Our Mi Box used to show rows of film picks and PatchWall suggestions below the apps. Now a mountain lake fills the screen. Move one tile from VLC to mpv and the lake gives way to an autumn forest.
 
 | Before · Android TV | After · PanoramaTV |
 |---|---|
@@ -23,16 +23,16 @@ The shortcut is off by default and requires separate permission to access system
 
 **Build 2 checks.** All 188 automated tests passed, including 26 for Prime Video. Android Lint reported no errors or warnings. Gitleaks found no secrets. APK signatures v2 and v3 were verified with the previous signing certificate.
 
-**Tested on a Mi Box 4 with Android TV 9 and PI.3933.** We updated from build 1 without clearing app data. The installed APK matched the verified file and signing certificate. In “Until reboot” mode, we pressed Prime Video once in PanoramaTV and once in Android Settings. YouTube opened immediately and only once each time. We then stopped the handler and revoked log access.
+**Tested on a Mi Box 4 with Android TV 9 and PI.3933.** We updated from build 1 without clearing app data. The installed APK matched the verified file and signing certificate. In “Until reboot” mode, we pressed Prime Video once in PanoramaTV and once in Android Settings. YouTube opened immediately and only once each time. We did not need to reboot the box. We then stopped the handler and revoked log access.
 
 The stock Prime Video app was already disabled on this box. We paused the other button handler for the test. This test did not cover a clean install of build 2, autostart, sleep, reboot or the physical Netflix button.
 
-All memory, CPU and frame measurements below were taken with build 1, before the Prime Video handler was added.
+Measurements for PanoramaTV itself cover build 1, before the Prime Video handler was added. We did not repeat the RAM, CPU or frame timing measurements for build 2.
 
 <details>
 <summary>Identify build 2</summary>
 
-PanoramaTV 1.0.0 · version code 2 · `org.panoramatv.androidtv` · [Check the file](INSTALL-EN.md) · [Signing certificate](../SECURITY.md#проверка-подписи)
+PanoramaTV 1.0.0 · version code 2 · `org.panoramatv.androidtv` · [Check the file](INSTALL-EN.md) · [Signing certificate](../SECURITY-EN.md#verify)
 
 Source commit `1cb9da6a1547a9cc1d3fe09d65d1cecc60baf92a`. APK size 9.6 MB. File SHA-256 for `PanoramaTV-1.0.0.apk`
 
@@ -81,7 +81,7 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 3. **Installed one empty test app.** A fourth row appeared without a restart. After launch, the app appeared in Recent apps. The first option in the removal dialog was Cancel. We tried cancelling, then confirmed removal in Android. The tile disappeared. The previous launcher had no removal option.
 4. **Opened all ten gallery options.** With online photos enabled, Places showed Lake Constance with a Russian caption. We switched the app to English, saw English descriptions, and restored the original language. Both scheduled jobs disappeared when we disabled downloads.
 5. **Left the remote alone.** With a one-minute timer, the tiles were still visible at 50 seconds. By 62 seconds the screensaver was running. A waterfall in Laos gave way to a forest in Germany. We restored the original three-minute timer.
-6. **Installed the same APK again.** The previous launcher appeared temporarily. Home opened PanoramaTV without asking us to choose again.
+6. **Installed the same APK again.** The previous launcher appeared temporarily. Home opened PanoramaTV without asking us to choose again. We later tested the [upgrade from build 1 to build 2](#build2) separately.
 7. **Checked sleep and reboot.** The PanoramaTV tiles reappeared after wake. A full reboot brought up PanoramaTV without prompting or requiring a key press.
 8. **Restored the previous launcher.** We pressed Home on the physical remote from Settings and our usual launcher opened straight away. We then reopened PanoramaTV from Apps and checked both Back and Home.
 
@@ -126,7 +126,7 @@ The `public_100` rows refer to build 1 and `public_100_after_boot` to the same b
 - **Mi Channel.** We turned off Xiaomi channels. They were idle when we measured memory.
 - **Xiaomi Web Content.** We disabled Xiaomi web panels, which were also idle. We kept the system WebView used by other apps enabled.
 
-All five components stayed disabled after reboot. The update service kept running. We didn’t test whether all data collection stopped.
+All five components stayed disabled after reboot. The Xiaomi update service kept running. We did not test installing an update. We didn’t test whether all data collection stopped.
 
 **How much RAM did that free up?** We measured 15.2 MiB for analytics and 25.7 MiB for PatchWall in separate tests. Android reallocates memory among apps and its cache. Adding those two numbers would overstate what we can promise a player. We saw no consistent increase in available RAM from disabling the services.
 
@@ -159,7 +159,7 @@ The [optional preparation prompt](AGENT-EN.md) asks for approval before each cha
 <details>
 <summary>Identify build 1 used for the measurements</summary>
 
-PanoramaTV 1.0.0 · version code 1 · package `org.panoramatv.androidtv` · [verify the signature](../SECURITY.md#проверка-подписи)
+PanoramaTV 1.0.0 · version code 1 · package `org.panoramatv.androidtv` · [verify the signature](../SECURITY-EN.md#verify)
 
 Source commit `234fc80469d5660f6c21458150e1d95057972ff1`. All 162 local tests passed. Android Lint reported no errors or warnings.
 

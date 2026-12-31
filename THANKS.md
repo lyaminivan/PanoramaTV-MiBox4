@@ -8,7 +8,7 @@
 
 **Для Mi Box 4** мы объединили эти идеи, добавили смену фона при выборе приложения, раскрывающуюся вниз сетку, центр управления и галерею. Перевели интерфейс на русский и английский. Оболочку можно открыть из списка приложений и попробовать до смены главного экрана.
 
-Спасибо EnnaKenT за подход к кнопке Netflix, JorickGU за Photo Screensaver, shivamsingh262 за Photo Prints, nottoobright за пруд, magicdude4eva за планетарий и TylerBuza за зимний домик. Гору на плитке снял Linford Miles.
+Спасибо EnnaKenT за подход к кнопке Netflix, авторам [TV Remote Mapper](https://github.com/bycop/remote-mapper) за идею распознавания Prime Video, JorickGU за Photo Screensaver, shivamsingh262 за Photo Prints, nottoobright за пруд, magicdude4eva за планетарий и TylerBuza за зимний домик. Гору на плитке снял Linford Miles.
 
 [Все источники и лицензии](THIRD_PARTY.md) · [Авторы фотографий](app/src/main/assets/COMMONS.txt)
 

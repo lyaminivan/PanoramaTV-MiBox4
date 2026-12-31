@@ -8,7 +8,7 @@
 
 **For Mi Box 4**, we brought these ideas together with per-app backgrounds, a grid that expands downwards, Control Center and a screensaver gallery. We added Russian and English controls. You can try Panorama from Apps before changing your default launcher.
 
-Thanks to EnnaKenT for the Netflix shortcut approach, JorickGU for Photo Screensaver, shivamsingh262 for Photo Prints, nottoobright for Koi Pond, magicdude4eva for Orrery and TylerBuza for Winter Cabin. Linford Miles photographed the mountain on the app tile.
+Thanks to EnnaKenT for the Netflix shortcut approach, the [TV Remote Mapper](https://github.com/bycop/remote-mapper) contributors for the Prime Video detection idea, JorickGU for Photo Screensaver, shivamsingh262 for Photo Prints, nottoobright for Koi Pond, magicdude4eva for Orrery and TylerBuza for Winter Cabin. Linford Miles photographed the mountain on the app tile.
 
 [Sources and licenses](THIRD_PARTY.md) · [Photography credits](app/src/main/assets/COMMONS.txt)
 

@@ -48,9 +48,9 @@ mpv-android · [Original notice with author contact](https://github.com/mpv-andr
 
 ## Фотографии · Photography
 
-Баннер основан на фотографии Linford Miles. Для экранов и видеоряда снимки кадрированы, масштабированы или затемнены, поверх добавлены интерфейс и текст. Адаптации фотографий сохраняют лицензии оригиналов. [Полный список авторов и источников](../app/src/main/assets/COMMONS.txt).
+Для баннера и [обложки для ссылок](media/social-preview.jpg) использована фотография Linford Miles. Для экранов и видеоряда снимки кадрированы, масштабированы или затемнены, поверх добавлены интерфейс и текст. Адаптации фотографий сохраняют лицензии оригиналов. [Полный список авторов и источников](../app/src/main/assets/COMMONS.txt).
 
-The header uses a photo by Linford Miles. Photos in the screenshots and videos were cropped, resized or shaded, with interface and text overlays. Adapted photos retain their respective licenses. [Image credits and sources](../app/src/main/assets/COMMONS.txt).
+The header and [social preview](media/social-preview.jpg) use a photo by Linford Miles. Photos in the screenshots and videos were cropped, resized or shaded, with interface and text overlays. Adapted photos retain their respective licenses. [Image credits and sources](../app/src/main/assets/COMMONS.txt).
 
 | Снимок · Photo | Автор · Credit | Лицензия · License |
 |---|---|---|

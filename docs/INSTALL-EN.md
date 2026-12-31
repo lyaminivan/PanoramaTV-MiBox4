@@ -10,9 +10,13 @@
 2. Confirm you can reach Settings and return to the original launcher using the Home button. Record the current launcher and how to restore it.
 3. To reproduce [our measurements](RESULTS-EN.md), use the [agent prompt](AGENT-EN.md). The agent checks access, saves the initial state, offers five optional changes individually, measures again and stops before installation. Otherwise continue to step 2.
 
-## 2. Verify the APK
+<a name="download"></a>
 
-The public release uses package `org.panoramatv.androidtv`, version 1.0.0, version code `2`. Download `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt` from the same entry in [Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases). Run the command for your computer in the download folder.
+## 2. Get and verify the APK
+
+Open **[Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** in this repository and find **PanoramaTV 1.0.0, build 2**. Under **Assets**, download `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt`. Transfer only the APK to your box. **Source code** contains the project files. If the release or either file is missing, wait for the release to be published.
+
+The public release uses package `org.panoramatv.androidtv`, version 1.0.0, version code `2`. Run the command for your computer in the download folder.
 
 | System | Command |
 |---|---|
@@ -20,7 +24,7 @@ The public release uses package `org.panoramatv.androidtv`, version 1.0.0, versi
 | Linux | `sha256sum PanoramaTV-1.0.0.apk` |
 | Windows PowerShell | `Get-FileHash .\PanoramaTV-1.0.0.apk -Algorithm SHA256` |
 
-Compare your result with the `PanoramaTV-1.0.0.apk` line in `SHA256SUMS.txt`. The source archive has its own checksum. Verify the [signing certificate](../SECURITY.md#проверка-подписи). Stop on any mismatch.
+Compare your result with the `PanoramaTV-1.0.0.apk` line in `SHA256SUMS.txt`. The source archive has its own checksum. Verify the [signing certificate](../SECURITY-EN.md#verify). Stop on any mismatch.
 
 **How to identify build 2.** Both builds use the filename `PanoramaTV-1.0.0.apk`. Build 2 has version code `2` and the following file SHA-256.
 
@@ -49,5 +53,8 @@ On PI.3933 Google retained priority during an early test. Switching required sep
 ## Restore and update
 
 1. Restore the original launcher in Android or clear PanoramaTV’s default action and choose again. Test the Home button from Settings and another app. If recovery fails, keep PanoramaTV installed.
-2. To undo cleanup, follow the agent’s log in reverse. Restore only packages changed in this session. Use `default-state` for original state `0` and `enable` for `1`. Recheck each feature. Removing PanoramaTV does not restore packages.
-3. Update in place with the same signing certificate and a higher version code. Uninstalling erases preferences, history and cache.
+2. If you changed your remote, [reset Netflix](REMOTE-EN.md#netflix) and turn off the [Prime Video handler](REMOTE-EN.md#prime). Reset its action too if you want to remove the shortcut. Changing launchers or resetting the button leaves log access in place. If you granted `READ_LOGS`, follow the [revocation guide](AGENT-EN.md#prime-agent) and check the Home button again.
+3. To undo cleanup, follow the agent’s log in reverse. Restore only packages changed in this session. Use `default-state` for original state `0` and `enable` for `1`. Recheck each feature. Removing PanoramaTV does not restore packages.
+4. To remove PanoramaTV, confirm that Home opens your previous launcher. In Android Settings, go to **Apps → PanoramaTV → Uninstall**. This erases the app’s settings, history and cache.
+
+**To update**, skip the restore steps. Check the [new file and its signature](#download). Install it over the existing app with the same signing certificate and a higher version code.

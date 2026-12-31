@@ -49,6 +49,10 @@ In **PanoramaTV 1.0.0, build 2**, open **Control Center → Remote buttons → P
 
 [Agent prompt to set up or turn off the Prime Video shortcut](Prime-Video-EN.txt)
 
+**[On-device test](RESULTS-EN.md#build2).** After granting access, the agent checks whether the app process has changed. Our Mi Box did not need a reboot. The temporary mode worked from PanoramaTV and Android Settings.
+
+**Truncated Russian text.** Some Russian hints were cut off on our test TV. The full mode descriptions and revocation steps are below.
+
 ### Which mode should I choose?
 
 | Mode | When it works |
@@ -67,12 +71,14 @@ Log reading pauses during sleep. On wake, the service processes new presses if i
 
 **Undo.** Choose **Turn off** to stop the service and autostart while keeping your selection. **Reset shortcut** also clears your selection. Both options and the end of a temporary session **leave log access in place**. Use ADB to revoke it.
 
+If two apps respond to one press, stop the test. Ask the agent to confirm each step before turning off the handler and revoking access granted for the test. [Agent instructions](AGENT-EN.md#prime-agent).
+
 <details>
 <summary>Grant or revoke system log access via ADB</summary>
 
 [READ_LOGS](https://developer.android.com/reference/android/Manifest.permission#READ_LOGS) gives **the entire app** access to system logs that may contain private data from other apps. The handler looks for the system button event without saving or sending logs.
 
-Use a trusted computer and your own box. Replace `SERIAL` with its identifier listed as `device` in `adb devices -l`. Check that the primary Android profile (ID 0) is active. Verify package `org.panoramatv.androidtv`, version code 2 and the [installed APK signature](../SECURITY.md#проверка-подписи). Check that the app declares `READ_LOGS`. Stop on any mismatch.
+Use a trusted computer and your own box. Replace `SERIAL` with its identifier listed as `device` in `adb devices -l`. Check that the primary Android profile (ID 0) is active. Verify package `org.panoramatv.androidtv`, version code 2 and the [installed APK signature](../SECURITY-EN.md#verify). Check that the app declares `READ_LOGS`. Stop on any mismatch. Step 2 of the [agent prompt](Prime-Video-EN.txt) explains how to retrieve and verify the installed `base.apk`.
 
 **Grant** only with the owner's explicit approval and only if missing.
 
@@ -128,4 +134,4 @@ Explain how to change or reset each shortcut.
 
 </details>
 
-[Try PanoramaTV](INSTALL-EN.md) · [Data and permissions](../SECURITY.md) · [About the images](MEDIA.md)
+[Try PanoramaTV](INSTALL-EN.md) · [Data and permissions](../SECURITY-EN.md) · [About the images](MEDIA.md)

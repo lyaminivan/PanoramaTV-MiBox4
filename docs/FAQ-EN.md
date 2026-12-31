@@ -30,4 +30,4 @@ Places includes 14 offline photos. Enabling **Online photos** requests descripti
 
 Updates can run in the background about once a day. Both languages share a cache of up to 24 photos and 48 MiB. To stop downloads, choose **Places → Online photos → Off**. If hidden, switch from Single photo to a slideshow. Changing screensavers alone leaves downloads enabled. To remove cached files, use **Clear cache** in Android’s App info screen.
 
-[Image credits](MEDIA.md) · [Security](../SECURITY.md)
+[Image credits](MEDIA.md) · [Security](../SECURITY-EN.md)

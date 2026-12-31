@@ -1,16 +1,18 @@
 ![PanoramaTV — Mi Box 4. Panorama over a mountain lake](docs/media/banner-en.jpg)
 
-[Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [AI prompt](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md)
+[Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [Agent guides](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md)
 
-**[Download the APK and checksums](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** · Version 1.0.0, build 2 · Tested on Xiaomi Mi Box 4 with Android TV 9 (PI.3933).
+**PanoramaTV 1.0.0 · Build 2** for Xiaomi Mi Box 4 with Android TV 9. Tested on firmware PI.3933.
+
+**[APK and checksums in Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases)** · [Verify the download](docs/INSTALL-EN.md#download) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
 ## Your favorite apps, one press away
 
-Press Home. Six favorite apps appear against a mountain lake. Move to the next tile and autumn trees fill the screen. Press **Down** for the rest. No ads or recommendation rows on the PanoramaTV launcher.
+Open PanoramaTV to see six favorite apps against a mountain lake. Move to the next tile and autumn trees fill the screen. Press **Down** for the rest. No ads or recommendation rows on the PanoramaTV launcher.
 
 ![First row on PanoramaTV](docs/media/home-en.jpg)
 
-**Try it without replacing your launcher.** [Install PanoramaTV 1.0.0](docs/INSTALL-EN.md) on Xiaomi Mi Box 4 with Android TV 9 and open it from Apps. Press Back on the first row to leave while your usual launcher is still the default. If Android asks for a launcher after installation, keep your current one for now.
+**Try it with your current launcher.** [Install PanoramaTV 1.0.0](docs/INSTALL-EN.md) and open it from Apps. Press Back on the first row to leave while your usual launcher is still the default. If Android asks for a launcher after installation, keep your current one for now.
 
 ## Two shortcuts for your favorite apps
 
@@ -21,7 +23,9 @@ Want to open VLC with Netflix and YouTube with Prime Video? **PanoramaTV 1.0.0, 
 
 The Prime Video shortcut is off by default. Only this shortcut requires a separate `READ_LOGS` grant via ADB. It gives the entire app access to system logs, which may contain private information from other apps.
 
-[Set up or turn off Prime Video with an agent](docs/Prime-Video-EN.txt) · [Build 2 test results](docs/RESULTS-EN.md#build2)
+On our test Mi Box, we pressed Prime Video once in PanoramaTV and once in Android Settings. Each press opened YouTube exactly once. The stock Prime Video app was already disabled on this device.
+
+[Set up or turn off Prime Video with an agent](docs/AGENT-EN.md#prime-agent) · [Build 2 test results](docs/RESULTS-EN.md#build2)
 
 ## From the original screen to PanoramaTV
 
@@ -41,6 +45,14 @@ We also turned off background analytics, the PatchWall storefront and Xiaomi cha
 
 Places includes 14 captioned photos. [Online photos from Wikimedia](docs/FAQ-EN.md#privacy) are off by default.
 
-The screenshots and video show a [sample layout](docs/MEDIA.md). On your TV, Panorama displays your installed apps.
+The screenshots and video show a [sample layout](docs/MEDIA.md). On your TV, PanoramaTV displays your installed apps.
 
-[Acknowledgments](THANKS-EN.md) · [Security](SECURITY.md) · [Build](docs/RELEASE.md) · [Licenses](THIRD_PARTY.md)
+## Support PanoramaTV
+
+If you enjoy PanoramaTV, you can [support Lyamin Studio on Boosty](https://boosty.to/lyaminstudio/donate) with an optional one-time tip. No subscription or recurring payments.
+
+Thank you for supporting the project and sharing your feedback!
+
+[Report a problem](SECURITY-EN.md#feedback) · [Code license · MIT](LICENSE)
+
+[Acknowledgments](THANKS-EN.md) · [Security](SECURITY-EN.md) · [Build](docs/RELEASE-EN.md) · [Licenses](THIRD_PARTY.md)
