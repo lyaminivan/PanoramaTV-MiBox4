@@ -10,25 +10,63 @@
 | Assign Netflix or a spare button | [Remote-only guide](REMOTE-EN.md#agent). No log access needed. |
 | Set up Prime Video or revoke log access | [Dedicated build 2 guide](#prime-agent). Requires supported firmware, a computer with ADB and your approval. |
 
+<a name="prime-agent"></a>
+
+## Set up Prime Video with an agent
+
+On Mi Box 4 with Android TV 9 and PI.3933, start with the remote. [Prime Video missing or already opens an app?](REMOTE-EN.md#prime)
+
+**Before you start.** This shortcut needs `READ_LOGS`. It lets the entire app read system logs that may contain private information. Access stays in place until you revoke it separately. The home screen and Netflix shortcut work without it.
+
+1. **On your TV**, open [Remote buttons](REMOTE-EN.md#menu), then **Prime Video** and **Choose action**. Select YouTube and press <kbd>OK</kbd>. Skip the selection if YouTube is already listed. If you see **Turn on**, go straight to step 5.
+2. **Connect your computer and Mi Box to the same home Wi-Fi network.** Keep the remote handy.
+3. **On your computer**, open Codex or another agent that can run commands. [Open the agent instructions](Prime-Video-EN.txt), copy the whole file and send it in a new private chat along with “Help me connect my Mi Box and open YouTube with the Prime Video button. Take me through one step at a time.”
+4. **Follow the prompts.** If the agent asks for the IP address, open network settings on your box and select your Wi-Fi network. Only approve your own computer on the TV. If you agree, approve log access separately. Wait for the agent to confirm that PanoramaTV has restarted.
+5. **Reopen the Prime Video menu** and select **Turn on**. Starting from Cancel, press <kbd>Down</kbd> once for a trial (**Until reboot**) or twice for regular use (**Enable autostart**). Press <kbd>OK</kbd>.
+
+**Test it** by closing the menu and pressing Prime Video once. YouTube should open exactly once. [If something goes wrong](REMOTE-EN.md#prime-off), stop testing.
+
+[Agent cannot find the box](#connect) · [Test results](RESULTS-EN.md#build2)
+
+<a name="undo"></a>
+
+### Undo the setup
+
+- Use **Turn off** to stop the shortcut and autostart. To clear the app selection too, choose **Reset shortcut**. Both work with the remote.
+- Log access remains after either action or a reboot. To revoke access, send [the same file](Prime-Video-EN.txt) to the agent and add “Turn off the Prime Video shortcut and help me revoke log access.”
+- The agent must follow step 2 in the file, then step 5 **from the beginning**. Revocation can stop PanoramaTV. First use the remote to test another working home screen. If you have no fallback, stop. Otherwise approve revocation separately. Ask the agent to confirm that access is gone and the Home button works.
+
+Restore your original developer options and debugging settings after setup or cancellation. [Full button guide](REMOTE-EN.md#prime).
+
+<a name="connect"></a>
+
+## If the agent cannot find your box
+
+The agent uses a tool called **ADB** to connect to the box. Even on the same Wi-Fi network, the box must allow the connection. You can be in different rooms as long as you can see the TV and use the remote.
+
+1. **On your computer**, open Codex or another agent with terminal access. Ask “Check whether ADB is installed. If it is missing, help me get it from Android’s website.” ADB is part of [Platform Tools](https://developer.android.com/tools/releases/platform-tools). The agent will also need [apksigner from Build Tools](https://developer.android.com/tools/apksigner) to verify PanoramaTV.
+2. **On your box**, open Android Settings, then **Device Preferences** and **About**. Record the initial state of developer options and debugging. If Developer options is hidden, highlight **Build** and press <kbd>OK</kbd> seven times. Go back one screen. Under **Developer options**, enable **USB debugging** only if you agree. Menu names can vary.
+3. **Open network settings** and select the connected Wi-Fi network. If the box already accepts ADB over Wi-Fi, give its IP address and port to the agent only in your private chat. Keep them out of GitHub.
+4. **Watch the TV.** If a debugging prompt appears, approve only your own computer. Ask the agent to check the connection. Android 9 may require USB for the first connection. If the connection fails, stop. Never forward a port on your router.
+5. **When done**, restore developer options, USB debugging and network debugging to their previous settings, even if the connection failed. Disconnecting the agent can leave debugging enabled on the box.
+
+[Back to Prime Video](#prime-agent) · [Go to preparation](#prepare) · [About ADB](https://developer.android.com/tools/adb)
+
 <a name="prepare"></a>
 
-## Before installation
+## Before installation · check the box with an agent
 
-Tested on **Mi Box 4 with Android TV 9 and PI.3933 release-keys**. The number `0` in the commands identifies the primary Android profile. No new account is needed.
+This is optional. To repeat our measurements on Mi Box 4 with Android TV 9 and PI.3933, follow these steps.
 
-Copy the block below into Codex or another agent with terminal access on your computer. Have your remote ready. No APK is needed for measurements. The agent grants no app permissions. All five changes are optional.
+1. Turn on the box and connect it to the same home Wi-Fi network as your computer.
+2. On your computer, open a new chat with Codex or another agent that can run commands on your computer.
+3. Copy **the entire block below** into the chat and send it. The agent runs the commands for you.
+4. Approve your own computer on the TV. [If it cannot connect](#connect), check debugging. The agent records the initial state and offers up to five changes. You can decline any of them.
+5. Save the measurements and undo instructions. The agent stops before [installing PanoramaTV](INSTALL-EN.md). Restore your previous debugging settings.
 
-<details>
-<summary>Connect the box to a computer</summary>
+In the commands, `0` means the main Android profile. No new account is needed. If you only want Prime Video, [skip this block](#prime-agent).
 
-1. Use the same trusted home network. Install [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) on the computer and [Android SDK Build Tools](https://developer.android.com/tools/releases/build-tools) to check the APK.
-2. Before making changes, record the state of developer options, USB debugging and network debugging if available. Open Settings → Device Preferences → About. If developer options are hidden, press OK on Build seven times. Enable USB debugging under Developer options. The menu names can vary.
-3. Look up the address in network settings. If the box already accepts ADB over Wi-Fi, share its address and port with the agent only in a private session. Confirm your own computer’s key on the TV. If refused, stop. Android 9 may require an initial USB connection. Never forward a port on the router.
-4. Restore any developer options and debugging settings you changed, even if the check was interrupted. Disconnecting an ADB client does not disable network debugging on the box.
-
-</details>
-
-## Copy this prompt
+## Agent instructions for preparation
 
 ```text
 Help me prepare my Xiaomi Mi Box 4 for PanoramaTV. Do not install anything
@@ -161,26 +199,5 @@ End the task here. Do not install an APK or change the launcher.
 ```
 
 [Next step · Verify and install the APK](INSTALL-EN.md)
-
-<a name="prime-agent"></a>
-
-## After installation · Optional Prime Video setup
-
-In **PanoramaTV 1.0.0, build 2**, the handler and autostart are off by default. This option is available only on `MIBOX4` (`oneday`), Android TV 9, `PI.3933 release-keys`. Skip this step if **Prime Video** is missing from **Remote buttons**.
-
-**Log access requires separate approval.** The entire PanoramaTV app gets `READ_LOGS`. System logs can contain private data from other apps. Turning off the handler or resetting the shortcut leaves access in place. Revoking access through ADB also requires your approval and may stop the app. Check that you have a working fallback launcher first.
-
-**[Open the Prime Video prompt](Prime-Video-EN.txt)**
-
-Copy the entire text into a private chat with an agent that can use your computer’s terminal. Say whether you want to set up the button, turn it off or revoke access.
-
-1. Turning off or resetting the button only requires the remote. Before using ADB, record your original developer options and debugging settings. The agent checks your device, firmware, installed version, signature and actual grant status.
-2. Skip setup if another app already handles the button. Otherwise, choose an action and mode. After the first grant, the agent checks whether the PanoramaTV process has changed. Our test box needed no reboot.
-3. In “Until reboot” mode we pressed the button in PanoramaTV and in Android Settings. YouTube opened once per press. Stop testing immediately on a failure or double launch. Approve turning off the handler and revoking access granted for the test as separate actions.
-4. To revoke access after verification in step 2, follow step 5 **from the beginning**. Turn off the handler and autostart. If PanoramaTV is your only working launcher, stop. Approve revocation separately only once you have tested a fallback launcher. Verify the grant status and Home button.
-
-Restore any developer options and debugging settings changed during the session, even if you stopped early.
-
-[Mi Box 4 test results](RESULTS-EN.md#build2) · [Modes and undo steps](REMOTE-EN.md#prime)
 
 [ADB](https://developer.android.com/tools/adb) · [Android 9 package commands](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-9.0.0_r1/services/core/java/com/android/server/pm/PackageManagerShellCommand.java#L199) · [Package states](https://developer.android.com/reference/android/content/pm/PackageManager#COMPONENT_ENABLED_STATE_DISABLED_USER)

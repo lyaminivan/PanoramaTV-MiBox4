@@ -58,7 +58,7 @@ Proceed only if the commands succeed, the active user is `0`, the package is abs
 adb -s SERIAL install --user 0 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-After `Success`, open PanoramaTV from Apps. Press **Up → OK** to open Control Center and **Back** to close it. If there are more than six tiles, press **Down** to expand the grid, then **Back** to collapse it. On the first row, press **Back** to return to the previous launcher. You can complete this check without switching launchers or granting log access.
+After `Success`, open PanoramaTV from Apps. Press <kbd>Up</kbd> on the first row and <kbd>OK</kbd> on the gear **⚙️**. Close Control Center with **Back**. If there are more than six tiles, press **Down** to expand the grid, then **Back** to collapse it. On the first row, press **Back** to return to the previous launcher. You can complete this check without switching launchers or granting log access.
 
 Before removing the app, repeat `resolve-activity` and press **Home** from Settings. If another screen or a picker appears, [restore your previous launcher](INSTALL-EN.md#restore) first. Stop if uncertain.
 

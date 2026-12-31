@@ -2,24 +2,30 @@
 
 [Русский](REMOTE.md) · [Overview](../README-EN.md) · [Before and after](RESULTS-EN.md) · [FAQ](FAQ-EN.md)
 
-**Choose what Netflix and Prime Video open.** From the first row press **Up → OK → Remote buttons**. Either button can open an installed app or Recent apps.
+[Set up Netflix](#netflix) · [Turn on Prime Video](#prime) · [Turn off and revoke access](#prime-off) · [Map a spare button](#spare)
 
-[Set up Netflix](#netflix) · [Set up Prime Video](#prime) · [Prime Video agent prompt](Prime-Video-EN.txt)
+<a name="menu"></a>
 
-| Button | What works today | Requirements |
-|---|---|---|
-| Netflix | A single press opens an app or Recent apps | Compatible firmware. Set it up with the remote |
-| Prime Video | Build 2 lets you choose an app or Recent apps | Mi Box 4, Android TV 9, PI.3933. Requires system log access via ADB |
-| Spare button | Short, long and double presses on the main screen | Android must pass the button to PanoramaTV |
+## Find Remote buttons
 
-The menu screenshots below show build 1. Build 2 adds a dedicated **Prime Video** entry on compatible boxes. On a Mi Box 4 running PI.3933, we updated from build 1 and used the physical Prime Video button to open YouTube from PanoramaTV and Android Settings.
+1. Open **PanoramaTV**. Highlight any tile in the first row and press <kbd>Up</kbd> once.
+2. When the gear **⚙️** next to Wi-Fi in the top right is highlighted, briefly press <kbd>OK</kbd>.
+3. In **Control Center**, find **Remote buttons** with the subtitle “Actions and gestures” and press <kbd>OK</kbd>. It is just below Settings. “Remotes & accessories” opens Bluetooth settings.
+
+| 1 · Find ⚙️ at the top right | 2 · Open Remote buttons |
+|---|---|
+| [![Gear beside Wi-Fi on the home screen](media/home-en.jpg)](media/home-en.jpg) | [![Remote buttons below Settings in Control Center](media/center-en.jpg)](media/center-en.jpg) |
+
+**Choose the button by name in the menu.** Netflix and Prime Video each have their own entry. Only press the physical button when you are ready to test. “Map a button” is for [other keys](#spare).
+
+The screenshots show build 1. On a compatible Mi Box, build 2 adds **Prime Video** below Netflix.
 
 <a name="netflix"></a>
 
-## Netflix → your favorite app
+## Open a favorite app with the Netflix button
 
 1. Install the app you want to open and check that its tile works.
-2. On the first row press **Up**, then **OK**. In Control Center choose **Remote buttons → Netflix**. Netflix has its own entry.
+2. Open [Remote buttons](#menu) and select **Netflix**. All you need is the remote.
 3. Pick an app or **Recent apps** and press **Save**. We use VLC below.
 4. Close the menu and press the Netflix button once. If Android asks which app should open the link, choose **PanoramaTV**. Try the one-time option first if available.
 5. Repeat from Android Settings. One press should open your target once. If prompted again, you can save the choice.
@@ -41,37 +47,64 @@ If another app already owns the link, check its Android default settings. Clear 
 
 <a name="prime"></a>
 
-## Prime Video → YouTube or another app
+## Open YouTube with the Prime Video button
 
-In **PanoramaTV 1.0.0, build 2**, open **Control Center → Remote buttons → Prime Video**. The entry appears only on Mi Box 4 (`MIBOX4`, `oneday`) running Android TV 9, firmware `PI.3933 release-keys`. If it is missing, leave permissions unchanged. You can map a spare key or move an app to the first row.
+You can also choose another installed app or Recent apps. Have your remote and a computer ready. The shortcut and autostart are off by default.
 
-**The shortcut and autostart are off by default.** Activation requires a computer and separate approval for `READ_LOGS` via ADB. The entire app then has access to system logs that may contain private data from other apps. Netflix mapping does not need this permission.
+### 1. Choose the app on your TV
 
-[Agent prompt to set up or turn off the Prime Video shortcut](Prime-Video-EN.txt)
+Open [Remote buttons](#menu) in PanoramaTV and select **Prime Video**. If the button already opens Prime Video or another app before you set up PanoramaTV, stop. Two apps could open at once. Leave system apps as they are.
 
-**[On-device test](RESULTS-EN.md#build2).** After granting access, the agent checks whether the app process has changed. Our Mi Box did not need a reboot. The temporary mode worked from PanoramaTV and Android Settings.
+- **Prime Video missing?** This entry is available in PanoramaTV 1.0.0 build 2 only on Mi Box 4 (`MIBOX4`, `oneday`) running Android TV 9 with firmware `PI.3933 release-keys`. Leave permissions unchanged. You can [map a spare button](#spare).
+- **Prime Video listed?** Select **Choose action**, highlight **YouTube** and press <kbd>OK</kbd>. Its name appears under “Choose action”. This saves your choice. The shortcut stays off.
+- **YouTube already selected?** Skip this step. Saving even the same app again turns off the shortcut and autostart.
 
-**Truncated Russian text.** Some Russian hints were cut off on our test TV. The full mode descriptions and revocation steps are below.
+### 2. If you see “READ_LOGS required”, use your computer
 
-### Which mode should I choose?
+Already see **Turn on**? [Go to step 3](#prime-enable). If you see **Turn off**, [test the button](#prime-test).
 
-| Mode | When it works |
-|---|---|
-| **Until reboot** | Try the shortcut until the process stops, the box reboots or PanoramaTV updates. It resumes after sleep if the process survives. |
-| **Enable autostart** | For regular use. The service can resume after a reboot or PanoramaTV update if permission and the assignment are still in place. |
+**Shortcut disabled** with **READ_LOGS required** means Android needs a separate permission. You cannot grant it with the remote. ADB is the tool that connects your computer to your box.
 
-Log reading pauses during sleep. On wake, the service processes new presses if it is still running.
+**Decide whether to allow access.** [READ_LOGS](https://developer.android.com/reference/android/Manifest.permission#READ_LOGS) lets the entire app read system logs that can include private information from other apps. Access remains after the trial ends. If you prefer to keep logs private, leave the shortcut off.
 
-### Setup
+**With an agent.** [Follow the five steps](AGENT-EN.md#prime-agent). If the agent cannot find the box, [check the connection](AGENT-EN.md#connect). Copy the entire file below into a private chat with Codex or another agent with terminal access on your computer. Add a request such as “Open YouTube with Prime Video until reboot.” Approve log access separately.
 
-1. Stop if another app or PanoramaTV installation already handles this button. Leave system apps alone. Select **Choose action → YouTube → OK** or pick a different app. Saving an action leaves the service off. Changing the target turns off the handler and autostart.
-2. Decide which mode you want. If you agree to log access, use the agent prompt above or the ADB instructions below. The first grant requires a new PanoramaTV process.
-3. Open **Prime Video → Turn on** and select the mode. **Cancel** is selected by default. If you change your mind, cancel. Follow all safeguards below to revoke new log access.
-4. Press Prime Video once from Home. Repeat from another app only if the first press launched the target exactly once. Both Netflix and Prime Video apps were already disabled on our test device.
+[Prime Video setup prompt](Prime-Video-EN.txt)
 
-**Undo.** Choose **Turn off** to stop the service and autostart while keeping your selection. **Reset shortcut** also clears your selection. Both options and the end of a temporary session **leave log access in place**. Use ADB to revoke it.
+**On your own.** If you already use ADB, [open the commands and checks](#prime-adb). The first grant requires a new PanoramaTV process. Wait for confirmation that the app has restarted. Never stop your only working launcher.
 
-Stop testing immediately on a failure or double launch, including the stock Prime Video app opening too. Ask the agent to confirm each step before turning off the handler and revoking access granted for the test. [Agent instructions](AGENT-EN.md#prime-agent).
+<a name="prime-enable"></a>
+
+### 3. Return to your remote and select Turn on
+
+Reopen [Remote buttons](#menu), then **Prime Video**. Check that YouTube appears under “Choose action”. Highlight **Turn on** and press <kbd>OK</kbd>. The **System log access** screen opens with **Cancel** selected. Pressing OK now leaves the shortcut off.
+
+| Goal | Starting from Cancel | Duration |
+|---|---|---|
+| Try it | Press <kbd>Down</kbd> once, highlight **Until reboot**, then press <kbd>OK</kbd> | Until the app process stops, the box reboots or PanoramaTV updates. |
+| Keep it on | Press <kbd>Down</kbd> twice, highlight **Enable autostart**, then press <kbd>OK</kbd> | Resumes after a reboot or PanoramaTV update while the permission and assignment remain in place. |
+
+To switch from a trial to autostart, select **Turn off**. Reopen Prime Video and select **Turn on** again. Your app choice stays saved. Log reading pauses during sleep and resumes on wake if the service is still running.
+
+<a name="prime-test"></a>
+
+### 4. Test the result
+
+After activation, Control Center opens. Open **Remote buttons**. Look for **On · YouTube** under Prime Video. Close the menu and press the physical Prime Video button once. If YouTube opened exactly once, repeat the test from Android Settings.
+
+If nothing happens, two apps launch or Prime Video itself opens, stop testing. [Turn off the shortcut and separately revoke any access granted for the trial](#prime-off). Leave system apps alone.
+
+[Our Mi Box 4 test](RESULTS-EN.md#build2) opened YouTube once per press in Until reboot mode. The stock Prime Video app was already disabled. Some Russian hints were cut off on our TV. The table above gives the full mode names.
+
+<a name="prime-off"></a>
+
+### Turn off the shortcut and remove access
+
+- **Keep your app choice.** Select **Turn off** in the Prime Video menu. This also turns off autostart.
+- **Clear your choice.** Select **Reset shortcut**.
+- **Revoke log access.** Both actions above leave permission in place. Use your computer to [revoke it with an agent](AGENT-EN.md#undo) or use the commands below. First test another working home screen. Android may stop PanoramaTV during revocation.
+
+<a name="prime-adb"></a>
 
 <details>
 <summary>Grant or revoke system log access via ADB</summary>
@@ -100,9 +133,11 @@ After revocation, check `dumpsys package` again. The `READ_LOGS` permission shou
 
 </details>
 
+<a name="spare"></a>
+
 ## Three actions on one spare button
 
-Choose **Map a button** and press an available color key. F1–F12 on a connected keyboard can also work. Repeat for each gesture. Pressing OK on an action saves it immediately. For example, a short press opens YouTube, holding for at least 0.5 seconds opens VLC and a double press within 0.3 seconds opens Recent apps.
+In [Remote buttons](#menu), choose **Map a button** and press an available color key. F1–F12 on a connected keyboard can also work. Repeat for each gesture. Pressing OK on an action saves it immediately. For example, a short press opens YouTube, holding for at least 0.5 seconds opens VLC and a double press within 0.3 seconds opens Recent apps.
 
 | Learn a button | Choose a gesture |
 |---|---|
@@ -121,8 +156,9 @@ Wait for my reply. Do not connect to my box, install anything, disable
 any apps or grant permissions.
 
 Ask which apps I want to open and what is currently assigned.
-For Netflix, use VLC as an example. Start on the first row, press Up,
-OK, Remote buttons, Netflix, choose the app, then Save.
+For Netflix, use VLC as an example. Start on the first row and press Up.
+Press OK on the gear beside Wi-Fi. In Control Center, open Remote buttons,
+select Netflix, choose the app, then Save.
 Explain the Android link picker. Test one press from the main screen
 and another from Settings. If the app opens twice, help me undo the change.
 

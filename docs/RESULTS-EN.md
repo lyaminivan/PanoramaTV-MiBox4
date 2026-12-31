@@ -15,11 +15,11 @@ The left image is a diagram without our personal recommendations. The right show
 
 ## What’s new in build 2
 
-**Prime Video can now open an app from your list or Recent apps.** For example, choose YouTube to open it with one press. On Mi Box 4 running Android TV 9, firmware PI.3933, go to **Remote buttons → Prime Video → Choose action**.
+**The Prime Video button can open YouTube, another app or Recent apps.** On Mi Box 4 with Android TV 9 and PI.3933, look for **Prime Video** under Remote buttons.
 
-The shortcut is off by default and requires separate permission to access system logs via ADB. Once access is granted, choose **Until reboot** to try it or **Enable autostart** for regular use.
+The shortcut is off by default. Save an app, then use a computer to grant log access. Return to the Prime Video menu, select **Turn on** and choose a mode. Try **Until reboot** for a trial. Revoke log access separately.
 
-[Compare modes and learn how to undo](REMOTE-EN.md#prime) · [Agent prompt](Prime-Video-EN.txt)
+[Five steps with an agent](AGENT-EN.md#prime-agent) · [Choose a mode and undo the change](REMOTE-EN.md#prime-enable)
 
 **Build 2 checks.** All 188 automated tests passed, including 26 for Prime Video. Android Lint reported no errors or warnings. Gitleaks found no secrets. APK signatures v2 and v3 were verified with the previous signing certificate.
 
@@ -62,7 +62,7 @@ In our first comparison, the PanoramaTV process (build 1) used **about 40 MiB le
 
 ## Everyday use
 
-Press **Down** to see all apps. Hold **OK** to choose a background or move an app into the first row. Press **Up**, then **OK** to open Control Center. Leave the launcher idle for three minutes and Places starts by default. Its first 14 captioned photos work offline.
+Press **Down** to see all apps. Hold **OK** to choose a background or move an app into the first row. Press <kbd>Up</kbd> on the first row, then <kbd>OK</kbd> on the gear **⚙️** to open Control Center. Leave the launcher idle for three minutes and Places starts by default. Its first 14 captioned photos work offline.
 
 | Next tile · another landscape | Screensaver |
 |---|---|
@@ -152,7 +152,7 @@ We compared the [CleanYourTV](https://github.com/Gathin23/cleanyourtv/blob/bd19f
 
 Each row compares the medians of six MemAvailable readings on either side of that step. Each baseline is different, so do not add the differences. All 29 checks over five minutes after reboot showed that the services stayed disabled. We didn’t test re-enabling them in this run.
 
-The [optional preparation prompt](AGENT-EN.md) asks for approval before each change and stops before installation.
+The [optional preparation prompt](AGENT-EN.md#prepare) asks for approval before each change and stops before installation.
 
 </details>
 

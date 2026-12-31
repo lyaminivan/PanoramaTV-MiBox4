@@ -6,7 +6,17 @@
 
 **How do I leave PanoramaTV?** If you opened it from Apps and another launcher is the default, return to the first row and press Back. When PanoramaTV is the default launcher, pressing Back on that row keeps it open.
 
-**How do I change the language or assign a button?** From the first row, press **Up**, then **OK**. Choose **Language** or **Remote buttons** in Control Center. Try a color key when mapping a button. Some keys are reserved by the firmware. **Netflix** has its own menu entry. Build 2 adds a dedicated **Prime Video** entry on Mi Box 4 running Android TV 9 with PI.3933. It is off by default. [Setup, screenshots and undo](REMOTE-EN.md).
+**Where are PanoramaTV settings?** Press <kbd>Up</kbd> on the first row. The gear **⚙️** next to Wi-Fi in the top right will light up. Press <kbd>OK</kbd>. In Control Center, choose **Language** or **Remote buttons**. [See the screenshots](REMOTE-EN.md#menu).
+
+**How do I remap Netflix?** In Remote buttons, select **Netflix**, choose an app and select **Save**. You only need the remote. [Test or undo the change](REMOTE-EN.md#netflix).
+
+**Why is Prime Video missing?** This entry appears in build 2 on Mi Box 4 with Android TV 9 and firmware PI.3933. If it is missing, leave permissions alone. Try [a spare color button](REMOTE-EN.md#spare).
+
+**I picked YouTube but see “Shortcut disabled”. What next?** Your choice is saved. If you see “READ_LOGS required”, you need a computer. [Follow five steps with an agent](AGENT-EN.md#prime-agent). If you see **Turn on**, [select a mode with your remote](REMOTE-EN.md#prime-enable).
+
+**My computer and Mi Box are on the same Wi-Fi, but the agent cannot find the box.** Check whether the box allows a connection and look for a prompt on the TV. [Connection guide](AGENT-EN.md#connect).
+
+**Why did the button stop working after a reboot?** This is expected in Until reboot mode. If the assignment and permission are still in place, select **Turn on** again and choose **Enable autostart**. [Test the result](REMOTE-EN.md#prime-test).
 
 **How do I change a tile?** Hold **OK**. Choose a background, icon or position. To bring an app to the top row, select **Add to favorites** on a lower tile and choose the tile to replace. New apps appear at the end of the list.
 
