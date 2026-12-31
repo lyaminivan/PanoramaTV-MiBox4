@@ -1,4 +1,4 @@
-# PanoramaTV security and privacy · Mi Box 4
+# PanoramaTV security and privacy · Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 [Русский](SECURITY.md) · [Install and restore](docs/INSTALL-EN.md) · [Report a problem](#feedback)
 

@@ -1,4 +1,4 @@
-# PanoramaTV for Mi Box 4 · 1.0.0
+# PanoramaTV for Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · 1.0.0
 
 [Overview](../README-EN.md) · [Русский](RELEASE.md) · [Architecture](ARCHITECTURE-EN.md) · [Install a prebuilt APK](INSTALL-EN.md)
 
@@ -89,7 +89,7 @@ The [build 2 results](RESULTS-EN.md#build2) describe which on-device checks have
 
 - Review application and build dependencies, licensing and secret scan results. Check external code in isolation with no access to the signing key.
 - Sign the reviewed APK outside the repository. Verify the certificate, manifest and checksum. Test key recovery from a protected backup.
-- On Mi Box 4 running Android TV 9, test installation, updates, navigation, removal of a test app, both languages, offline and online photos, sleep and reboot. Test recovery of the previous launcher separately.
+- On Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) running Android TV 9, test installation, updates, navigation, removal of a test app, both languages, offline and online photos, sleep and reboot. Test recovery of the previous launcher separately.
 - Test both shortcut buttons from the launcher and another app. For [Prime Video](REMOTE-EN.md#prime), get the owner’s approval and check both modes, sleep, update, reboot, duplicate launches, reset and access revocation.
 - Confirm a private security reporting channel and review screenshots for personal information.
 

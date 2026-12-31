@@ -1,4 +1,4 @@
-# Безопасность PanoramaTV — Mi Box 4
+# Безопасность PanoramaTV — Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 [English](SECURITY-EN.md) · [Установка и возврат](docs/INSTALL.md) · [Обратная связь](#feedback)
 

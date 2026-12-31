@@ -1,8 +1,8 @@
 # PanoramaTV · Авторы и лицензии
 
-Адаптацию PanoramaTV для Mi Box 4 сопровождает [@lyaminivan](https://github.com/lyaminivan). [Лицензия MIT](LICENSE) относится к коду проекта. При распространении кода сохраните уведомление об авторских правах и текст лицензии. У фотографий, сцен, библиотек и знаков приложений свои условия. В [assets](app/src/main/assets/) лежат уведомления, которые входят в APK.
+Адаптацию PanoramaTV для Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) сопровождает [@lyaminivan](https://github.com/lyaminivan). [Лицензия MIT](LICENSE) относится к коду проекта. При распространении кода сохраните уведомление об авторских правах и текст лицензии. У фотографий, сцен, библиотек и знаков приложений свои условия. В [assets](app/src/main/assets/) лежат уведомления, которые входят в APK.
 
-The Mi Box 4 adaptation is maintained by [@lyaminivan](https://github.com/lyaminivan). The project code uses the [MIT license](LICENSE). Keep the copyright and license notices when redistributing it. Photography, bundled components and third-party marks have their own terms. See [APK notices](app/src/main/assets/NOTICES.txt), [photo credits](app/src/main/assets/COMMONS.txt) and [documentation media](docs/MEDIA.md).
+The Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) adaptation is maintained by [@lyaminivan](https://github.com/lyaminivan). The project code uses the [MIT license](LICENSE). Keep the copyright and license notices when redistributing it. Photography, bundled components and third-party marks have their own terms. See [APK notices](app/src/main/assets/NOTICES.txt), [photo credits](app/src/main/assets/COMMONS.txt) and [documentation media](docs/MEDIA.md).
 
 | Что вы используете · What you use | Где смотреть условия · Where to look |
 |---|---|

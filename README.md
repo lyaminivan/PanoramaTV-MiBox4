@@ -1,8 +1,8 @@
-![PanoramaTV — Mi Box 4. Панорама на фоне горы у озера](docs/media/banner-ru.jpg)
+![PanoramaTV — Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). Панорама на фоне горы у озера](docs/media/banner-ru.jpg)
 
 [English](README-EN.md) · [Установка с нуля](docs/INSTALL.md) · [Галерея](docs/GALLERY.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md) · [Обратная связь](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-## Главный экран для Mi Box 4
+## Главный экран для Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 **В нашем тесте PanoramaTV заняла на 70% меньше оперативной памяти, чем главный экран Google.** В первом ряду — шесть любимых приложений. Никакой рекламы и ленты рекомендаций. Перейдите на соседнюю плитку, и горное озеро сменится осенним лесом. Нажмите <kbd>Вниз</kbd>, чтобы раскрыть все приложения.
 
@@ -11,7 +11,7 @@
 | Память процесса главного экрана | 59,7 МиБ | **17,9 МиБ** |
 | Время кадра при листании, медиана | 5 мс | **6 мс** |
 
-На нашей Mi Box 4 оболочка заняла **на 41,8 МиБ меньше**. Сравнили два отдельных запуска на одной приставке. После перезагрузки Android не отметил ни одного проблемного кадра при листании в обеих оболочках. Ускорения отрисовки мы не увидели. [Все замеры и условия](docs/RESULTS.md#performance).
+На нашей Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) оболочка заняла **на 41,8 МиБ меньше**. Сравнили два отдельных запуска на одной приставке. После перезагрузки Android не отметил ни одного проблемного кадра при листании в обеих оболочках. Ускорения отрисовки мы не увидели. [Все замеры и условия](docs/RESULTS.md#performance).
 
 **Два способа пользоваться.** Открывайте PanoramaTV из «Приложений», оставив Google главным экраном. Или [сделайте её главным экраном](docs/INSTALL.md#home). На прошивке PI.3933 для этого пришлось отключить штатный экран Google. Его можно [вернуть без переустановки](docs/INSTALL.md#restore).
 
@@ -19,15 +19,15 @@
 
 | Было · Android TV | Стало · PanoramaTV |
 |---|---|
-| [![Штатный экран Google на моей Mi Box 4](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![Главный экран PanoramaTV с шестью избранными приложениями](docs/media/home-ru.jpg)](docs/media/home-ru.jpg) |
+| [![Штатный экран Google на моей Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![Главный экран PanoramaTV с шестью избранными приложениями](docs/media/home-ru.jpg)](docs/media/home-ru.jpg) |
 
-[Как я настроил Mi Box 4 · 40 снимков](docs/GALLERY.md) · [Что изменено на снимках](docs/MEDIA.md#comparison)
+[Как я настроил Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · 40 снимков](docs/GALLERY.md) · [Что изменено на снимках](docs/MEDIA.md#comparison)
 
 <a name="first-run"></a>
 
 ## От первого подключения до кнопки «Домой»
 
-Для Mi Box 4 с Android TV 9 и прошивкой PI.3933. Понадобятся компьютер, пульт и домашний Wi-Fi. Агент выполнит команды на компьютере и спросит разрешение перед каждым изменением.
+Для Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) с Android TV 9 и прошивкой PI.3933. Понадобятся компьютер, пульт и домашний Wi-Fi. Агент выполнит команды на компьютере и спросит разрешение перед каждым изменением.
 
 1. **Скачайте два файла.** В [Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) откройте **Assets** и сохраните `PanoramaTV-1.0.0.apk` и `SHA256SUMS.txt` в одну папку.
 2. **Подключите приставку.** Компьютер и Mi Box должны быть в одной сети Wi-Fi. Откройте на компьютере Codex или другого агента с доступом к терминалу. [Скопируйте весь текст для первой установки](docs/Start-RU.txt) в новый приватный чат. Укажите папку с файлами и отправьте сообщение. [Как подтвердить подключение на телевизоре](docs/INSTALL.md#connect).
@@ -53,7 +53,7 @@
 
 ### Как открыть YouTube кнопкой Prime Video
 
-На Mi Box 4 с Android TV 9 и прошивкой PI.3933 начните с пульта. [Нет пункта Prime Video или кнопка уже занята?](docs/REMOTE.md#prime)
+На Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) с Android TV 9 и прошивкой PI.3933 начните с пульта. [Нет пункта Prime Video или кнопка уже занята?](docs/REMOTE.md#prime)
 
 **Перед началом.** Для этой кнопки нужно разрешение `READ_LOGS`. Вся PanoramaTV сможет читать системный журнал, где могут быть личные данные. Даже после выключения кнопки доступ останется. Его нужно отозвать отдельно. Для главного экрана и Netflix он не нужен.
 
@@ -95,6 +95,6 @@
 
 ---
 
-Адаптацию PanoramaTV для Mi Box 4 сопровождает [@lyaminivan](https://github.com/lyaminivan). В основе проекта — CleanYourTV от Gathin и сообщества. [Авторы и вклад](THANKS.md) · [Лицензия кода MIT](LICENSE) · [Сторонние материалы](THIRD_PARTY.md)
+Адаптацию PanoramaTV для Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) сопровождает [@lyaminivan](https://github.com/lyaminivan). В основе проекта — CleanYourTV от Gathin и сообщества. [Авторы и вклад](THANKS.md) · [Лицензия кода MIT](LICENSE) · [Сторонние материалы](THIRD_PARTY.md)
 
 **Разработчикам** · [Архитектура](docs/ARCHITECTURE.md) · [Сборка и проверка](docs/RELEASE.md) · [Безопасность](SECURITY.md)

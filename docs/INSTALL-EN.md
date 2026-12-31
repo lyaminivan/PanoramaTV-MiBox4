@@ -1,10 +1,10 @@
-# Set up Mi Box 4 from scratch
+# Set up Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) from scratch
 
 [Русский](INSTALL.md) · [Overview](../README-EN.md) · [Try it first](#manual) · [Home button](#home) · [Restore](#restore) · [Update](#update)
 
 **Try it first** in steps 1–4. Home stays with Google. **To replace Google**, continue to [step 5](#home). Our box required disabling the Google launcher. Its app and data stayed on the box. Save the [recovery instructions](#restore) on your computer first.
 
-This first-time agent guide is for **Xiaomi Mi Box 4 with Android TV 9 and PI.3933**, a working Google launcher, a remote and a computer. To try the interface on its own, [use a USB drive](#manual). Already have PanoramaTV? [Go to updates](#update).
+This first-time agent guide is for **Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933**, a working Google launcher, a remote and a computer. To try the interface on its own, [use a USB drive](#manual). Already have PanoramaTV? [Go to updates](#update).
 
 <a name="download"></a>
 
@@ -82,7 +82,7 @@ The apps stay installed. We saw no sustained gain in available RAM from these fi
 
 ### If both presses open Google
 
-This happened on our Mi Box 4. Android returned `Success` and saved PanoramaTV, but Home still opened Google. [Test results](RESULTS-EN.md#home-test).
+This happened on our Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). Android returned `Success` and saved PanoramaTV, but Home still opened Google. [Test results](RESULTS-EN.md#home-test).
 
 1. If opening PanoramaTV from Apps suits you, [finish setup](#finish). For full replacement ask **“Show the recovery plan and check step 7B. Do not disable anything yet.”**
 2. Confirm PanoramaTV opens from its tile and launches apps. Save the recovery plan on your computer, including how to reconnect. If you cannot reconnect after a failure, keep Google.
@@ -130,7 +130,7 @@ Compare your result with the `PanoramaTV-1.0.0.apk` line in `SHA256SUMS.txt`. Th
 
 `6345d50e04cd26d57b62affa179c896268bc86866a706eecbc5f7a478110cdfe`
 
-We verified both an update from build 1 retaining app data and a separate clean install of build 2 on one Mi Box 4. The certificate is unchanged. The agent also checks the installed APK against the downloaded SHA-256. [Results](RESULTS-EN.md#build2).
+We verified both an update from build 1 retaining app data and a separate clean install of build 2 on one Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). The certificate is unchanged. The agent also checks the installed APK against the downloaded SHA-256. [Results](RESULTS-EN.md#build2).
 
 <a name="restore"></a>
 

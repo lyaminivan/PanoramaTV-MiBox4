@@ -14,7 +14,7 @@
 
 **How do I remap Netflix?** In Remote buttons, select **Netflix**, choose an app and select **Save**. You only need the remote. [Test or undo the change](REMOTE-EN.md#netflix).
 
-**Why is Prime Video missing?** This entry appears in build 2 on Mi Box 4 with Android TV 9 and firmware PI.3933. If it is missing, leave permissions alone. Try [a spare color button](REMOTE-EN.md#spare).
+**Why is Prime Video missing?** This entry appears in build 2 on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and firmware PI.3933. If it is missing, leave permissions alone. Try [a spare color button](REMOTE-EN.md#spare).
 
 **I picked YouTube but see “Shortcut disabled”. What next?** Your choice is saved. If you see “READ_LOGS required”, you need a computer. [Follow five steps with an agent](AGENT-EN.md#prime-agent). If you see **Turn on**, [select a mode with your remote](REMOTE-EN.md#prime-enable).
 

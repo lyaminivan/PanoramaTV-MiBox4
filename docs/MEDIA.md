@@ -2,17 +2,17 @@
 
 [Панорама](../README.md) · [English](../README-EN.md) · [Лицензии проекта · Project notices](../THIRD_PARTY.md)
 
-[Как я настроил свою Mi Box 4](GALLERY.md) · [How I set up my Mi Box 4](GALLERY-EN.md)
+[Как я настроил свою Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](GALLERY.md) · [How I set up my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](GALLERY-EN.md)
 
 <a name="comparison"></a>
 
-**Было и стало в README.** Слева [штатный экран Google на моей Mi Box 4](media/android-tv.jpg) до смены главного экрана. PanoramaTV уже была установлена как обычное приложение. Я сохранил плитки приложений, заменил аватар стандартным значком и скрыл личные рекомендации в «Избранном» фотографиями из раздела ниже. Справа [экран PanoramaTV](media/home-ru.jpg) с демонстрационными приложениями.
+**Было и стало в README.** Слева [штатный экран Google на моей Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](media/android-tv.jpg) до смены главного экрана. PanoramaTV уже была установлена как обычное приложение. Я сохранил плитки приложений, заменил аватар стандартным значком и скрыл личные рекомендации в «Избранном» фотографиями из раздела ниже. Справа [экран PanoramaTV](media/home-ru.jpg) с демонстрационными приложениями.
 
-**Before and after in the README.** The [Google launcher on my Mi Box 4](media/android-tv.jpg) shows PanoramaTV installed as an app before I switched home screens. I kept the app tiles, replaced the avatar with a generic icon and covered personal recommendations with landscapes credited below. The [PanoramaTV screenshot](media/home-en.jpg) uses sample apps.
+**Before and after in the README.** The [Google launcher on my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](media/android-tv.jpg) shows PanoramaTV installed as an app before I switched home screens. I kept the app tiles, replaced the avatar with a generic icon and covered personal recommendations with landscapes credited below. The [PanoramaTV screenshot](media/home-en.jpg) uses sample apps.
 
-**Снимки с приставки.** Четыре кадра в конце галереи сняты на Xiaomi Mi Box 4 с Android TV 9, PI.3933, PanoramaTV 1.0.0, сборка 1. Это «Пруд с карпами», «Солнечная система», «Зимний домик» и Квебек в режиме «По календарю». Фото Квебека — Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. Ссылка на оригинал и условия ниже.
+**Снимки с приставки.** Четыре кадра в конце галереи сняты на Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) с Android TV 9, PI.3933, PanoramaTV 1.0.0, сборка 1. Это «Пруд с карпами», «Солнечная система», «Зимний домик» и Квебек в режиме «По календарю». Фото Квебека — Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. Ссылка на оригинал и условия ниже.
 
-**Device captures.** The last four images in the gallery were captured on Xiaomi Mi Box 4 running Android TV 9, PI.3933, PanoramaTV 1.0.0 build 1. They show Koi pond, Solar system, Winter cabin and Québec in By calendar mode. Québec photo by Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. See the table below for the original and license.
+**Device captures.** The last four images in the gallery were captured on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) running Android TV 9, PI.3933, PanoramaTV 1.0.0 build 1. They show Koi pond, Solar system, Winter cabin and Québec in By calendar mode. Québec photo by Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. See the table below for the original and license.
 
 | Сцена · Scene | Автор · Credit | Условия · Notices |
 |---|---|---|

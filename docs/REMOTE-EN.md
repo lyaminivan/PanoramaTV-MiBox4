@@ -1,4 +1,4 @@
-# Netflix and Prime Video buttons on Mi Box
+# Netflix and Prime Video buttons on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 [Русский](REMOTE.md) · [Overview](../README-EN.md) · [Before and after](RESULTS-EN.md) · [FAQ](FAQ-EN.md)
 
@@ -55,7 +55,7 @@ You can also choose another installed app or Recent apps. Have your remote and a
 
 Open [Remote buttons](#menu) in PanoramaTV and select **Prime Video**. If the button already opens Prime Video or another app before you set up PanoramaTV, stop. Two apps could open at once. Leave system apps as they are.
 
-- **Prime Video missing?** This entry is available in PanoramaTV 1.0.0 build 2 only on Mi Box 4 (`MIBOX4`, `oneday`) running Android TV 9 with firmware `PI.3933 release-keys`. Leave permissions unchanged. You can [map a spare button](#spare).
+- **Prime Video missing?** This entry is available in PanoramaTV 1.0.0 build 2 only on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · `oneday` running Android TV 9 with firmware `PI.3933 release-keys`. Leave permissions unchanged. You can [map a spare button](#spare).
 - **Prime Video listed?** Select **Choose action**, highlight **YouTube** and press <kbd>OK</kbd>. Its name appears under “Choose action”. This saves your choice. The shortcut stays off.
 - **YouTube already selected?** Skip this step. Saving even the same app again turns off the shortcut and autostart.
 
@@ -94,7 +94,7 @@ After activation, Control Center opens. Open **Remote buttons**. Look for **On �
 
 If nothing happens, two apps launch or Prime Video itself opens, stop testing. [Turn off the shortcut and separately revoke any access granted for the trial](#prime-off). Leave system apps alone.
 
-[Our Mi Box 4 test](RESULTS-EN.md#build2) opened YouTube once per press in Until reboot mode. The stock Prime Video app was already disabled. Some Russian hints were cut off on our TV. The table above gives the full mode names.
+[Our Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) test](RESULTS-EN.md#build2) opened YouTube once per press in Until reboot mode. The stock Prime Video app was already disabled. Some Russian hints were cut off on our TV. The table above gives the full mode names.
 
 <a name="prime-off"></a>
 
@@ -163,7 +163,7 @@ Explain the Android link picker. Test one press from the main screen
 and another from Settings. If the app opens twice, help me undo the change.
 
 For Prime Video, ask about the build and firmware. Explain where to
-choose an action in build 2 on Mi Box 4 with Android TV 9 and PI.3933.
+choose an action in build 2 on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933.
 Saving does not start the handler. Explain that enabling it requires
 separate approval for READ_LOGS via ADB. For remote-only setup, offer
 a spare color key or a tile in the first row.

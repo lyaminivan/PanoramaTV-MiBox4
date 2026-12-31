@@ -1,8 +1,8 @@
-![PanoramaTV — Mi Box 4. Panorama over a mountain lake](docs/media/banner-en.jpg)
+![PanoramaTV — Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). Panorama over a mountain lake](docs/media/banner-en.jpg)
 
 [Русский](README.md) · [Start here](docs/INSTALL-EN.md) · [Gallery](docs/GALLERY-EN.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
-## A lighter home screen for Mi Box 4
+## A lighter home screen for Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 **In our test, PanoramaTV used 70% less RAM than the Google launcher.** Your six favorites appear first, with no ads or recommendation rows. Move one tile over and the mountain lake gives way to an autumn forest. Press <kbd>Down</kbd> for all apps.
 
@@ -11,7 +11,7 @@
 | Launcher process memory | 59.7 MiB | **17.9 MiB** |
 | Median frame time while browsing | 5 ms | **6 ms** |
 
-The launcher used **41.8 MiB less memory** in separate runs on the same Mi Box 4. Android flagged zero janky frames in both post-reboot runs. We saw no rendering speedup. [Measurements and conditions](docs/RESULTS-EN.md#performance).
+The launcher used **41.8 MiB less memory** in separate runs on the same Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). Android flagged zero janky frames in both post-reboot runs. We saw no rendering speedup. [Measurements and conditions](docs/RESULTS-EN.md#performance).
 
 **Two ways to use it.** Open PanoramaTV from Apps and keep Google, or [make it your home screen](docs/INSTALL-EN.md#home). On our PI.3933 box we had to disable the Google launcher. You can [bring it back without reinstalling](docs/INSTALL-EN.md#restore).
 
@@ -19,15 +19,15 @@ The launcher used **41.8 MiB less memory** in separate runs on the same Mi Box 4
 
 | Before · Android TV | After · PanoramaTV |
 |---|---|
-| [![The Google launcher on my Mi Box 4](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![PanoramaTV home screen with six favorite apps](docs/media/home-en.jpg)](docs/media/home-en.jpg) |
+| [![The Google launcher on my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![PanoramaTV home screen with six favorite apps](docs/media/home-en.jpg)](docs/media/home-en.jpg) |
 
-[How I set up my Mi Box 4 · 40 screenshots](docs/GALLERY-EN.md) · [About these screenshots](docs/MEDIA.md#comparison)
+[How I set up my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · 40 screenshots](docs/GALLERY-EN.md) · [About these screenshots](docs/MEDIA.md#comparison)
 
 <a name="first-run"></a>
 
 ## From first connection to the Home button
 
-For Mi Box 4 running Android TV 9 with firmware PI.3933. Have your computer, remote and home Wi-Fi ready. The agent runs commands for you and asks before each change.
+For Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) running Android TV 9 with firmware PI.3933. Have your computer, remote and home Wi-Fi ready. The agent runs commands for you and asks before each change.
 
 1. **Download two files.** Open **Assets** in [Releases](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases). Save `PanoramaTV-1.0.0.apk` and `SHA256SUMS.txt` in the same folder.
 2. **Connect your box.** Put your computer and Mi Box on the same Wi-Fi network. Open Codex or another agent with terminal access on your computer. [Copy the full first-time setup instructions](docs/Start-EN.txt) into a new private chat. Add the folder location and send the message. [How to approve the connection on your TV](docs/INSTALL-EN.md#connect).
@@ -53,7 +53,7 @@ In Remote buttons, select **Netflix**, choose VLC or another installed app and s
 
 ### Open YouTube with the Prime Video button
 
-On Mi Box 4 with Android TV 9 and PI.3933, start with the remote. [Prime Video missing or already opens an app?](docs/REMOTE-EN.md#prime)
+On Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933, start with the remote. [Prime Video missing or already opens an app?](docs/REMOTE-EN.md#prime)
 
 **Before you start.** This shortcut needs `READ_LOGS`. It lets the entire app read system logs that may contain private information. Access stays in place until you revoke it separately. The home screen and Netflix shortcut work without it.
 
@@ -95,6 +95,6 @@ Thank you for supporting the project and sharing your feedback!
 
 ---
 
-[@lyaminivan](https://github.com/lyaminivan) maintains the PanoramaTV adaptation for Mi Box 4. It builds on CleanYourTV by Gathin and contributors. [Credits](THANKS-EN.md) · [MIT code license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
+[@lyaminivan](https://github.com/lyaminivan) maintains the PanoramaTV adaptation for Xiaomi Mi Box S (MIBOX4, MDZ-22-AB). It builds on CleanYourTV by Gathin and contributors. [Credits](THANKS-EN.md) · [MIT code license](LICENSE) · [Third-party notices](THIRD_PARTY.md)
 
 **For developers** · [Architecture](docs/ARCHITECTURE-EN.md) · [Build and verify](docs/RELEASE-EN.md) · [Security](SECURITY-EN.md)

@@ -1,8 +1,8 @@
-# How I set up my Mi Box 4
+# How I set up my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 [Overview](../README-EN.md) · [Русский](GALLERY.md) · [Start from scratch](INSTALL-EN.md) · [Before and after](RESULTS-EN.md)
 
-When I turn on the TV, I usually know what I want to open. My Xiaomi Mi Box 4 used to show rows of recommendations underneath my apps. I kept six tiles in view and put everything else one press away. Now I can see the lake behind them.
+When I turn on the TV, I usually know what I want to open. My Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) used to show rows of recommendations underneath my apps. I kept six tiles in view and put everything else one press away. Now I can see the lake behind them.
 
 [Home](#home) · [Tiles](#tiles) · [Control Center](#center) · [Remote](#remote) · [Prime Video](#prime) · [Screensavers](#savers) · [Device captures](#device)
 
@@ -84,7 +84,7 @@ There are two similar entries in Control Center. I use Remotes & accessories to 
 
 ## How I tested Prime Video
 
-On my Mi Box 4 running Android TV 9 firmware PI.3933, Prime Video appears just below Netflix. The shortcut is off by default. Other firmware may not show this option.
+On my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) running Android TV 9 firmware PI.3933, Prime Video appears just below Netflix. The shortcut is off by default. Other firmware may not show this option.
 
 | Netflix is set, Prime Video is free | Prime Video → Choose action |
 |---|---|
@@ -146,9 +146,9 @@ By calendar follows the date on the box. It plays New Year from December 15 thro
 
 <a name="device"></a>
 
-## Four captures from my Mi Box 4
+## Four captures from my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
-I captured these on my **Xiaomi Mi Box 4 · Android TV 9 · PI.3933** while testing PanoramaTV 1.0.0 build 1. I kept the original captures, including the Québec caption. On the TV the koi swim, the planets orbit and snow falls outside the cabin window.
+I captured these on my **Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · Android TV 9 · PI.3933** while testing PanoramaTV 1.0.0 build 1. I kept the original captures, including the Québec caption. On the TV the koi swim, the planets orbit and snow falls outside the cabin window.
 
 | Koi pond | Solar system |
 |---|---|

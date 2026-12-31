@@ -1,4 +1,4 @@
-# Agent guides for Mi Box 4
+# Agent guides for Xiaomi Mi Box S (MIBOX4, MDZ-22-AB)
 
 [Русский](AGENT.md) · [Overview](../README-EN.md) · [Before and after](RESULTS-EN.md) · [Install and restore](INSTALL-EN.md)
 
@@ -17,7 +17,7 @@ One first-time prompt covers both paths. Stop after the trial or continue in the
 
 ## Set up Prime Video with an agent
 
-On Mi Box 4 with Android TV 9 and PI.3933, start with the remote. [Prime Video missing or already opens an app?](REMOTE-EN.md#prime)
+On Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933, start with the remote. [Prime Video missing or already opens an app?](REMOTE-EN.md#prime)
 
 **Before you start.** This shortcut needs `READ_LOGS`. It lets the entire app read system logs that may contain private information. Access stays in place until you revoke it separately. The home screen and Netflix shortcut work without it.
 
@@ -59,7 +59,7 @@ The agent uses a tool called **ADB** to connect to the box. Even on the same Wi-
 
 ## Only check the box before installation
 
-This is optional. To repeat our measurements on Mi Box 4 with Android TV 9 and PI.3933, follow these steps.
+This is optional. To repeat our measurements on Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933, follow these steps.
 
 1. Turn on the box and connect it to the same home Wi-Fi network as your computer.
 2. On your computer, open a new chat with Codex or another agent that can run commands on your computer.
@@ -72,7 +72,7 @@ In the commands, `0` means the main Android profile. No new account is needed. I
 ## Agent instructions for preparation
 
 ```text
-Help me prepare my Xiaomi Mi Box 4 for PanoramaTV. Do not install anything
+Help me prepare my Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) for PanoramaTV. Do not install anything
 or change the launcher. Begin with a read-only inspection. Explain the effect
 and the way back before every change. Wait for my explicit approval for that
 step. No change is required for installation. I may skip any package.

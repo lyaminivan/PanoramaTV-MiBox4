@@ -1,4 +1,4 @@
-# Mi Box 4 before and after setup
+# Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) before and after setup
 
 [Русский](RESULTS.md) · [Overview](../README-EN.md) · [Install and restore](INSTALL-EN.md) · [Remote buttons](REMOTE-EN.md) · [Gallery](GALLERY-EN.md) · [Download PDF](media/PanoramaTV-MiBox4-EN.pdf)
 
@@ -15,7 +15,7 @@ The left image is a diagram without our personal recommendations. The right show
 
 ## What’s new in build 2
 
-**The Prime Video button can open YouTube, another app or Recent apps.** On Mi Box 4 with Android TV 9 and PI.3933, look for **Prime Video** under Remote buttons.
+**The Prime Video button can open YouTube, another app or Recent apps.** On Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933, look for **Prime Video** under Remote buttons.
 
 The shortcut is off by default. Save an app, then use a computer to grant log access. Return to the Prime Video menu, select **Turn on** and choose a mode. Try **Until reboot** for a trial. Revoke log access separately.
 
@@ -23,7 +23,7 @@ The shortcut is off by default. Save an app, then use a computer to grant log ac
 
 **Build 2 checks.** All 188 automated tests passed, including 26 for Prime Video. Android Lint reported no errors or warnings. Gitleaks found no secrets. APK signatures v2 and v3 were verified with the previous signing certificate.
 
-**Tested on a Mi Box 4 with Android TV 9 and PI.3933.** We updated from build 1 without clearing app data. The installed APK matched the verified file and signing certificate. In “Until reboot” mode, we pressed Prime Video once in PanoramaTV and once in Android Settings. YouTube opened immediately and only once each time. We did not need to reboot the box. We then stopped the handler and revoked log access.
+**Tested on a Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) with Android TV 9 and PI.3933.** We updated from build 1 without clearing app data. The installed APK matched the verified file and signing certificate. In “Until reboot” mode, we pressed Prime Video once in PanoramaTV and once in Android Settings. YouTube opened immediately and only once each time. We did not need to reboot the box. We then stopped the handler and revoked log access.
 
 The stock Prime Video app was already disabled. We paused another handler for the test. The physical Netflix button and the Prime Video handler after sleep or restart remain untested on build 2.
 
@@ -44,7 +44,7 @@ Source commit `1cb9da6a1547a9cc1d3fe09d65d1cecc60baf92a`. APK size 9.6 MB. File 
 
 ## What Home opens on build 2
 
-We tested both paths on one Xiaomi Mi Box 4 (MIBOX4, Android TV 9, PI.3933). The downloaded and installed APKs had matching SHA-256 digests. The first install attempt succeeded.
+We tested both paths on one Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) · Android TV 9 · PI.3933. The downloaded and installed APKs had matching SHA-256 digests. The first install attempt succeeded.
 
 1. **App mode.** We opened PanoramaTV from Google, browsed three rows, opened VLC and Control Center, then returned to Google.
 2. **Launcher selection.** No Android chooser appeared. Android accepted the command and saved PanoramaTV. With Google enabled, simulated Home presses via ADB from Settings and VLC both opened Google.
@@ -99,7 +99,7 @@ On PI.3933, button learning cannot detect Prime Video. Use [the dedicated Prime 
 
 ## Archive · earlier build 1 checks
 
-**PanoramaTV 1.0.0, build 1.** We tested one Mi Box 4 running Android TV 9 with firmware PI.3933. Other models and firmware versions may behave differently.
+**PanoramaTV 1.0.0, build 1.** We tested one Xiaomi Mi Box S (MIBOX4, MDZ-22-AB) running Android TV 9 with firmware PI.3933. Other models and firmware versions may behave differently.
 
 1. **Opened the app from the list.** Down expanded the grid. The first press of Back collapsed it and a second press returned us to the previous launcher.
 2. **Selected PanoramaTV as the default using ADB.** The Home button opened PanoramaTV from Settings and from a test app. Back on the first row now kept the launcher open.
