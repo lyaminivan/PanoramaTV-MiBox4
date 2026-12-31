@@ -4,9 +4,15 @@
 
 [Как я настроил свою Mi Box 4](GALLERY.md) · [How I set up my Mi Box 4](GALLERY-EN.md)
 
-**Снимки с приставки.** Четыре кадра в конце галереи и два из них на главной странице сняты на Xiaomi Mi Box 4 с Android TV 9, PI.3933, PanoramaTV 1.0.0, сборка 1. Это «Пруд с карпами», «Солнечная система», «Зимний домик» и Квебек в режиме «По календарю». Фото Квебека — Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. Ссылка на оригинал и условия ниже.
+<a name="comparison"></a>
 
-**Device captures.** The last four images in the gallery, two of which also appear in the README, were captured on Xiaomi Mi Box 4 running Android TV 9, PI.3933, PanoramaTV 1.0.0 build 1. They show Koi pond, Solar system, Winter cabin and Québec in By calendar mode. Québec photo by Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. See the table below for the original and license.
+**Было и стало в README.** Слева [штатный экран Google на моей Mi Box 4](media/android-tv.jpg) до смены главного экрана. PanoramaTV уже была установлена как обычное приложение. Я сохранил плитки приложений, заменил аватар стандартным значком и скрыл личные рекомендации в «Избранном» фотографиями из раздела ниже. Справа [экран PanoramaTV](media/home-ru.jpg) с демонстрационными приложениями.
+
+**Before and after in the README.** The [Google launcher on my Mi Box 4](media/android-tv.jpg) shows PanoramaTV installed as an app before I switched home screens. I kept the app tiles, replaced the avatar with a generic icon and covered personal recommendations with landscapes credited below. The [PanoramaTV screenshot](media/home-en.jpg) uses sample apps.
+
+**Снимки с приставки.** Четыре кадра в конце галереи сняты на Xiaomi Mi Box 4 с Android TV 9, PI.3933, PanoramaTV 1.0.0, сборка 1. Это «Пруд с карпами», «Солнечная система», «Зимний домик» и Квебек в режиме «По календарю». Фото Квебека — Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. Ссылка на оригинал и условия ниже.
+
+**Device captures.** The last four images in the gallery were captured on Xiaomi Mi Box 4 running Android TV 9, PI.3933, PanoramaTV 1.0.0 build 1. They show Koi pond, Solar system, Winter cabin and Québec in By calendar mode. Québec photo by Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0. See the table below for the original and license.
 
 | Сцена · Scene | Автор · Credit | Условия · Notices |
 |---|---|---|
@@ -14,9 +20,9 @@
 | [Солнечная система · Solar system](gallery/mibox-orbit.png) | magicdude4eva | [Orrery](../app/src/main/assets/Orrery-LICENSE.txt) |
 | [Зимний домик · Winter cabin](gallery/mibox-cabin.png) | TylerBuza | [Winter Cabin](../app/src/main/assets/WinterCabin-LICENSE.txt) |
 
-**Демонстрационные экраны.** Остальные кадры галереи получены в локальных тестах PanoramaTV 1.0.0. Для новых снимков использован код сборки 2 (`8590c54`). В тесте воспроизведены параметры совместимой Mi Box и состояния разрешения на чтение журнала. Ранее снятые экраны, включая обучение кнопок и выбор mpv, сохранены из первой сборки. Плитки первого ряда иллюстрируют запуск сторонних приложений. Во втором ряду использованы условные значки и системная плитка настроек. Штатный экран Android TV в сравнении показан схемой. Ролики собраны из демонстрационных экранов с подписями и переходами.
+**Демонстрационные экраны.** Остальные кадры галереи получены в локальных тестах PanoramaTV 1.0.0. Для новых снимков использован код сборки 2 (`8590c54`). В тесте воспроизведены параметры совместимой Mi Box и состояния разрешения на чтение журнала. Ранее снятые экраны, включая обучение кнопок и выбор mpv, сохранены из первой сборки. Плитки первого ряда иллюстрируют запуск сторонних приложений. Во втором ряду использованы условные значки и системная плитка настроек. В [подробном сравнении](RESULTS.md) штатный экран Android TV показан схемой. Ролики собраны из демонстрационных экранов с подписями и переходами.
 
-**Demo screens.** The other gallery images come from local tests of PanoramaTV 1.0.0. New captures use the build 2 source (`8590c54`) with simulated Mi Box properties and log permission states. Earlier shots, including button learning and the switch to mpv, are from build 1. The first row illustrates third-party apps. The second row uses sample icons and the settings tile. The comparison uses a diagram for stock Android TV. The videos combine demo screens with captions and transitions.
+**Demo screens.** The other gallery images come from local tests of PanoramaTV 1.0.0. New captures use the build 2 source (`8590c54`) with simulated Mi Box properties and log permission states. Earlier shots, including button learning and the switch to mpv, are from build 1. The first row illustrates third-party apps. The second row uses sample icons and the settings tile. The [detailed comparison](RESULTS-EN.md) uses a diagram for stock Android TV. The videos combine demo screens with captions and transitions.
 
 ## Приложения · Apps
 

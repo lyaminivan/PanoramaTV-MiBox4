@@ -17,19 +17,11 @@ The launcher used **41.8 MiB less memory** in separate runs on the same Mi Box 4
 
 **[Start from scratch](docs/INSTALL-EN.md)** · [Download PanoramaTV 1.0.0, build 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [PDF overview](docs/media/PanoramaTV-MiBox4-EN.pdf)
 
-![First row on PanoramaTV](docs/media/home-en.jpg)
-
-## How I set up my Mi Box 4
-
-I wanted my favorite apps to be the first thing I saw when I turned on the TV. I put six tiles in the first row and chose a different background for each. When I put the remote down, the screen can turn into a koi pond or a snowy cabin.
-
-| Koi pond | Winter cabin |
+| Before · Android TV | After · PanoramaTV |
 |---|---|
-| [![Koi pond on Mi Box 4](docs/gallery/mibox-pond.png)](docs/GALLERY-EN.md#device) | [![A snowy evening on Mi Box 4](docs/gallery/mibox-cabin.png)](docs/GALLERY-EN.md#device) |
+| [![The Google launcher on my Mi Box 4](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![PanoramaTV home screen with six favorite apps](docs/media/home-en.jpg)](docs/media/home-en.jpg) |
 
-**[Browse all 40 screenshots](docs/GALLERY-EN.md)** · [My remote setup](docs/GALLERY-EN.md#remote) · [All screensavers](docs/GALLERY-EN.md#savers)
-
-I captured these two scenes on the box. The menus in the gallery use sample tiles.
+[How I set up my Mi Box 4 · 40 screenshots](docs/GALLERY-EN.md) · [About these screenshots](docs/MEDIA.md#comparison)
 
 <a name="first-run"></a>
 

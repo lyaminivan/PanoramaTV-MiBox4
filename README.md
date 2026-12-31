@@ -17,19 +17,11 @@
 
 **[Начать с нуля](docs/INSTALL.md)** · [Скачать PanoramaTV 1.0.0, сборка 2](https://github.com/lyaminivan/PanoramaTV-MiBox4/releases) · [Обзор в PDF](docs/media/PanoramaTV-MiBox4.pdf)
 
-![Первый ряд на экране PanoramaTV](docs/media/home-ru.jpg)
-
-## Как я настроил свою Mi Box 4
-
-Я хотел видеть любимые приложения сразу после включения телевизора. В первый ряд поставил шесть плиток, для каждой выбрал свой фон. А когда откладываю пульт, на экране могут появиться карпы или заснеженный домик.
-
-| Пруд с карпами | Зимний домик |
+| Было · Android TV | Стало · PanoramaTV |
 |---|---|
-| [![Карпы в пруду на Mi Box 4](docs/gallery/mibox-pond.png)](docs/GALLERY.md#device) | [![Вечер в зимнем домике на Mi Box 4](docs/gallery/mibox-cabin.png)](docs/GALLERY.md#device) |
+| [![Штатный экран Google на моей Mi Box 4](docs/media/android-tv.jpg)](docs/media/android-tv.jpg) | [![Главный экран PanoramaTV с шестью избранными приложениями](docs/media/home-ru.jpg)](docs/media/home-ru.jpg) |
 
-**[Посмотреть все 40 снимков](docs/GALLERY.md)** · [Как я настроил пульт](docs/GALLERY.md#remote) · [Все заставки](docs/GALLERY.md#savers)
-
-Эти два кадра я снял на приставке. В меню галереи использовал демонстрационные плитки.
+[Как я настроил Mi Box 4 · 40 снимков](docs/GALLERY.md) · [Что изменено на снимках](docs/MEDIA.md#comparison)
 
 <a name="first-run"></a>
 
