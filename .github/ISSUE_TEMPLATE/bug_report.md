@@ -2,7 +2,7 @@
 name: "Ошибка в PanoramaTV · Bug report"
 about: "Опишите, что произошло на приставке · Describe what happened on your TV box"
 title: ""
-labels: ""
+labels: "bug"
 assignees: ""
 ---
 

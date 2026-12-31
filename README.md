@@ -1,6 +1,6 @@
 ![PanoramaTV — Mi Box 4. Панорама на фоне горы у озера](docs/media/banner-ru.jpg)
 
-[English](README-EN.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Установка и возврат](docs/INSTALL.md) · [Инструкции для агента](docs/AGENT.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md)
+[English](README-EN.md) · [Видео · 24 с](docs/media/demo-ru.mp4) · [Было и стало](docs/RESULTS.md) · [Установка и возврат](docs/INSTALL.md) · [Инструкции для агента](docs/AGENT.md) · [Кнопки пульта](docs/REMOTE.md) · [Вопросы и ответы](docs/FAQ.md) · [Обратная связь](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
 **PanoramaTV 1.0.0 · сборка 2** для Xiaomi Mi Box 4 с Android TV 9. Проверяли на прошивке PI.3933.
 
@@ -47,12 +47,18 @@
 
 На снимках и в видео показана [демонстрационная раскладка](docs/MEDIA.md). На вашей приставке появятся значки установленных приложений.
 
+## Обратная связь
+
+[Сообщить об ошибке](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=bug_report.md) · [Предложить улучшение](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=feature_request.md) · [Задать вопрос](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=question.md)
+
+Загляните в [открытые обращения](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues). Если у вас такая же проблема, добавьте комментарий к ней. Если вопрос новый, заполните подходящую форму на русском или английском. Ответы появятся в том же обсуждении.
+
+Скройте личные данные на скриншотах. Не прикладывайте системные журналы. О возможной уязвимости [сообщите приватно](SECURITY.md#feedback).
+
 ## Поддержать проект
 
 Если вам нравится «Панорама», вы можете [поддержать Lyamin Studio на Boosty](https://boosty.to/lyaminstudio/donate). Это добровольный разовый донат без подписки и регулярных списаний.
 
 Спасибо за поддержку и за то, что делитесь впечатлениями от «Панорамы»!
 
-[Как сообщить об ошибке](SECURITY.md#feedback) · [Код под лицензией MIT](LICENSE)
-
-[Благодарности](THANKS.md) · [Безопасность](SECURITY.md) · [Сборка](docs/RELEASE.md) · [Лицензии](THIRD_PARTY.md)
+[Благодарности](THANKS.md) · [Безопасность](SECURITY.md) · [Сборка](docs/RELEASE.md) · [Лицензии](THIRD_PARTY.md) · [Код под лицензией MIT](LICENSE)

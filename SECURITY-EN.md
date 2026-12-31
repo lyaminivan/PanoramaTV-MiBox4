@@ -32,7 +32,7 @@ a24be41cf1274f1dffe6c4bda52c3aba2157a19828aec5c4d5651aa10550bcb8
 
 ## Report a problem
 
-**Interface or remote issue.** If Issues is available, include your device model, Android version, firmware and PanoramaTV build number. Describe the steps, the expected result and what happened. For a shortcut, say which app was on screen and how many times the target opened.
+**Interface or remote issue.** In the [bug report form](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=bug_report.md), include your device model, Android version, firmware and PanoramaTV build number. Describe the steps, the expected result and what happened. For a shortcut, say which app was on screen and how many times the target opened.
 
 **Possible vulnerability.** If the **Security** tab offers **Report a vulnerability**, use it to contact the maintainer privately. Otherwise, request a private contact method without sharing details of the vulnerability. Wait for a reply before sending details.
 

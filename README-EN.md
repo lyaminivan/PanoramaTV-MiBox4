@@ -1,6 +1,6 @@
 ![PanoramaTV — Mi Box 4. Panorama over a mountain lake](docs/media/banner-en.jpg)
 
-[Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [Agent guides](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md)
+[Русский](README.md) · [Video · 24 s](docs/media/demo-en.mp4) · [Before and after](docs/RESULTS-EN.md) · [Install and restore](docs/INSTALL-EN.md) · [Agent guides](docs/AGENT-EN.md) · [Remote buttons](docs/REMOTE-EN.md) · [FAQ](docs/FAQ-EN.md) · [Feedback](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new/choose)
 
 **PanoramaTV 1.0.0 · Build 2** for Xiaomi Mi Box 4 with Android TV 9. Tested on firmware PI.3933.
 
@@ -47,12 +47,18 @@ Places includes 14 captioned photos. [Online photos from Wikimedia](docs/FAQ-EN.
 
 The screenshots and video show a [sample layout](docs/MEDIA.md). On your TV, PanoramaTV displays your installed apps.
 
+## Feedback
+
+[Report a bug](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=bug_report.md) · [Suggest an improvement](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=feature_request.md) · [Ask a question](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues/new?template=question.md)
+
+Check [open issues](https://github.com/lyaminivan/PanoramaTV-MiBox4/issues) first. If you have the same problem, leave a comment there. Otherwise, choose a form and write in English or Russian. Replies appear in the same thread.
+
+Hide personal details in screenshots and leave out system logs. [Report potential vulnerabilities privately](SECURITY-EN.md#feedback).
+
 ## Support PanoramaTV
 
 If you enjoy PanoramaTV, you can [support Lyamin Studio on Boosty](https://boosty.to/lyaminstudio/donate) with an optional one-time tip. No subscription or recurring payments.
 
 Thank you for supporting the project and sharing your feedback!
 
-[Report a problem](SECURITY-EN.md#feedback) · [Code license · MIT](LICENSE)
-
-[Acknowledgments](THANKS-EN.md) · [Security](SECURITY-EN.md) · [Build](docs/RELEASE-EN.md) · [Licenses](THIRD_PARTY.md)
+[Acknowledgments](THANKS-EN.md) · [Security](SECURITY-EN.md) · [Build](docs/RELEASE-EN.md) · [Licenses](THIRD_PARTY.md) · [Code license · MIT](LICENSE)
