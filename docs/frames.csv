@@ -1,0 +1,5 @@
+series,horizontal_keys,pause_after_key_ms,frames,janky_frames,p50_ms,p90_ms,p95_ms,p99_ms,missed_vsync,high_input_latency,missed_deadline
+google,18,350,372,188,17,29,36,97,4,219,38
+prototype,18,350,534,1,6,7,8,12,0,77,1
+public_100,18,350,532,0,6,7,9,11,0,532,0
+public_100_after_boot,18,350,534,1,6,9,12,15,0,107,1

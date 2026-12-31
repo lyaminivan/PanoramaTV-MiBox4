@@ -6,7 +6,7 @@
 
 **[LumiFlow][lumi], [Ambient Glass][ambient] and [Dock Glass][dock]** inspired the open view of the landscape and the translucent row of apps.
 
-**For Mi Box 4**, we brought these ideas together with per-app backgrounds, a grid that expands downwards, Control Center and a screensaver gallery. We added Russian and English controls and a separate Preview to try the interface while keeping the current launcher.
+**For Mi Box 4**, we brought these ideas together with per-app backgrounds, a grid that expands downwards, Control Center and a screensaver gallery. We added Russian and English controls. You can try Panorama from Apps before changing your default launcher.
 
 Thanks to EnnaKenT for the Netflix shortcut approach, JorickGU for Photo Screensaver, shivamsingh262 for Photo Prints, nottoobright for Koi Pond, magicdude4eva for Orrery and TylerBuza for Winter Cabin. Linford Miles photographed the mountain on the app tile.
 
